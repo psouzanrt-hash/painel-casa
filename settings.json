@@ -1,0 +1,28 @@
+{
+  "theme": {
+    "font": "Inter",
+    "background": "#0B0F17",
+    "backgroundImage": "",
+    "backgroundDim": 0.6,
+    "card": "rgba(20, 26, 37, 0.88)",
+    "row": "rgba(18, 24, 34, 0.88)",
+    "text": "#E8ECF3",
+    "muted": "#7D889B",
+    "accent": "#4F8EF7",
+    "warn": "#FF7A59"
+  },
+  "banner": "",
+  "weather": { "label": "São Paulo", "lat": -23.62, "lon": -46.63 },
+  "daysAhead": 7,
+  "calendarRefreshMin": 10,
+  "weatherRefreshMin": 30,
+  "fullReloadHours": 6,
+  "night": { "from": 0, "to": 6, "dim": 0.85 },
+  "publicCalendars": [
+    {
+      "name": "Feriados",
+      "color": "#3DD68C",
+      "url": "https://calendar.google.com/calendar/ical/pt-br.brazilian%23holiday%40group.v.calendar.google.com/public/basic.ics"
+    }
+  ]
+}
