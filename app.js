@@ -71,7 +71,7 @@
   }
 
   function loadCalendars() {
-    var from = dayStart(new Date()), to = addDays(from, CONFIG.daysAhead);
+    var from = dayStart(new Date()), to = addDays(from, CONFIG.lookAheadDays || 60);
     if (DEMO) { state.events = demoEvents(from); state.calUpdated = new Date(); renderAgenda(); return; }
     var errors = [];
     Promise.all(CONFIG.calendars.map(function (c) {
@@ -88,30 +88,52 @@
     });
   }
 
+  function evRow(e, d0, now) {
+    var past = !e.allDay && e.end <= now;
+    var live = !e.allDay && e.start <= now && e.end > now;
+    var time = e.allDay ? 'dia todo' : (e.start < d0 ? 'até ' + hm(e.end) : hm(e.start));
+    return '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '">' +
+      '<i style="background:' + e.color + '"></i><b>' + time + '</b><span class="t">' + esc(e.title) +
+      (e.location ? '<em>' + esc(e.location.split(',')[0]) + '</em>' : '') + '</span></div>';
+  }
+  function dayLabel(d0, today) {
+    var diff = Math.round((d0 - today) / 86400000);
+    if (diff === 0) return ['Hoje', ''];
+    if (diff === 1) return ['Amanhã', ''];
+    if (diff < 7) return [cap(DIAS[d0.getDay()]), ''];
+    return [cap(DIAS_CURTO[d0.getDay()]) + ', ' + d0.getDate() + ' ' + MESES[d0.getMonth()].slice(0, 3), 'em ' + diff + ' dias'];
+  }
+
   function renderAgenda() {
-    var now = new Date(), today = dayStart(now);
+    var now = new Date(), today = dayStart(now), tomorrow = addDays(today, 1);
     var evs = state.events.slice().sort(function (a, b) {
       return (a.start - b.start) || (b.allDay - a.allDay);
     });
-    var html = '';
-    for (var i = 0; i < CONFIG.daysAhead; i++) {
-      var d0 = addDays(today, i), d1 = addDays(today, i + 1);
-      var dayEvs = evs.filter(function (e) { return e.start < d1 && e.end > d0; });
-      if (i > 1 && !dayEvs.length) continue;
-      var name = i === 0 ? 'Hoje' : i === 1 ? 'Amanhã' : cap(DIAS[d0.getDay()]);
-      html += '<div class="day"><div class="day-h"><span>' + name + '</span><small>' +
-        d0.getDate() + ' ' + MESES[d0.getMonth()].slice(0, 3) + '</small></div>';
-      if (!dayEvs.length) html += '<div class="ev empty">Nada marcado</div>';
-      dayEvs.forEach(function (e) {
-        var past = !e.allDay && e.end <= now;
-        var live = !e.allDay && e.start <= now && e.end > now;
-        var time = e.allDay ? 'dia todo' : (e.start < d0 ? 'até ' + hm(e.end) : hm(e.start));
-        html += '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '">' +
-          '<i style="background:' + e.color + '"></i><b>' + time + '</b><span class="t">' + esc(e.title) +
-          (e.location ? '<em>' + esc(e.location.split(',')[0]) + '</em>' : '') + '</span></div>';
-      });
-      html += '</div>';
+    // Hoje: sempre aparece
+    var todayEvs = evs.filter(function (e) { return e.start < tomorrow && e.end > today; });
+    var html = '<div class="day"><div class="day-h"><span>Hoje</span><small>' +
+      today.getDate() + ' ' + MESES[today.getMonth()].slice(0, 3) + '</small></div>';
+    html += todayEvs.length ? todayEvs.map(function (e) { return evRow(e, today, now); }).join('')
+      : '<div class="ev empty">Nada marcado hoje</div>';
+    html += '</div>';
+
+    // Próximos: os N compromissos seguintes, quando forem
+    var next = evs.filter(function (e) { return e.start >= tomorrow; }).slice(0, CONFIG.maxUpcoming || 12);
+    if (!next.length) {
+      html += '<div class="day"><div class="ev empty">Nenhum compromisso nos próximos ' + (CONFIG.lookAheadDays || 60) + ' dias</div></div>';
     }
+    var groups = [];
+    next.forEach(function (e) {
+      var d0 = dayStart(e.start), g = groups[groups.length - 1];
+      if (!g || g.day.getTime() !== d0.getTime()) groups.push(g = { day: d0, evs: [] });
+      g.evs.push(e);
+    });
+    groups.forEach(function (g) {
+      var lbl = dayLabel(g.day, today);
+      html += '<div class="day"><div class="day-h"><span>' + lbl[0] + '</span><small>' +
+        (lbl[1] || (g.day.getDate() + ' ' + MESES[g.day.getMonth()].slice(0, 3))) + '</small></div>' +
+        g.evs.map(function (e) { return evRow(e, g.day, now); }).join('') + '</div>';
+    });
     $('agenda').innerHTML = html;
 
     var upcoming = evs.filter(function (e) { return !e.allDay && e.end > now; })[0];
@@ -121,7 +143,8 @@
       else if (mins < 60) when = 'em ' + mins + ' min · ' + hm(upcoming.start);
       else if (upcoming.start < addDays(today, 1)) when = 'hoje às ' + hm(upcoming.start);
       else if (upcoming.start < addDays(today, 2)) when = 'amanhã às ' + hm(upcoming.start);
-      else when = DIAS_CURTO[upcoming.start.getDay()] + ' às ' + hm(upcoming.start);
+      else if (upcoming.start < addDays(today, 7)) when = DIAS_CURTO[upcoming.start.getDay()] + ' às ' + hm(upcoming.start);
+      else when = DIAS_CURTO[upcoming.start.getDay()] + ', ' + upcoming.start.getDate() + '/' + pad(upcoming.start.getMonth() + 1) + ' às ' + hm(upcoming.start);
       $('next-title').textContent = upcoming.title;
       $('next-when').textContent = when;
       $('next').className = 'card' + (mins <= 15 ? ' soon' : '');
@@ -202,7 +225,8 @@
       [1, 14, 0, 120, 'Aula', 'Faculdade', O],
       [2, 10, 0, 60, 'Reunião de projeto', 'Google Meet', G],
       [3, 8, 0, 180, 'Prova', 'Faculdade', O],
-      [4, 20, 30, 150, 'Jantar', '', B]
+      [4, 20, 30, 150, 'Jantar', '', B],
+      [12, 15, 0, 60, 'Consulta', '', B]
     ];
     var out = list.map(function (r) {
       var t = at(base, r[0], r[1], r[2], r[3]);

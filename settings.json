@@ -12,12 +12,21 @@
     "warn": "#FF7A59"
   },
   "banner": "",
-  "weather": { "label": "São Paulo", "lat": -23.62, "lon": -46.63 },
-  "daysAhead": 7,
+  "weather": {
+    "label": "São Paulo",
+    "lat": -23.62,
+    "lon": -46.63
+  },
+  "lookAheadDays": 60,
+  "maxUpcoming": 12,
   "calendarRefreshMin": 10,
   "weatherRefreshMin": 30,
   "fullReloadHours": 6,
-  "night": { "from": 0, "to": 6, "dim": 0.85 },
+  "night": {
+    "from": 0,
+    "to": 6,
+    "dim": 0.85
+  },
   "publicCalendars": [
     {
       "name": "Feriados",

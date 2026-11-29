@@ -1,5 +1,11 @@
 {
-  "version": "2026.11.29-1",
-  "css": ["style.css"],
-  "js": ["ical.min.js", "calendar.js", "app.js"]
+  "version": "2026.11.29-2",
+  "css": [
+    "style.css"
+  ],
+  "js": [
+    "ical.min.js",
+    "calendar.js",
+    "app.js"
+  ]
 }
