@@ -1,11 +1,11 @@
 {
   "theme": {
     "font": "Inter",
-    "background": "#0B0F17",
+    "background": "#000000",
     "backgroundImage": "",
     "backgroundDim": 0.6,
-    "card": "rgba(20, 26, 37, 0.88)",
-    "row": "rgba(18, 24, 34, 0.88)",
+    "card": "rgba(16, 18, 24, 0.9)",
+    "row": "rgba(14, 16, 21, 0.9)",
     "text": "#E8ECF3",
     "muted": "#7D889B",
     "accent": "#4F8EF7",

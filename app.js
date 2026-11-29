@@ -176,30 +176,73 @@
   function wmo(code) { return WMO[code] || (code >= 71 && code <= 86 ? ['Frio intenso', 'cloud'] : ['—', 'cloud']); }
   function icon(name, size) { return '<svg viewBox="0 0 64 64" width="' + size + '" height="' + size + '">' + ICONS[name] + '</svg>'; }
 
+  // Códigos do wttr.in (WWO) -> ícone
+  function wwoIcon(c) {
+    c = +c;
+    if (c === 113) return 'sun';
+    if (c === 116) return 'part';
+    if (c === 119 || c === 122) return 'cloud';
+    if ([143, 248, 260].indexOf(c) >= 0) return 'fog';
+    if ([200, 386, 389, 392, 395].indexOf(c) >= 0) return 'storm';
+    if ([176, 263, 266, 281, 284, 293, 296, 299, 302, 305, 308, 311, 314, 353, 356, 359].indexOf(c) >= 0) return 'rain';
+    return 'cloud';
+  }
+  function ymdDate(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+
+  function fromOpenMeteo(d) {
+    var c = d.current, info = wmo(c.weather_code), days = [];
+    for (var i = 1; i < d.daily.time.length; i++) {
+      days.push({ date: ymdDate(d.daily.time[i]), icon: wmo(d.daily.weather_code[i])[1],
+        max: d.daily.temperature_2m_max[i], min: d.daily.temperature_2m_min[i], rain: d.daily.precipitation_probability_max[i] || 0 });
+    }
+    return { temp: c.temperature_2m, feels: c.apparent_temperature, desc: info[0], icon: info[1], days: days, src: 'Open-Meteo' };
+  }
+  function fromWttr(d) {
+    var c = d.current_condition[0], days = [];
+    var desc = (c.lang_pt && c.lang_pt[0] && c.lang_pt[0].value) || (c.weatherDesc && c.weatherDesc[0].value) || '';
+    for (var i = 1; i < d.weather.length; i++) {
+      var w = d.weather[i], h = w.hourly || [], rain = 0, mid = h[Math.floor(h.length / 2)] || h[0] || {};
+      h.forEach(function (x) { rain = Math.max(rain, +x.chanceofrain || 0); });
+      days.push({ date: ymdDate(w.date), icon: wwoIcon(mid.weatherCode), max: +w.maxtempC, min: +w.mintempC, rain: rain });
+    }
+    return { temp: +c.temp_C, feels: +c.FeelsLikeC, desc: desc, icon: wwoIcon(c.weatherCode), days: days, src: 'wttr.in' };
+  }
+
   function loadWeather() {
     var w = CONFIG.weather;
-    var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
+    $('w-label').textContent = 'Clima · ' + w.label;
+    var om = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
       '&current=temperature_2m,weather_code,apparent_temperature' +
       '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
       '&timezone=America%2FSao_Paulo&forecast_days=5';
-    $('w-label').textContent = 'Clima · ' + w.label;
-    fetchText(url).then(function (t) { renderWeather(JSON.parse(t)); state.wError = null; })
-      .catch(function (e) { state.wError = e.message; if (DEMO) renderWeather(demoWeather()); renderStatus(); });
+    var wt = 'https://wttr.in/' + w.lat + ',' + w.lon + '?format=j1&lang=pt';
+    fetchText(om).then(function (t) { return fromOpenMeteo(JSON.parse(t)); })
+      .catch(function () { return fetchText(wt).then(function (t) { return fromWttr(JSON.parse(t)); }); })
+      .then(function (n) {
+        state.wError = null; renderWeather(n);
+        try { localStorage.setItem('painel-weather', JSON.stringify({ at: Date.now(), n: n })); } catch (e) {}
+      })
+      .catch(function (e) {
+        if (DEMO) { renderWeather(fromOpenMeteo(demoWeather())); return; }
+        var cached = null;
+        try { cached = JSON.parse(localStorage.getItem('painel-weather')); } catch (err) {}
+        if (cached && !state.wUpdated) {
+          cached.n.days.forEach(function (d) { d.date = new Date(d.date); });
+          renderWeather(cached.n);
+        }
+        state.wError = e.message; renderStatus();
+        setTimeout(loadWeather, 5 * 60000); // tenta de novo em 5 min
+      });
   }
 
-  function renderWeather(d) {
-    var c = d.current, info = wmo(c.weather_code);
-    $('w-icon').innerHTML = icon(info[1], 110);
-    $('w-temp').textContent = Math.round(c.temperature_2m) + '°';
-    $('w-desc').innerHTML = info[0] + '<br><small>sensação ' + Math.round(c.apparent_temperature) + '°</small>';
-    var html = '';
-    for (var i = 1; i < d.daily.time.length; i++) {
-      var p = d.daily.time[i].split('-'), dt = new Date(+p[0], +p[1] - 1, +p[2]);
-      html += '<div class="wd"><div>' + DIAS_CURTO[dt.getDay()] + '</div>' + icon(wmo(d.daily.weather_code[i])[1], 52) +
-        '<div><b>' + Math.round(d.daily.temperature_2m_max[i]) + '°</b> ' + Math.round(d.daily.temperature_2m_min[i]) + '°</div>' +
-        '<small>' + (d.daily.precipitation_probability_max[i] || 0) + '% chuva</small></div>';
-    }
-    $('w-days').innerHTML = html;
+  function renderWeather(n) {
+    $('w-icon').innerHTML = icon(n.icon, 110);
+    $('w-temp').textContent = Math.round(n.temp) + '°';
+    $('w-desc').innerHTML = esc(n.desc) + '<br><small>sensação ' + Math.round(n.feels) + '°</small>';
+    $('w-days').innerHTML = n.days.slice(0, 4).map(function (d) {
+      return '<div class="wd"><div>' + DIAS_CURTO[d.date.getDay()] + '</div>' + icon(d.icon, 52) +
+        '<div><b>' + Math.round(d.max) + '°</b> ' + Math.round(d.min) + '°</div><small>' + d.rain + '% chuva</small></div>';
+    }).join('');
     state.wUpdated = new Date();
     renderStatus();
   }
