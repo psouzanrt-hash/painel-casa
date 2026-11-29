@@ -1,6 +1,6 @@
 {
   "theme": {
-    "font": "Inter Tight",
+    "font": "Geist",
     "background": "#000000",
     "backgroundImage": "",
     "backgroundDim": 0.6,
@@ -18,7 +18,7 @@
     "lon": -46.63
   },
   "lookAheadDays": 60,
-  "maxUpcoming": 12,
+  "maxUpcoming": 10,
   "calendarRefreshMin": 5,
   "weatherRefreshMin": 30,
   "fullReloadHours": 6,
@@ -39,5 +39,18 @@
     "USP": "#CDB38B",
     "Feriados": "#6E7C74"
   },
-  "marketsRefreshMin": 5
+  "marketsRefreshMin": 5,
+  "name": "Paulo",
+  "modes": {
+    "manha": [
+      5,
+      10
+    ],
+    "dia": [
+      10,
+      21
+    ]
+  },
+  "cardSeconds": 20,
+  "wakeBufferMin": 75
 }

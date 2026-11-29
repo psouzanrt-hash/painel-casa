@@ -1,0 +1,7 @@
+{
+  "note": "Histórico do vocabulário do painel. A tarefa diária acrescenta as palavras do dia e usa este arquivo para não repetir e para escolher revisões (1, 3, 7 e 21 dias atrás).",
+  "history": [
+    { "date": "2026-11-29", "lang": "pt", "word": "parcimônia", "class": "s.f.", "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo", "example": "O novo ministro promete conduzir as contas públicas com parcimônia." },
+    { "date": "2026-11-29", "lang": "en", "word": "sanguine", "class": "adj.", "meaning": "otimista e confiante, sobretudo diante de uma situação difícil", "example": "Investors grew more sanguine after the finance minister was named." }
+  ]
+}

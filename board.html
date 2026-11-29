@@ -1,40 +1,114 @@
 <div id="bg"></div>
-<main id="board">
-  <section id="left">
-    <div id="date" class="eyebrow">&nbsp;</div>
-    <div id="clock">--:--</div>
-    <div class="rule"></div>
+
+<!-- ============ MANHÃ ============ -->
+<main id="m-manha" class="mode">
+  <header class="mm-head">
+    <div>
+      <div class="eyebrow" id="mm-date">&nbsp;</div>
+      <div class="disp mm-greet" id="mm-greet">Bom dia.</div>
+    </div>
+    <div class="mm-clockbox">
+      <div class="clock mm-clock" id="mm-clock">--:--</div>
+      <div class="muted mm-sub">Briefing da manhã</div>
+    </div>
+  </header>
+
+  <section class="block mm-day">
+    <div class="row-between">
+      <div class="label">Seu dia</div>
+      <div class="accent mm-free" id="mm-free"></div>
+    </div>
+    <div class="timeline" id="mm-timeline"></div>
+  </section>
+
+  <section class="mm-grid">
+    <div class="block col">
+      <div class="label">Clima hoje</div>
+      <div class="mm-temp"><span id="mm-temp">--°</span><small id="mm-range"></small></div>
+      <div id="mm-tchart"></div>
+      <div class="mm-tip" id="mm-tip"></div>
+    </div>
+    <div class="block col">
+      <div class="label">Mercados · 5 dias</div>
+      <div id="mm-markets"></div>
+    </div>
+    <div class="block col mm-news">
+      <div class="label">Em 1 minuto</div>
+      <div id="mm-news"></div>
+      <div id="mm-words"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ DIA ============ -->
+<main id="m-dia" class="mode">
+  <section class="md-left">
+    <div class="row-between">
+      <div class="eyebrow" id="md-date">&nbsp;</div>
+      <div class="muted md-wx" id="md-wx"></div>
+    </div>
+    <div class="clock md-clock" id="md-clock">--:--</div>
 
     <div id="banner" class="hidden"></div>
 
-    <div id="next" class="hidden">
-      <div class="next-label"><span class="dot"></span><span id="next-when"></span></div>
-      <div id="next-title"></div>
-      <div id="next-sub"></div>
+    <div id="md-next" class="hidden">
+      <div class="next-label"><span class="dot"></span><span id="md-next-when"></span></div>
+      <div class="md-next-title" id="md-next-title"></div>
+      <div class="muted md-next-sub" id="md-next-sub"></div>
     </div>
 
-    <div id="markets" class="hidden"></div>
-
-    <div id="weather">
-      <div id="w-now">
-        <div id="w-icon"></div>
-        <div>
-          <div id="w-temp">--°</div>
-          <div id="w-desc">carregando…</div>
-        </div>
+    <div class="card" id="md-card">
+      <div class="row-between">
+        <span class="label sm" id="md-card-kind">Insight</span>
+        <span class="pager" id="md-card-dots"></span>
       </div>
-      <div id="w-days"></div>
+      <div class="disp md-card-title" id="md-card-title"></div>
+      <div class="muted md-card-body" id="md-card-body"></div>
     </div>
+
+    <div class="mk-row" id="md-markets"></div>
   </section>
 
-  <section id="right">
-    <div class="right-head">
+  <section class="md-right">
+    <div class="row-between">
       <div class="eyebrow">Agenda</div>
-      <div id="legend"></div>
+      <div class="legend" id="legend"></div>
     </div>
-    <div id="agenda"></div>
-    <div id="agenda-fade"></div>
+    <div class="agenda" id="md-agenda"></div>
+    <div class="md-week">
+      <div class="row-between"><span class="label sm">Sua semana · horas em compromissos</span><span class="muted" id="md-week-total"></span></div>
+      <div class="week" id="md-week"></div>
+    </div>
   </section>
 </main>
+
+<!-- ============ NOITE ============ -->
+<main id="m-noite" class="mode">
+  <section class="mn-left">
+    <div class="eyebrow" id="mn-date">&nbsp;</div>
+    <div class="clock mn-clock" id="mn-clock">--:--</div>
+    <div class="disp mn-greet">Boa noite.</div>
+
+    <div class="mn-tomorrow">
+      <div class="label accent" id="mn-tlabel"></div>
+      <div class="mn-ttitle" id="mn-ttitle"></div>
+      <div class="muted mn-tsub" id="mn-tsub"></div>
+      <div class="mn-tstats" id="mn-tstats"></div>
+    </div>
+
+    <div class="mn-nums">
+      <div class="label sm">Hoje em números</div>
+      <div class="nums" id="mn-nums"></div>
+    </div>
+  </section>
+
+  <section class="mn-right">
+    <div class="card mn-review" id="mn-review"></div>
+    <div class="mn-quote" id="mn-quote"></div>
+    <div class="mn-foot">A tela escurece à meia-noite e volta às 6h.</div>
+  </section>
+</main>
+
+<div id="modebar"></div>
 <footer id="status"></footer>
 <div id="night"></div>

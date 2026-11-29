@@ -1,72 +1,103 @@
 (function () {
+  // ============================================================
+  //  Painel Casa — modos Manhã / Dia / Noite
+  // ============================================================
   var DIAS = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
-  var DIAS_CURTO = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+  var DC = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
   var MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
   var DEMO = CONFIG.demo || /[?&]demo=1/.test(location.search) || !CONFIG.calendars.length;
+  var MODES = ['manha', 'dia', 'noite'], MODE_NAMES = { manha: 'Manhã', dia: 'Dia', noite: 'Noite' };
   var $ = function (id) { return document.getElementById(id); };
+  var S = { events: [], calUpdated: null, calError: null, wx: null, wxError: null, mk: {}, spark: {},
+    brief: null, mode: null, manual: null, manualAt: 0, card: 0, reveal: false };
 
-  // ---------- Tema (vem do settings.json) ----------
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function hm(d) { return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+  function dayStart(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
+  function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function fmt(n, dec) { return n.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function dur(min) { var h = Math.floor(min / 60), m = Math.round(min % 60); return h ? h + 'h' + (m ? pad(m) : '') : m + ' min'; }
+  function dayName(d) { return cap(DIAS[d.getDay()].split('-')[0]); }
+  function setHTML(id, h) { var el = $(id); if (el) el.innerHTML = h; }
+  function setText(id, t) { var el = $(id); if (el) el.textContent = t; }
+
+  // ---------- Tema ----------
   function applyTheme() {
     var t = CONFIG.theme || {}, r = document.documentElement.style;
     var map = { background: '--bg', text: '--text', muted: '--muted', dim: '--dim', line: '--line', accent: '--accent', warn: '--warn' };
     Object.keys(map).forEach(function (k) { if (t[k]) r.setProperty(map[k], t[k]); });
     if (t.font) {
-      r.setProperty('--font', '"' + t.font + '", "SamsungOne", "Roboto", Arial, sans-serif');
+      r.setProperty('--font', '"' + t.font + '", "Inter Tight", "SamsungOne", "Roboto", Arial, sans-serif');
       if (t.googleFont !== false) {
         var l = document.createElement('link'); l.rel = 'stylesheet';
         l.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(t.font) + ':wght@200;300;400;500;600;700&display=swap';
         document.head.appendChild(l);
       }
     }
-    var bg = $('bg');
     if (t.backgroundImage) {
-      bg.style.backgroundImage = 'linear-gradient(rgba(0,0,0,' + (t.backgroundDim == null ? 0.6 : t.backgroundDim) + '),rgba(0,0,0,' +
-        (t.backgroundDim == null ? 0.6 : t.backgroundDim) + ')),url("' + t.backgroundImage + '")';
+      var d = t.backgroundDim == null ? 0.6 : t.backgroundDim;
+      $('bg').style.backgroundImage = 'linear-gradient(rgba(0,0,0,' + d + '),rgba(0,0,0,' + d + ')),url("' + t.backgroundImage + '")';
     }
-    if (CONFIG.banner) { $('banner').textContent = CONFIG.banner; $('banner').className = ''; }
+    if (CONFIG.banner) { setText('banner', CONFIG.banner); $('banner').className = ''; }
     var cc = CONFIG.calendarColors || {};
     CONFIG.calendars.forEach(function (c) { if (cc[c.name]) c.color = cc[c.name]; });
     var seen = {}, leg = CONFIG.calendars.filter(function (c) { return !seen[c.name] && (seen[c.name] = 1); });
     if (DEMO) leg = [{ name: 'Pessoal', color: cc.Pessoal || '#F2F0EC' }, { name: 'USP', color: cc.USP || '#CDB38B' }, { name: 'Feriados', color: cc.Feriados || '#6E7C74' }];
-    $('legend').innerHTML = leg.map(function (c) { return '<span><i class="dot" style="background:' + c.color + '"></i>' + esc(c.name) + '</span>'; }).join('');
+    setHTML('legend', leg.map(function (c) { return '<span><i class="dot" style="background:' + c.color + '"></i>' + esc(c.name) + '</span>'; }).join(''));
   }
-  var state = { events: [], calError: null, calUpdated: null, wUpdated: null, wError: null };
 
-  function pad(n) { return (n < 10 ? '0' : '') + n; }
-  function hm(d) { return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
-  function dayStart(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
-  function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
-
-  // ---------- TV: manter a tela acordada ----------
+  // ---------- TV ----------
   function keepAwake() {
-    try {
-      webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF, function () {}, function () {});
-    } catch (e) {}
+    try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF, function () {}, function () {}); } catch (e) {}
   }
   document.addEventListener('keydown', function (e) {
-    if (e.keyCode === 10009) { // botão Voltar fecha o app
-      try { tizen.application.getCurrentApplication().exit(); } catch (err) {}
+    var k = e.keyCode;
+    if (k === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (err) {} }
+    if (k === 13) { setText('status', 'Atualizando…'); loadCalendars(); loadWeather(); loadMarkets(); loadSparks(); loadBrief(); }
+    if (k === 37 || k === 39) { // ◀ ▶ troca de modo
+      var i = MODES.indexOf(S.mode);
+      S.manual = MODES[(i + (k === 39 ? 1 : MODES.length - 1)) % MODES.length];
+      S.manualAt = Date.now(); applyMode();
     }
-    if (e.keyCode === 13) { // botão OK: atualiza agenda e clima na hora
-      $('status').textContent = 'Atualizando…';
-      loadCalendars(); loadWeather(); loadMarkets();
-    }
+    if (k === 38 || k === 40) { S.card += (k === 40 ? 1 : -1); renderCard(); } // ▲ ▼ troca o cartão
   });
 
-  // ---------- Relógio ----------
-  function tickClock() {
-    var now = new Date();
-    $('clock').innerHTML = pad(now.getHours()) + '<span class="colon">:</span>' + pad(now.getMinutes());
-    $('date').textContent = cap(DIAS[now.getDay()].split('-')[0]) + ' · ' + now.getDate() + ' de ' + MESES[now.getMonth()];
-    var n = CONFIG.night;
-    var h = now.getHours();
-    var isNight = n && (n.from <= n.to ? (h >= n.from && h < n.to) : (h >= n.from || h < n.to));
-    $('night').style.opacity = isNight ? n.dim : 0;
+  // ---------- Modos ----------
+  function autoMode() {
+    var h = new Date().getHours(), m = CONFIG.modes || { manha: [5, 10], dia: [10, 21] };
+    if (h >= m.manha[0] && h < m.manha[1]) return 'manha';
+    if (h >= m.dia[0] && h < m.dia[1]) return 'dia';
+    return 'noite';
+  }
+  function applyMode() {
+    var auto = autoMode();
+    if (S.manual && (Date.now() - S.manualAt > 60 * 60000 || S.manual === auto)) S.manual = null;
+    var mode = S.manual || auto;
+    if (mode !== S.mode) {
+      S.mode = mode;
+      MODES.forEach(function (m) { $('m-' + m).className = 'mode' + (m === mode ? ' active' : ''); });
+    }
+    setHTML('modebar', MODES.map(function (m) { return '<span' + (m === mode ? ' class="on"' : '') + '>' + MODE_NAMES[m] + '</span>'; }).join('') +
+      '<span class="hint">' + (S.manual ? 'manual · volta ao automático em 1h' : '◀ ▶ trocar') + '</span>');
   }
 
-  // ---------- Agenda ----------
+  // ---------- Relógio ----------
+  function tick() {
+    var now = new Date(), c = pad(now.getHours()) + '<span class="colon">:</span>' + pad(now.getMinutes());
+    ['mm-clock', 'md-clock', 'mn-clock'].forEach(function (id) { setHTML(id, c); });
+    var dl = dayName(now) + ' · ' + now.getDate() + ' de ' + MESES[now.getMonth()];
+    ['mm-date', 'md-date', 'mn-date'].forEach(function (id) { setText(id, dl); });
+    var h = now.getHours();
+    setText('mm-greet', (h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite') + (CONFIG.name ? ', ' + CONFIG.name : '') + '.');
+    var n = CONFIG.night;
+    var isNight = n && (n.from <= n.to ? (h >= n.from && h < n.to) : (h >= n.from || h < n.to));
+    $('night').style.opacity = isNight ? n.dim : 0;
+    applyMode();
+  }
+
+  // ---------- Rede ----------
   function fetchText(url) {
     return new Promise(function (resolve, reject) {
       var x = new XMLHttpRequest();
@@ -79,9 +110,12 @@
     });
   }
 
+  // ============================================================
+  //  AGENDA
+  // ============================================================
   function loadCalendars() {
-    var from = dayStart(new Date()), to = addDays(from, CONFIG.lookAheadDays || 60);
-    if (DEMO) { state.events = demoEvents(from); state.calUpdated = new Date(); renderAgenda(); return; }
+    var from = addDays(dayStart(new Date()), -7), to = addDays(dayStart(new Date()), CONFIG.lookAheadDays || 60);
+    if (DEMO) { S.events = demoEvents(dayStart(new Date())); S.calUpdated = new Date(); renderAll(); return; }
     var errors = [];
     Promise.all(CONFIG.calendars.map(function (c) {
       return fetchText(c.url).then(function (t) { return parseIcs(t, from, to, c); })
@@ -90,266 +124,409 @@
       var ok = lists.filter(function (l) { return l; });
       if (ok.length) {
         var seen = {};
-        state.events = [].concat.apply([], ok).filter(function (e) { // mesmo evento em duas agendas aparece uma vez só
+        S.events = [].concat.apply([], ok).filter(function (e) {
           var k = e.title + '|' + e.start.getTime(); if (seen[k]) return false; return (seen[k] = true);
-        });
-        state.calUpdated = new Date();
+        }).sort(function (a, b) { return (a.start - b.start) || (b.allDay - a.allDay); });
+        S.calUpdated = new Date();
       }
-      state.calError = errors.length ? errors.join(' · ') : null;
-      renderAgenda();
+      S.calError = errors.length ? errors.join(' · ') : null;
+      renderAll();
     });
   }
+  function eventsOn(day) {
+    var d1 = addDays(day, 1);
+    return S.events.filter(function (e) { return e.start < d1 && e.end > day; });
+  }
+  function busyMinutes(day) {
+    var d1 = addDays(day, 1), tot = 0;
+    eventsOn(day).forEach(function (e) { if (!e.allDay) tot += (Math.min(e.end, d1) - Math.max(e.start, day)) / 60000; });
+    return tot;
+  }
+  function freeBlocks(day, fromH, toH, after) {
+    var start = new Date(day); start.setHours(fromH, 0, 0, 0);
+    var end = new Date(day); end.setHours(toH, 0, 0, 0);
+    if (after && after > start) start = new Date(after);
+    var busy = eventsOn(day).filter(function (e) { return !e.allDay; }).sort(function (a, b) { return a.start - b.start; });
+    var out = [], cur = start;
+    busy.forEach(function (e) {
+      if (e.start > cur) out.push({ s: new Date(cur), e: new Date(Math.min(e.start, end)) });
+      if (e.end > cur) cur = new Date(e.end);
+    });
+    if (cur < end) out.push({ s: cur, e: end });
+    return out.filter(function (b) { return b.e - b.s >= 45 * 60000; });
+  }
+  function period(d) { var h = d.getHours(); return h < 12 ? 'de manhã' : h < 18 ? 'à tarde' : 'à noite'; }
 
   function evRow(e, d0, now) {
-    var past = !e.allDay && e.end <= now;
-    var live = !e.allDay && e.start <= now && e.end > now;
+    var past = !e.allDay && e.end <= now, live = !e.allDay && e.start <= now && e.end > now;
     var time = e.allDay ? 'dia todo' : (e.start < d0 ? 'até ' + hm(e.end) : hm(e.start));
-    return '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '">' +
-      '<span class="tm">' + time + '</span><i class="dot" style="background:' + (past ? 'var(--dim)' : e.color) + '"></i>' +
-      '<span class="t">' + esc(e.title) + '</span><span class="loc">' + (e.location ? esc(e.location.split(',')[0]) : '') + '</span></div>';
+    return '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '"><span class="tm">' + time + '</span>' +
+      '<i class="dot" style="background:' + (past ? 'var(--dim)' : e.color) + '"></i><span class="t">' + esc(e.title) + '</span>' +
+      '<span class="loc">' + (e.location ? esc(e.location.split(',')[0]) : '') + '</span></div>';
   }
   function dayLabel(d0, today) {
     var diff = Math.round((d0 - today) / 86400000);
     if (diff === 0) return ['Hoje', ''];
     if (diff === 1) return ['Amanhã', ''];
-    if (diff < 7) return [cap(DIAS[d0.getDay()]), ''];
-    return [cap(DIAS_CURTO[d0.getDay()]) + ', ' + d0.getDate() + ' ' + MESES[d0.getMonth()].slice(0, 3), 'em ' + diff + ' dias'];
+    if (diff < 7) return [dayName(d0), ''];
+    return [cap(DC[d0.getDay()]) + ', ' + d0.getDate() + ' ' + MESES[d0.getMonth()].slice(0, 3), 'em ' + diff + ' dias'];
   }
 
-  function renderAgenda() {
-    var now = new Date(), today = dayStart(now), tomorrow = addDays(today, 1);
-    var evs = state.events.slice().sort(function (a, b) {
-      return (a.start - b.start) || (b.allDay - a.allDay);
-    });
-    // Hoje: sempre aparece
-    var todayEvs = evs.filter(function (e) { return e.start < tomorrow && e.end > today; });
-    var html = '<div class="day"><div class="day-h"><b>Hoje</b><small>' +
-      today.getDate() + ' ' + MESES[today.getMonth()].slice(0, 3) + '</small></div>';
-    html += todayEvs.length ? todayEvs.map(function (e) { return evRow(e, today, now); }).join('')
-      : '<div class="ev empty">Nada marcado hoje</div>';
-    html += '</div>';
-
-    // Próximos: os N compromissos seguintes, quando forem
-    var next = evs.filter(function (e) { return e.start >= tomorrow; }).slice(0, CONFIG.maxUpcoming || 12);
-    if (!next.length) {
-      html += '<div class="day"><div class="ev empty">Nenhum compromisso nos próximos ' + (CONFIG.lookAheadDays || 60) + ' dias</div></div>';
-    }
-    var groups = [];
-    next.forEach(function (e) {
-      var d0 = dayStart(e.start), g = groups[groups.length - 1];
-      if (!g || g.day.getTime() !== d0.getTime()) groups.push(g = { day: d0, evs: [] });
-      g.evs.push(e);
-    });
-    groups.forEach(function (g) {
-      var lbl = dayLabel(g.day, today);
-      html += '<div class="day"><div class="day-h"><b>' + lbl[0] + '</b><small>' +
-        (lbl[1] || (g.day.getDate() + ' ' + MESES[g.day.getMonth()].slice(0, 3))) + '</small></div>' +
-        g.evs.map(function (e) { return evRow(e, g.day, now); }).join('') + '</div>';
-    });
-    $('agenda').innerHTML = html;
-
-    var upcoming = evs.filter(function (e) { return !e.allDay && e.end > now; })[0];
-    if (upcoming) {
-      var mins = Math.round((upcoming.start - now) / 60000), when;
-      if (mins <= 0) when = 'Agora';
-      else if (mins < 60) when = 'Próximo · em ' + mins + ' min';
-      else if (upcoming.start < addDays(today, 1)) when = 'Próximo · hoje';
-      else if (upcoming.start < addDays(today, 2)) when = 'Próximo · amanhã';
-      else if (upcoming.start < addDays(today, 7)) when = 'Próximo · ' + DIAS[upcoming.start.getDay()].split('-')[0];
-      else when = 'Próximo · ' + DIAS_CURTO[upcoming.start.getDay()] + ', ' + upcoming.start.getDate() + ' ' + MESES[upcoming.start.getMonth()].slice(0, 3);
-      $('next-title').textContent = upcoming.title;
-      $('next-when').textContent = when;
-      $('next-sub').textContent = hm(upcoming.start) + ' – ' + hm(upcoming.end) + (upcoming.location ? ' · ' + upcoming.location.split(',')[0] : '');
-      $('next').className = mins <= 15 ? 'soon' : '';
-    } else {
-      $('next').className = 'hidden';
-    }
-    renderStatus();
-  }
-
-  // ---------- Mercados ----------
-  function fmt(n, dec) { return n.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
-  function mkCell(label, value, pct) {
-    var cls = pct > 0.005 ? 'up' : pct < -0.005 ? 'down' : '';
-    var sign = pct > 0 ? '+' : '';
-    return '<div class="mk"><div class="n">' + label + '</div><div class="v">' + value + '</div>' +
-      '<div class="c ' + cls + '">' + (pct == null || isNaN(pct) ? '—' : sign + fmt(pct, 2) + '%') + '</div></div>';
-  }
-  function yahoo(sym) {
-    return fetchText('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?range=1d&interval=1d')
-      .then(function (t) {
-        var m = JSON.parse(t).chart.result[0].meta, prev = m.chartPreviousClose || m.previousClose;
-        var pct = m.regularMarketChangePercent != null ? m.regularMarketChangePercent : (prev ? (m.regularMarketPrice / prev - 1) * 100 : null);
-        return { price: m.regularMarketPrice, pct: pct };
-      });
-  }
-  var MK = {};
-  function loadMarkets() {
-    if (CONFIG.markets === false) return;
-    var jobs = [
-      fetchText('https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL').then(function (t) {
-        var d = JSON.parse(t);
-        MK.USD = { v: fmt(+d.USDBRL.bid, 2), p: +d.USDBRL.pctChange };
-        MK.EUR = { v: fmt(+d.EURBRL.bid, 2), p: +d.EURBRL.pctChange };
-        MK.BTC = { v: fmt(+d.BTCBRL.bid / 1000, 0) + ' mil', p: +d.BTCBRL.pctChange };
-      }),
-      yahoo('^BVSP').then(function (r) { MK.IBOV = { v: fmt(r.price / 1000, 1) + ' mil', p: r.pct }; }),
-      yahoo('^IXIC').then(function (r) { MK.NASDAQ = { v: fmt(r.price, 0), p: r.pct }; })
-    ].map(function (p) { return p.catch(function () {}); });
-    Promise.all(jobs).then(renderMarkets);
-  }
-  function renderMarkets() {
-    var order = [['USD', 'Dólar'], ['EUR', 'Euro'], ['BTC', 'Bitcoin'], ['IBOV', 'Ibov'], ['NASDAQ', 'Nasdaq']];
-    if (DEMO && !MK.USD) MK = { USD: { v: '5,56', p: -1.65 }, EUR: { v: '6,08', p: -1.96 }, BTC: { v: '337 mil', p: 0.64 }, IBOV: { v: '176,6 mil', p: -0.13 }, NASDAQ: { v: '19.842', p: 0.52 } };
-    var html = order.map(function (o) { var m = MK[o[0]]; return mkCell(o[1], m ? m.v : '—', m ? m.p : null); }).join('');
-    $('markets').innerHTML = html;
-    $('markets').className = '';
-  }
-
-  // ---------- Clima ----------
-  var WMO = {
-    0: ['Céu limpo', 'sun'], 1: ['Poucas nuvens', 'sun'], 2: ['Parcialmente nublado', 'part'], 3: ['Nublado', 'cloud'],
+  // ============================================================
+  //  CLIMA
+  // ============================================================
+  var WMO = { 0: ['Céu limpo', 'sun'], 1: ['Poucas nuvens', 'sun'], 2: ['Parcialmente nublado', 'part'], 3: ['Nublado', 'cloud'],
     45: ['Neblina', 'fog'], 48: ['Neblina', 'fog'], 51: ['Garoa fraca', 'rain'], 53: ['Garoa', 'rain'], 55: ['Garoa forte', 'rain'],
     61: ['Chuva fraca', 'rain'], 63: ['Chuva', 'rain'], 65: ['Chuva forte', 'rain'], 80: ['Pancadas fracas', 'rain'],
-    81: ['Pancadas de chuva', 'rain'], 82: ['Pancadas fortes', 'rain'], 95: ['Tempestade', 'storm'], 96: ['Tempestade', 'storm'], 99: ['Tempestade', 'storm']
-  };
-  var CLOUD = '<path d="M7 16a4 4 0 1 1 .7-7.94A5.5 5.5 0 0 1 18 10a3.5 3.5 0 0 1 0 7H7"/>';
-  var ICONS = {
-    sun: '<circle cx="12" cy="12" r="4.2" stroke="var(--accent)"/><path stroke="var(--accent)" d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
-    cloud: CLOUD,
-    part: '<path stroke="var(--accent)" d="M8.5 3.5v1.2M3.9 5.4l.9.9M2.5 10h1.2M12.2 6.3a4 4 0 0 0-7 3.3"/>' + CLOUD,
-    rain: CLOUD + '<path stroke="var(--accent)" d="M9 19l-1 2M13 19l-1 2M17 19l-1 2"/>',
-    storm: CLOUD + '<path stroke="var(--accent)" d="M13 17l-2 3h3l-2 3"/>',
-    fog: '<path d="M4 9h16M3 13h18M5 17h14"/>'
-  };
-  function wmo(code) { return WMO[code] || (code >= 71 && code <= 86 ? ['Frio intenso', 'cloud'] : ['—', 'cloud']); }
-  function icon(name, size, sw) { return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="var(--text)" stroke-width="' + (sw || 1) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + '</svg>'; }
-
-  // Códigos do wttr.in (WWO) -> ícone
+    81: ['Pancadas de chuva', 'rain'], 82: ['Pancadas fortes', 'rain'], 95: ['Tempestade', 'storm'], 96: ['Tempestade', 'storm'], 99: ['Tempestade', 'storm'] };
+  function wmo(c) { return WMO[c] || ['—', 'cloud']; }
   function wwoIcon(c) {
     c = +c;
-    if (c === 113) return 'sun';
-    if (c === 116) return 'part';
-    if (c === 119 || c === 122) return 'cloud';
-    if ([143, 248, 260].indexOf(c) >= 0) return 'fog';
-    if ([200, 386, 389, 392, 395].indexOf(c) >= 0) return 'storm';
-    if ([176, 263, 266, 281, 284, 293, 296, 299, 302, 305, 308, 311, 314, 353, 356, 359].indexOf(c) >= 0) return 'rain';
-    return 'cloud';
+    if (c === 113) return 'sun'; if (c === 116) return 'part'; if (c === 119 || c === 122) return 'cloud';
+    if ([143, 248, 260].indexOf(c) >= 0) return 'fog'; if ([200, 386, 389, 392, 395].indexOf(c) >= 0) return 'storm';
+    return [176, 263, 266, 281, 284, 293, 296, 299, 302, 305, 308, 311, 314, 353, 356, 359].indexOf(c) >= 0 ? 'rain' : 'cloud';
   }
-  function ymdDate(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-
+  function ymd(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function fromOpenMeteo(d) {
-    var c = d.current, info = wmo(c.weather_code), days = [];
-    for (var i = 1; i < d.daily.time.length; i++) {
-      days.push({ date: ymdDate(d.daily.time[i]), icon: wmo(d.daily.weather_code[i])[1],
-        max: d.daily.temperature_2m_max[i], min: d.daily.temperature_2m_min[i], rain: d.daily.precipitation_probability_max[i] || 0 });
-    }
-    return { temp: c.temperature_2m, feels: c.apparent_temperature, desc: info[0], icon: info[1], days: days, src: 'Open-Meteo' };
+    var c = d.current, info = wmo(c.weather_code), days = [], hours = [], today = d.daily.time[0];
+    for (var i = 1; i < d.daily.time.length; i++) days.push({ date: ymd(d.daily.time[i]), icon: wmo(d.daily.weather_code[i])[1],
+      max: d.daily.temperature_2m_max[i], min: d.daily.temperature_2m_min[i], rain: d.daily.precipitation_probability_max[i] || 0 });
+    d.hourly.time.forEach(function (t, i) { if (t.slice(0, 10) === today) hours.push({ h: +t.slice(11, 13), t: d.hourly.temperature_2m[i], p: d.hourly.precipitation_probability[i] || 0 }); });
+    return { temp: c.temperature_2m, feels: c.apparent_temperature, desc: info[0], icon: info[1], days: days, hours: hours,
+      max: d.daily.temperature_2m_max[0], min: d.daily.temperature_2m_min[0] };
   }
   function fromWttr(d) {
-    var c = d.current_condition[0], days = [];
+    var c = d.current_condition[0], days = [], hours = [];
     var desc = (c.lang_pt && c.lang_pt[0] && c.lang_pt[0].value) || (c.weatherDesc && c.weatherDesc[0].value) || '';
+    (d.weather[0].hourly || []).forEach(function (x) { hours.push({ h: Math.round(+x.time / 100), t: +x.tempC, p: +x.chanceofrain || 0 }); });
     for (var i = 1; i < d.weather.length; i++) {
-      var w = d.weather[i], h = w.hourly || [], rain = 0, mid = h[Math.floor(h.length / 2)] || h[0] || {};
+      var w = d.weather[i], h = w.hourly || [], rain = 0, mid = h[Math.floor(h.length / 2)] || {};
       h.forEach(function (x) { rain = Math.max(rain, +x.chanceofrain || 0); });
-      days.push({ date: ymdDate(w.date), icon: wwoIcon(mid.weatherCode), max: +w.maxtempC, min: +w.mintempC, rain: rain });
+      days.push({ date: ymd(w.date), icon: wwoIcon(mid.weatherCode), max: +w.maxtempC, min: +w.mintempC, rain: rain });
     }
-    return { temp: +c.temp_C, feels: +c.FeelsLikeC, desc: desc, icon: wwoIcon(c.weatherCode), days: days, src: 'wttr.in' };
+    return { temp: +c.temp_C, feels: +c.FeelsLikeC, desc: desc, icon: wwoIcon(c.weatherCode), days: days, hours: hours,
+      max: +d.weather[0].maxtempC, min: +d.weather[0].mintempC };
   }
-
   function loadWeather() {
     var w = CONFIG.weather;
-        var om = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
-      '&current=temperature_2m,weather_code,apparent_temperature' +
-      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
-      '&timezone=America%2FSao_Paulo&forecast_days=5';
+    var om = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
+      '&current=temperature_2m,weather_code,apparent_temperature&hourly=temperature_2m,precipitation_probability' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FSao_Paulo&forecast_days=5';
     var wt = 'https://wttr.in/' + w.lat + ',' + w.lon + '?format=j1&lang=pt';
     fetchText(om).then(function (t) { return fromOpenMeteo(JSON.parse(t)); })
       .catch(function () { return fetchText(wt).then(function (t) { return fromWttr(JSON.parse(t)); }); })
       .then(function (n) {
-        state.wError = null; renderWeather(n);
-        try { localStorage.setItem('painel-weather', JSON.stringify({ at: Date.now(), n: n })); } catch (e) {}
+        S.wx = n; S.wxError = null; renderAll();
+        try { localStorage.setItem('painel-wx', JSON.stringify(n)); } catch (e) {}
       })
       .catch(function (e) {
-        if (DEMO) { renderWeather(fromOpenMeteo(demoWeather())); return; }
-        var cached = null;
-        try { cached = JSON.parse(localStorage.getItem('painel-weather')); } catch (err) {}
-        if (cached && !state.wUpdated) {
-          cached.n.days.forEach(function (d) { d.date = new Date(d.date); });
-          renderWeather(cached.n);
-        }
-        state.wError = e.message; renderStatus();
-        setTimeout(loadWeather, 5 * 60000); // tenta de novo em 5 min
+        if (DEMO) { S.wx = demoWeather(); renderAll(); return; }
+        if (!S.wx) { try { var c = JSON.parse(localStorage.getItem('painel-wx')); c.days.forEach(function (d) { d.date = new Date(d.date); }); S.wx = c; } catch (err) {} }
+        S.wxError = e.message; renderAll(); setTimeout(loadWeather, 5 * 60000);
       });
   }
+  var CLOUD = '<path d="M7 16a4 4 0 1 1 .7-7.94A5.5 5.5 0 0 1 18 10a3.5 3.5 0 0 1 0 7H7"/>';
+  var ICONS = {
+    sun: '<circle cx="12" cy="12" r="4.2" stroke="var(--accent)"/><path stroke="var(--accent)" d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+    cloud: CLOUD, part: '<path stroke="var(--accent)" d="M8.5 3.5v1.2M3.9 5.4l.9.9M2.5 10h1.2M12.2 6.3a4 4 0 0 0-7 3.3"/>' + CLOUD,
+    rain: CLOUD + '<path stroke="var(--accent)" d="M9 19l-1 2M13 19l-1 2M17 19l-1 2"/>',
+    storm: CLOUD + '<path stroke="var(--accent)" d="M13 17l-2 3h3l-2 3"/>', fog: '<path d="M4 9h16M3 13h18M5 17h14"/>'
+  };
+  function icon(name, size) { return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="var(--text)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || CLOUD) + '</svg>'; }
 
-  function renderWeather(n) {
-    $('w-icon').innerHTML = icon(n.icon, 76, 1);
-    $('w-temp').textContent = Math.round(n.temp) + '°';
-    $('w-desc').textContent = n.desc + ' · sensação ' + Math.round(n.feels) + '°';
-    $('w-days').innerHTML = n.days.slice(0, 4).map(function (d) {
-      return '<div class="wd"><div class="n">' + DIAS_CURTO[d.date.getDay()] + '</div><div class="mx">' + Math.round(d.max) + '°</div><div>' + Math.round(d.min) + '°</div></div>';
-    }).join('');
-    state.wUpdated = new Date();
+  // ============================================================
+  //  MERCADOS
+  // ============================================================
+  var SYMS = { USD: 'USDBRL=X', EUR: 'EURBRL=X', BTC: 'BTC-BRL', IBOV: '^BVSP', NASDAQ: '^IXIC' };
+  var MK_ORDER = [['USD', 'Dólar'], ['EUR', 'Euro'], ['BTC', 'Bitcoin'], ['IBOV', 'Ibov'], ['NASDAQ', 'Nasdaq']];
+  function yahoo(sym, range, interval) {
+    return fetchText('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?range=' + range + '&interval=' + interval)
+      .then(function (t) { return JSON.parse(t).chart.result[0]; });
+  }
+  function loadMarkets() {
+    if (DEMO) { S.mk = demoMarkets(); renderAll(); return; }
+    var jobs = [
+      fetchText('https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL').then(function (t) {
+        var d = JSON.parse(t);
+        S.mk.USD = { v: fmt(+d.USDBRL.bid, 2), p: +d.USDBRL.pctChange };
+        S.mk.EUR = { v: fmt(+d.EURBRL.bid, 2), p: +d.EURBRL.pctChange };
+        S.mk.BTC = { v: fmt(+d.BTCBRL.bid / 1000, 0) + ' mil', p: +d.BTCBRL.pctChange };
+      }),
+      yahoo('^BVSP', '1d', '1d').then(function (r) { var m = r.meta; S.mk.IBOV = { v: fmt(m.regularMarketPrice / 1000, 1) + ' mil', p: pctOf(m) }; }),
+      yahoo('^IXIC', '1d', '1d').then(function (r) { var m = r.meta; S.mk.NASDAQ = { v: fmt(m.regularMarketPrice, 0), p: pctOf(m) }; })
+    ].map(function (p) { return p.catch(function () {}); });
+    Promise.all(jobs).then(renderAll);
+  }
+  function pctOf(m) {
+    if (m.regularMarketChangePercent != null) return m.regularMarketChangePercent;
+    var prev = m.chartPreviousClose || m.previousClose; return prev ? (m.regularMarketPrice / prev - 1) * 100 : null;
+  }
+  function loadSparks() {
+    if (DEMO) return;
+    Object.keys(SYMS).forEach(function (k) {
+      yahoo(SYMS[k], '5d', '60m').then(function (r) {
+        var c = (r.indicators.quote[0].close || []).filter(function (v) { return v != null; });
+        var step = Math.max(1, Math.floor(c.length / 40)), out = [];
+        for (var i = 0; i < c.length; i += step) out.push(c[i]);
+        if (c.length) out.push(c[c.length - 1]);
+        S.spark[k] = out; renderAll();
+      }).catch(function () {});
+    });
+  }
+  function spark(vals, w, h, color) {
+    if (!vals || vals.length < 2) return '<svg width="' + w + '" height="' + h + '"></svg>';
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), rg = mx - mn || 1;
+    var pts = vals.map(function (v, i) { return (i / (vals.length - 1) * w).toFixed(1) + ',' + (h - 2 - (v - mn) / rg * (h - 4)).toFixed(1); }).join(' ');
+    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="' + color + '" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  }
+  function pctTxt(p) { return p == null || isNaN(p) ? '—' : (p > 0 ? '+' : '') + fmt(p, 2) + '%'; }
+  function pctCls(p) { return p > 0.005 ? 'up' : p < -0.005 ? 'down' : ''; }
+
+  // ============================================================
+  //  BRIEFING (gerado todo dia às 6h)
+  // ============================================================
+  function loadBrief() {
+    var base = (window.PAINEL && PAINEL.base) || './';
+    fetchText(base + 'briefing.json').then(function (t) { S.brief = JSON.parse(t); renderAll(); }).catch(function () {});
+  }
+
+  // ============================================================
+  //  INSIGHTS calculados a partir da agenda, clima e mercado
+  // ============================================================
+  function localInsights() {
+    var now = new Date(), today = dayStart(now), out = [];
+    var fb = freeBlocks(today, 8, 22, now).sort(function (a, b) { return (b.e - b.s) - (a.e - a.s); })[0];
+    if (fb) out.push({ title: 'Você tem ' + dur((fb.e - fb.s) / 60000) + ' livres ' + period(fb.s) + '.', body: 'Entre ' + hm(fb.s) + ' e ' + hm(fb.e) + '. Um bom bloco para foco profundo — estudo, leitura ou o que está adiado.' });
+    var best = null, total = 0;
+    for (var i = 0; i < 7; i++) { var d = addDays(today, i), m = busyMinutes(d); total += m; if (!best || m > best.m) best = { d: d, m: m }; }
+    if (best && best.m >= 180) out.push({ title: (best.d.getTime() === today.getTime() ? 'Hoje' : dayName(best.d)) + ' é o dia mais cheio dos próximos 7.', body: dur(best.m) + ' em compromissos. ' + (best.d > today ? 'Vale adiantar o que puder antes.' : 'Proteja intervalos curtos entre um e outro.') });
+    var dl = S.events.filter(function (e) { return e.start > now && e.start < addDays(today, 15) && /prova|entrega|prazo|deadline|exame|apresenta/i.test(e.title); })[0];
+    if (dl) { var dd = Math.round((dayStart(dl.start) - today) / 86400000); out.push({ title: esc(dl.title) + (dd === 0 ? ' é hoje.' : dd === 1 ? ' é amanhã.' : ' em ' + dd + ' dias.'), body: 'Prazo à vista: ' + dayName(dl.start).toLowerCase() + ', ' + dl.start.getDate() + ' de ' + MESES[dl.start.getMonth()] + '.' }); }
+    if (S.wx && S.wx.hours) {
+      var rain = S.wx.hours.filter(function (x) { return x.h >= now.getHours(); }).sort(function (a, b) { return b.p - a.p; })[0];
+      if (rain && rain.p >= 50) out.push({ title: 'Leve guarda-chuva.', body: rain.p + '% de chance de chuva por volta das ' + rain.h + 'h.' });
+    }
+    var mv = MK_ORDER.map(function (o) { return { n: o[1], p: S.mk[o[0]] && S.mk[o[0]].p }; }).filter(function (x) { return x.p != null && Math.abs(x.p) >= 1.5; })
+      .sort(function (a, b) { return Math.abs(b.p) - Math.abs(a.p); })[0];
+    if (mv) out.push({ title: mv.n + (mv.p > 0 ? ' sobe ' : ' cai ') + fmt(Math.abs(mv.p), 1) + '% hoje.', body: 'O maior movimento entre os ativos que você acompanha.' });
+    return out;
+  }
+
+  // ============================================================
+  //  RENDER — MANHÃ
+  // ============================================================
+  function renderManha() {
+    var now = new Date(), today = dayStart(now), H0 = 7, H1 = 23, span = (H1 - H0) * 60;
+    function x(d) { return Math.max(0, Math.min(100, ((d.getHours() * 60 + d.getMinutes()) - H0 * 60) / span * 100)); }
+    var evs = eventsOn(today).filter(function (e) { return !e.allDay; }), html = '<div class="tl-axis"></div>', lanes = [];
+    var fbs = freeBlocks(today, 8, 22);
+    fbs.filter(function (b) { return b.e - b.s >= 90 * 60000; }).forEach(function (b) {
+      html += '<div class="tl-free" style="left:' + x(b.s) + '%;width:' + (x(b.e) - x(b.s)) + '%">Livre · ' + hm(b.s) + ' – ' + hm(b.e) + '</div>';
+    });
+    evs.forEach(function (e) {
+      var lane = 0; while (lanes[lane] && lanes[lane] > e.start) lane++; lanes[lane] = e.end;
+      var top = lane ? 76 : 28, s = e.start < today ? today : e.start;
+      html += '<div class="tl-ev' + (e.end <= now ? ' past' : '') + '" style="left:' + x(s) + '%;width:' + Math.max(2.5, x(e.end) - x(s)) + '%;top:' + top + 'px;' + (lane ? 'height:30px;padding:5px 10px;font-size:15px;' : '') + 'background:' + e.color + '">' + esc(e.title) + '</div>';
+    });
+    if (now.getHours() >= H0 && now.getHours() < H1) html += '<div class="tl-now" style="left:' + x(now) + '%"><span>AGORA</span></div>';
+    html += '<div class="tl-hours">';
+    for (var h = H0; h <= H1; h += 2) html += '<span style="left:' + ((h - H0) / (H1 - H0) * 100) + '%">' + pad(h) + 'h</span>';
+    setHTML('mm-timeline', html + '</div>');
+    var big = freeBlocks(today, 8, 22, now).sort(function (a, b) { return (b.e - b.s) - (a.e - a.s); })[0];
+    setText('mm-free', !evs.length ? 'Dia livre · nada marcado' : big ? dur((big.e - big.s) / 60000) + ' livres ' + period(big.s) + ' · bom bloco para foco' : 'Dia cheio · priorize o essencial');
+
+    var w = S.wx;
+    if (w) {
+      setText('mm-temp', Math.round(w.temp) + '°');
+      setText('mm-range', 'máx ' + Math.round(w.max) + '° · mín ' + Math.round(w.min) + '° · ' + w.desc.toLowerCase());
+      var hrs = (w.hours || []).filter(function (x) { return x.h >= 6; });
+      if (hrs.length > 1) {
+        var W = 560, Hh = 130, ts = hrs.map(function (x) { return x.t; }), mn = Math.min.apply(null, ts) - 1, mx = Math.max.apply(null, ts) + 1;
+        var hx = function (hh) { return (hh - 6) / 17 * W; }, ty = function (t) { return 96 - (t - mn) / (mx - mn) * 80; };
+        var svg = '<svg width="' + W + '" height="' + Hh + '" viewBox="0 0 ' + W + ' ' + Hh + '" fill="none" aria-hidden="true">';
+        hrs.forEach(function (p) { if (p.p >= 20) svg += '<rect x="' + (hx(p.h) - 9) + '" y="' + (104 - p.p / 100 * 40) + '" width="18" height="' + (p.p / 100 * 40) + '" rx="3" fill="var(--rain)" opacity="0.25"/>'; });
+        svg += '<polyline points="' + hrs.map(function (p) { return hx(p.h).toFixed(1) + ',' + ty(p.t).toFixed(1); }).join(' ') + '" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/>';
+        var nh = now.getHours() + now.getMinutes() / 60, cur = hrs.filter(function (p) { return p.h <= nh; }).pop();
+        if (cur && nh <= 23) svg += '<circle cx="' + hx(nh) + '" cy="' + ty(cur.t) + '" r="5" fill="var(--warn)"/>';
+        [6, 10, 14, 18, 22].forEach(function (hh) { svg += '<text x="' + hx(hh) + '" y="126" fill="var(--dim)" font-size="14" font-family="inherit" text-anchor="' + (hh === 6 ? 'start' : hh === 22 ? 'end' : 'middle') + '">' + hh + 'h</text>'; });
+        setHTML('mm-tchart', svg + '</svg>');
+      }
+      var rain = (w.hours || []).filter(function (x) { return x.h >= now.getHours(); }).sort(function (a, b) { return b.p - a.p; })[0];
+      setText('mm-tip', rain && rain.p >= 40 ? 'Leve guarda-chuva · ' + rain.p + '% de chuva por volta das ' + rain.h + 'h' : 'Sem chuva relevante prevista para hoje');
+    }
+
+    setHTML('mm-markets', MK_ORDER.map(function (o) {
+      var m = S.mk[o[0]], p = m ? m.p : null, col = p > 0 ? 'var(--up)' : p < 0 ? 'var(--down)' : 'var(--muted)';
+      return '<div class="mkr"><span class="n">' + o[1] + '</span>' + spark(S.spark[o[0]], 140, 30, col) + '<span class="v">' + (m ? m.v : '—') + '</span><span class="c ' + pctCls(p) + '">' + pctTxt(p) + '</span></div>';
+    }).join(''));
+
+    var b = S.brief;
+    setHTML('mm-news', b && b.news && b.news.length ? b.news.slice(0, 3).map(function (n) { return '<div class="news"><b>' + esc(n.source) + '</b><span>' + esc(n.title) + '</span></div>'; }).join('')
+      : '<div class="news"><span class="muted">As manchetes do dia chegam às 6h.</span></div>');
+    setHTML('mm-words', b && b.words ? b.words.slice(0, 2).map(function (wd) {
+      return '<div class="word"><small>' + (wd.lang || '').toUpperCase() + '</small><b>' + esc(wd.word) + '</b><span>' + esc(wd.meaning) + '</span></div>';
+    }).join('') : '');
+  }
+
+  // ============================================================
+  //  RENDER — DIA
+  // ============================================================
+  function cardItems() {
+    var b = S.brief || {}, items = [];
+    localInsights().forEach(function (i) { items.push({ kind: 'Insight', title: i.title, body: i.body }); });
+    (b.insights || []).forEach(function (i) { items.push({ kind: 'Insight', title: i.title, body: i.body }); });
+    (b.words || []).forEach(function (w) { items.push({ kind: w.lang === 'en' ? 'Vocabulário · inglês' : 'Vocabulário · português', title: w.word + (w.class ? '  ·  ' + w.class : ''), body: w.meaning + (w.example ? ' — “' + w.example + '”' : '') }); });
+    (b.news || []).forEach(function (n) { items.push({ kind: 'Notícia · ' + n.source, title: n.title, body: n.summary || '' }); });
+    if (b.quote) items.push({ kind: 'Para pensar', title: '“' + b.quote.text + '”', body: '— ' + b.quote.author });
+    return items;
+  }
+  function renderCard() {
+    var items = cardItems();
+    if (!items.length) { $('md-card').style.visibility = 'hidden'; return; }
+    $('md-card').style.visibility = 'visible';
+    var i = ((S.card % items.length) + items.length) % items.length, it = items[i];
+    setText('md-card-kind', it.kind); setText('md-card-title', it.title); setText('md-card-body', it.body);
+    var dots = '', n = Math.min(items.length, 12);
+    for (var k = 0; k < n; k++) dots += '<i' + (k === i % n ? ' class="on"' : '') + '></i>';
+    setHTML('md-card-dots', dots);
+  }
+  function renderDia() {
+    var now = new Date(), today = dayStart(now), tomorrow = addDays(today, 1), w = S.wx;
+    setText('md-wx', w ? Math.round(w.temp) + '° · ' + w.desc.toLowerCase() : '');
+    var up = S.events.filter(function (e) { return !e.allDay && e.end > now; })[0];
+    if (up) {
+      var mins = Math.round((up.start - now) / 60000), when;
+      if (mins <= 0) when = 'Agora';
+      else if (mins < 60) when = 'Próximo · em ' + mins + ' min';
+      else if (up.start < tomorrow) when = 'Próximo · em ' + dur(mins);
+      else if (up.start < addDays(today, 2)) when = 'Próximo · amanhã';
+      else when = 'Próximo · ' + dayName(up.start).toLowerCase() + ', ' + up.start.getDate() + ' ' + MESES[up.start.getMonth()].slice(0, 3);
+      setText('md-next-when', when); setText('md-next-title', up.title);
+      setText('md-next-sub', hm(up.start) + ' – ' + hm(up.end) + (up.location ? ' · ' + up.location.split(',')[0] : ''));
+      $('md-next').className = mins <= 15 ? 'soon' : '';
+    } else $('md-next').className = 'hidden';
+    renderCard();
+    setHTML('md-markets', MK_ORDER.map(function (o) {
+      var m = S.mk[o[0]]; return '<div class="mk"><div class="n">' + o[1] + '</div><div class="v">' + (m ? m.v : '—') + '</div><div class="c ' + pctCls(m && m.p) + '">' + pctTxt(m && m.p) + '</div></div>';
+    }).join(''));
+
+    // agenda: hoje + próximos
+    var todayEvs = eventsOn(today);
+    var html = '<div class="day"><div class="day-h"><b>Hoje</b><small>' + today.getDate() + ' ' + MESES[today.getMonth()].slice(0, 3) + '</small></div>' +
+      (todayEvs.length ? todayEvs.map(function (e) { return evRow(e, today, now); }).join('') : '<div class="ev empty">Nada marcado hoje</div>') + '</div>';
+    var next = S.events.filter(function (e) { return e.start >= tomorrow; }).slice(0, CONFIG.maxUpcoming || 10), groups = [];
+    next.forEach(function (e) { var d0 = dayStart(e.start), g = groups[groups.length - 1]; if (!g || g.day.getTime() !== d0.getTime()) groups.push(g = { day: d0, evs: [] }); g.evs.push(e); });
+    groups.forEach(function (g) {
+      var l = dayLabel(g.day, today);
+      html += '<div class="day"><div class="day-h"><b>' + l[0] + '</b><small>' + (l[1] || g.day.getDate() + ' ' + MESES[g.day.getMonth()].slice(0, 3)) + '</small></div>' + g.evs.map(function (e) { return evRow(e, g.day, now); }).join('') + '</div>';
+    });
+    setHTML('md-agenda', html);
+
+    // semana (seg–dom)
+    var mon = addDays(today, -((today.getDay() + 6) % 7)), mins = [], tot = 0;
+    for (var i = 0; i < 7; i++) { var m = busyMinutes(addDays(mon, i)); mins.push(m); tot += m; }
+    var mx = Math.max.apply(null, mins.concat([240])), top = mins.indexOf(Math.max.apply(null, mins)), ti = (today.getDay() + 6) % 7;
+    setText('md-week-total', dur(tot) + ' no total');
+    setHTML('md-week', mins.map(function (m, i) {
+      var h = m ? Math.max(8, m / mx * 110) : 4, cls = i === top && m ? 'top' : i === ti ? 'today' : '';
+      return '<div class="wk"><em' + (cls === 'top' ? ' class="accent"' : '') + '>' + (m ? dur(m) : '—') + '</em><i class="' + cls + '" style="height:' + h + 'px"></i><b class="' + (i === ti ? 'today' : '') + '">' + DC[(i + 1) % 7].toUpperCase() + '</b></div>';
+    }).join(''));
+  }
+
+  // ============================================================
+  //  RENDER — NOITE
+  // ============================================================
+  function renderNoite() {
+    var now = new Date(), today = dayStart(now), tom = now.getHours() < 5 ? today : addDays(today, 1);
+    var tevs = eventsOn(tom), timed = tevs.filter(function (e) { return !e.allDay && e.start >= tom; });
+    var first = timed[0], last = timed[timed.length - 1];
+    if (first) {
+      var wake = new Date(first.start - (CONFIG.wakeBufferMin || 75) * 60000);
+      setText('mn-tlabel', 'Amanhã começa às ' + hm(first.start));
+      setText('mn-ttitle', first.title + (first.location ? ' · ' + first.location.split(',')[0] : ''));
+      setText('mn-tsub', 'Para chegar com calma, acorde por volta de ' + hm(wake) + '.');
+    } else {
+      setText('mn-tlabel', 'Amanhã');
+      setText('mn-ttitle', tevs.length ? tevs[0].title : 'Dia livre.');
+      setText('mn-tsub', tevs.length ? 'Sem horário marcado.' : 'Nada na agenda — bom dia para avançar no que importa.');
+    }
+    var st = ['<span><b>' + tevs.length + '</b> ' + (tevs.length === 1 ? 'compromisso' : 'compromissos') + '</span>'];
+    if (last) st.push('<span>livre a partir das <b>' + hm(last.end) + '</b></span>');
+    var wd = S.wx && S.wx.days && S.wx.days[0];
+    if (wd) st.push('<span>' + Math.round(wd.max) + '° / ' + Math.round(wd.min) + '°' + (wd.rain >= 50 ? ' · <span style="color:var(--rain)">chuva ' + wd.rain + '%</span>' : '') + '</span>');
+    setHTML('mn-tstats', st.join(''));
+
+    var bm = busyMinutes(today), done = eventsOn(today).filter(function (e) { return !e.allDay && e.end <= now; }).length;
+    var mv = MK_ORDER.map(function (o) { return { n: o[1], p: S.mk[o[0]] && S.mk[o[0]].p }; }).filter(function (x) { return x.p != null; })
+      .sort(function (a, b) { return Math.abs(b.p) - Math.abs(a.p); })[0];
+    setHTML('mn-nums', '<div><b>' + (bm ? dur(bm) : '0h') + '</b><span>em compromissos</span></div><div><b>' + done + '</b><span>' + (done === 1 ? 'evento concluído' : 'eventos concluídos') + '</span></div>' +
+      (mv ? '<div><b class="' + pctCls(mv.p) + '">' + pctTxt(mv.p) + '</b><span>' + mv.n.toLowerCase() + ' no dia</span></div>' : ''));
+
+    var b = S.brief || {}, rv = (b.review && b.review[0]) || (b.words && b.words[0]);
+    if (rv) {
+      var day = b.vocabDay || 1, bars = '';
+      for (var i = 0; i < 14; i++) bars += '<i' + (i >= 14 - Math.min(day, 14) ? ' class="on"' : '') + '></i>';
+      setHTML('mn-review', '<div class="row-between"><span class="label sm">Revisão · ' + (rv.lang === 'en' ? 'inglês' : 'português') + '</span><span class="accent" style="font-size:18px">dia ' + day + ' do vocabulário</span></div>' +
+        '<div class="w">' + esc(rv.word) + '</div><div class="muted" style="font-size:22px">' + (S.reveal ? 'Significado:' : 'Lembra o significado? A resposta aparece em instantes.') + '</div>' +
+        '<div class="ans" style="opacity:' + (S.reveal ? 1 : 0) + '">' + esc(rv.meaning) + '</div>' +
+        (rv.example ? '<div class="ex" style="opacity:' + (S.reveal ? 1 : 0) + '">“' + esc(rv.example) + '”</div>' : '') + '<div class="streak">' + bars + '</div>');
+      $('mn-review').style.display = '';
+    } else $('mn-review').style.display = 'none';
+    setHTML('mn-quote', b.quote ? '<div class="label sm">Para pensar</div><div class="q">“' + esc(b.quote.text) + '”</div><div class="a">— ' + esc(b.quote.author) + '</div>' : '');
+  }
+
+  // ============================================================
+  function renderStatus() {
+    var p = [];
+    if (window.PAINEL) p.push('v' + PAINEL.version + (PAINEL.source !== 'online' ? ' (' + PAINEL.source + ')' : ''));
+    if (DEMO) p.push('prévia com dados de demonstração');
+    if (S.calUpdated) p.push('agenda ' + hm(S.calUpdated));
+    if (S.brief && S.brief.date) p.push('briefing ' + S.brief.date.split('-').reverse().slice(0, 2).join('/'));
+    if (S.calError) p.push('⚠ ' + S.calError);
+    if (S.wxError && !DEMO) p.push('⚠ clima: ' + S.wxError);
+    setText('status', p.join('   ·   '));
+  }
+  function renderAll() {
+    try { renderManha(); } catch (e) { console.log('manha', e); }
+    try { renderDia(); } catch (e) { console.log('dia', e); }
+    try { renderNoite(); } catch (e) { console.log('noite', e); }
     renderStatus();
   }
 
-  function renderStatus() {
-    var parts = [];
-    if (window.PAINEL) parts.push('v' + PAINEL.version + (PAINEL.source !== 'online' ? ' (' + PAINEL.source + ')' : ''));
-    if (DEMO) parts.push('prévia com dados de demonstração');
-    if (state.calUpdated) parts.push('agenda ' + hm(state.calUpdated));
-    if (state.calError) parts.push('⚠ ' + state.calError);
-    if (state.wError && !DEMO) parts.push('⚠ clima: ' + state.wError);
-    $('status').textContent = parts.join('   ·   ');
-  }
-
-  // ---------- Dados de demonstração ----------
-  function at(base, dayOffset, h, m, durMin) {
-    var s = addDays(base, dayOffset); s.setHours(h, m, 0, 0);
-    return { start: s, end: new Date(s.getTime() + durMin * 60000) };
-  }
+  // ---------- Demonstração ----------
   function demoEvents(base) {
     var B = '#F2F0EC', O = '#CDB38B', G = '#6E7C74';
-    var list = [
-      [0, 7, 30, 120, 'Aula', 'Faculdade', O],
-      [0, 12, 0, 60, 'Almoço', '', G],
-      [0, 19, 0, 60, 'Academia', '', B],
-      [1, 9, 0, 90, 'Entrevista', 'Escritório', B],
-      [1, 14, 0, 120, 'Aula', 'Faculdade', O],
-      [2, 10, 0, 60, 'Reunião de projeto', 'Google Meet', G],
-      [3, 8, 0, 180, 'Prova', 'Faculdade', O],
-      [4, 20, 30, 150, 'Jantar', '', B],
-      [12, 15, 0, 60, 'Consulta', '', B]
-    ];
-    var out = list.map(function (r) {
-      var t = at(base, r[0], r[1], r[2], r[3]);
-      return { title: r[4], location: r[5], start: t.start, end: t.end, allDay: false, color: r[6] };
-    });
-    var a = addDays(base, 5);
-    out.push({ title: 'Entrega de trabalho', location: '', start: a, end: addDays(a, 1), allDay: true, color: O });
-    return out;
+    function at(d, h, m, du, t, loc, c) { var s = addDays(base, d); s.setHours(h, m, 0, 0); return { title: t, location: loc, start: s, end: new Date(s.getTime() + du * 60000), allDay: false, color: c }; }
+    var list = [at(0, 7, 30, 100, 'Aula', 'Faculdade', O), at(0, 12, 0, 60, 'Almoço', '', B), at(0, 19, 0, 60, 'Academia', '', B),
+      at(1, 9, 0, 90, 'Entrevista', 'Escritório', B), at(1, 14, 0, 120, 'Aula', 'Faculdade', O), at(2, 8, 0, 240, 'Aulas', 'Faculdade', O),
+      at(2, 14, 0, 180, 'Reunião de projeto', 'Google Meet', B), at(3, 10, 0, 60, 'Mentoria', '', B), at(4, 20, 30, 150, 'Jantar', '', B)];
+    var a = addDays(base, 5); list.push({ title: 'Entrega do trabalho', location: '', start: a, end: addDays(a, 1), allDay: true, color: O });
+    return list;
   }
   function demoWeather() {
-    var t = [], base = new Date();
-    for (var i = 0; i < 5; i++) { var d = addDays(base, i); t.push(d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())); }
-    return { current: { temperature_2m: 26.4, weather_code: 2, apparent_temperature: 28 },
-      daily: { time: t, weather_code: [2, 80, 3, 1, 95], temperature_2m_max: [29, 27, 25, 28, 30],
-        temperature_2m_min: [18, 19, 17, 16, 20], precipitation_probability_max: [10, 70, 30, 5, 85] } };
+    var hours = [], ts = [18, 18, 19, 20, 22, 23, 24, 24, 23, 22, 21, 20, 19, 19, 18, 18, 18, 18];
+    ts.forEach(function (t, i) { hours.push({ h: 6 + i, t: t, p: i >= 8 && i <= 11 ? 70 : 10 }); });
+    var days = []; for (var i = 1; i < 5; i++) days.push({ date: addDays(new Date(), i), icon: 'part', max: 25 + i, min: 18, rain: i === 1 ? 60 : 20 });
+    return { temp: 20, feels: 22, desc: 'Chuva fraca', icon: 'rain', days: days, hours: hours, max: 24, min: 18 };
+  }
+  function demoMarkets() {
+    S.spark = { USD: [5.66, 5.65, 5.63, 5.62, 5.6, 5.58, 5.56], EUR: [6.2, 6.19, 6.16, 6.14, 6.1, 6.08], BTC: [330, 333, 329, 335, 336, 337],
+      IBOV: [177.1, 176.2, 177.4, 176.5, 176.9, 176.6], NASDAQ: [19.6, 19.7, 19.65, 19.78, 19.81, 19.84] };
+    return { USD: { v: '5,56', p: -1.65 }, EUR: { v: '6,08', p: -1.96 }, BTC: { v: '337 mil', p: 0.64 }, IBOV: { v: '176,6 mil', p: -0.13 }, NASDAQ: { v: '19.842', p: 0.52 } };
   }
 
   // ---------- Início ----------
-  applyTheme();
-  keepAwake();
-  tickClock();
-  loadCalendars();
-  loadWeather();
-  setInterval(tickClock, 5000);
-  setInterval(renderAgenda, 60000);
+  applyTheme(); keepAwake(); tick();
+  loadCalendars(); loadWeather(); loadMarkets(); loadSparks(); loadBrief();
+  setInterval(tick, 5000);
+  setInterval(renderAll, 60000);
+  setInterval(function () { S.card++; renderCard(); }, (CONFIG.cardSeconds || 20) * 1000);
+  setInterval(function () { S.reveal = !S.reveal; try { renderNoite(); } catch (e) {} }, 15000);
   setInterval(keepAwake, 5 * 60000);
-  setInterval(loadCalendars, CONFIG.calendarRefreshMin * 60000);
-  setInterval(loadWeather, CONFIG.weatherRefreshMin * 60000);
-  loadMarkets();
+  setInterval(loadCalendars, (CONFIG.calendarRefreshMin || 5) * 60000);
+  setInterval(loadWeather, (CONFIG.weatherRefreshMin || 30) * 60000);
   setInterval(loadMarkets, (CONFIG.marketsRefreshMin || 5) * 60000);
-  setTimeout(function () { location.reload(); }, CONFIG.fullReloadHours * 3600000);
+  setInterval(loadSparks, 30 * 60000);
+  setInterval(loadBrief, 30 * 60000);
+  setTimeout(function () { location.reload(); }, (CONFIG.fullReloadHours || 6) * 3600000);
 })();

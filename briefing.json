@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T21:35:00-03:00",
+  "news": [
+    {
+      "source": "Suno",
+      "title": "Dólar cai quase 4% e fecha a R$ 5,51 com Trabuco confirmado na Fazenda",
+      "summary": "A confirmação de Luiz Carlos Trabuco no comando da Fazenda no próximo governo Lula derrubou o dólar na sexta; na semana, a moeda recuou cerca de 7%."
+    },
+    {
+      "source": "Imirante",
+      "title": "Ibovespa recua 0,13% na sexta, mas sobe 6,13% na semana",
+      "summary": "O índice fechou aos 176.573 pontos depois de tocar 183.625 na abertura; foi a melhor semana da Bolsa desde o primeiro turno das eleições."
+    },
+    {
+      "source": "Ag. Brasil",
+      "title": "Lula sanciona ajuste fiscal que mira superávit em 2027",
+      "summary": "A lei permite bloqueios adicionais de despesas e reduz de 2,5% para 2% o limite de crescimento real dos gastos a partir do ano que vem."
+    },
+    {
+      "source": "InfoMoney",
+      "title": "Governo já prepara segunda rodada do ajuste, com foco em gastos obrigatórios",
+      "summary": "Depois do pacote de cerca de R$ 50 bilhões, a equipe econômica estuda uma PEC para mexer nas despesas obrigatórias, que dependerá de negociação com o Congresso."
+    }
+  ],
+  "insights": [
+    {
+      "title": "Semana de virada no câmbio.",
+      "body": "O dólar recuou cerca de 7% em cinco dias com a definição do novo ministro da Fazenda. Vale acompanhar se o movimento se sustenta nas próximas sessões."
+    },
+    {
+      "title": "Dezembro começa amanhã.",
+      "body": "Bom momento para listar as três entregas que fecham o seu semestre e bloquear tempo para cada uma na agenda."
+    }
+  ],
+  "words": [
+    {
+      "lang": "pt",
+      "word": "parcimônia",
+      "class": "s.f.",
+      "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo",
+      "example": "O novo ministro promete conduzir as contas públicas com parcimônia."
+    },
+    {
+      "lang": "en",
+      "word": "sanguine",
+      "class": "adj.",
+      "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
+      "example": "Investors grew more sanguine after the finance minister was named."
+    }
+  ],
+  "review": [
+    {
+      "lang": "pt",
+      "word": "parcimônia",
+      "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo",
+      "example": "O novo ministro promete conduzir as contas públicas com parcimônia."
+    },
+    {
+      "lang": "en",
+      "word": "sanguine",
+      "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
+      "example": "Investors grew more sanguine after the finance minister was named."
+    }
+  ],
+  "vocabDay": 1,
+  "quote": {
+    "text": "Não é que tenhamos pouco tempo; é que perdemos muito dele.",
+    "author": "Sêneca, Sobre a brevidade da vida"
+  }
+}
