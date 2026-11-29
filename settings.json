@@ -52,5 +52,8 @@
     ]
   },
   "cardSeconds": 20,
-  "wakeBufferMin": 75
+  "wakeBufferMin": 75,
+  "hideTitles": [
+    "est[aá]gio"
+  ]
 }

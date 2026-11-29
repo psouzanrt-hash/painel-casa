@@ -145,8 +145,10 @@
       var ok = lists.filter(function (l) { return l; });
       if (ok.length) {
         var seen = {};
+        var hide = (CONFIG.hideTitles || []).map(function (p) { return new RegExp(p, 'i'); });
         S.events = [].concat.apply([], ok).filter(function (e) {
-          var k = e.title + '|' + e.start.getTime(); if (seen[k]) return false; return (seen[k] = true);
+          if (hide.some(function (r) { return r.test(e.title); })) return false;
+          var k = e.title.trim().toLowerCase() + '|' + e.start.getTime(); if (seen[k]) return false; return (seen[k] = true);
         }).sort(function (a, b) { return (a.start - b.start) || (b.allDay - a.allDay); });
         S.calUpdated = new Date();
       }
