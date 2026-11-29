@@ -22,6 +22,23 @@
   function dayName(d) { return cap(DIAS[d.getDay()].split('-')[0]); }
   function setHTML(id, h) { var el = $(id); if (el) el.innerHTML = h; }
   function setText(id, t) { var el = $(id); if (el) el.textContent = t; }
+  // Sem cortes com "…": primeiro reduz a fonte com elegância; se ainda não couber, quem chama decide mostrar menos itens.
+  function over(el) { return el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1; }
+  function fit(el, min) {
+    if (typeof el === 'string') el = $(el);
+    if (!el || !el.offsetParent) return true;
+    el.style.fontSize = '';
+    var fs = parseFloat(getComputedStyle(el).fontSize);
+    while (over(el) && fs > min) { fs -= 1; el.style.fontSize = fs + 'px'; }
+    return !over(el);
+  }
+  function dropUntilFits(box, itemSel, keep) {
+    if (typeof box === 'string') box = $(box);
+    if (!box || !box.offsetParent) return;
+    var items = box.querySelectorAll(itemSel), i = items.length - 1;
+    while (over(box) && i >= (keep || 0)) { var it = items[i--]; var parent = it.parentNode; parent.removeChild(it);
+      if (parent !== box && parent.classList.contains('day') && !parent.querySelector('.ev')) parent.parentNode.removeChild(parent); }
+  }
 
   // ---------- Tema ----------
   function applyTheme() {
@@ -78,6 +95,7 @@
     if (mode !== S.mode) {
       S.mode = mode;
       MODES.forEach(function (m) { $('m-' + m).className = 'mode' + (m === mode ? ' active' : ''); });
+      setTimeout(function () { try { renderAll(); } catch (e) {} }, 50);
     }
     setHTML('modebar', MODES.map(function (m) { return '<span' + (m === mode ? ' class="on"' : '') + '>' + MODE_NAMES[m] + '</span>'; }).join('') +
       '<span class="hint">' + (S.manual ? 'manual · volta ao automático em 1h' : '◀ ▶ trocar') + '</span>');
@@ -161,8 +179,8 @@
     var past = !e.allDay && e.end <= now, live = !e.allDay && e.start <= now && e.end > now;
     var time = e.allDay ? 'dia todo' : (e.start < d0 ? 'até ' + hm(e.end) : hm(e.start));
     return '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '"><span class="tm">' + time + '</span>' +
-      '<i class="dot" style="background:' + (past ? 'var(--dim)' : e.color) + '"></i><span class="t">' + esc(e.title) + '</span>' +
-      '<span class="loc">' + (e.location ? esc(e.location.split(',')[0]) : '') + '</span></div>';
+      '<i class="dot" style="background:' + (past ? 'var(--dim)' : e.color) + '"></i><span><span class="t">' + esc(e.title) + '</span>' +
+      (e.location ? '<span class="loc">' + esc(e.location.split(',')[0]) + '</span>' : '') + '</span></div>';
   }
   function dayLabel(d0, today) {
     var diff = Math.round((d0 - today) / 86400000);
@@ -321,12 +339,12 @@
     var evs = eventsOn(today).filter(function (e) { return !e.allDay; }), html = '<div class="tl-axis"></div>', lanes = [];
     var fbs = freeBlocks(today, 8, 22);
     fbs.filter(function (b) { return b.e - b.s >= 90 * 60000; }).forEach(function (b) {
-      html += '<div class="tl-free" style="left:' + x(b.s) + '%;width:' + (x(b.e) - x(b.s)) + '%">Livre · ' + hm(b.s) + ' – ' + hm(b.e) + '</div>';
+      html += '<div class="tl-free" data-short="Livre" style="left:' + x(b.s) + '%;width:' + (x(b.e) - x(b.s)) + '%">Livre · ' + hm(b.s) + ' – ' + hm(b.e) + '</div>';
     });
     evs.forEach(function (e) {
       var lane = 0; while (lanes[lane] && lanes[lane] > e.start) lane++; lanes[lane] = e.end;
       var top = lane ? 76 : 28, s = e.start < today ? today : e.start;
-      html += '<div class="tl-ev' + (e.end <= now ? ' past' : '') + '" style="left:' + x(s) + '%;width:' + Math.max(2.5, x(e.end) - x(s)) + '%;top:' + top + 'px;' + (lane ? 'height:30px;padding:5px 10px;font-size:15px;' : '') + 'background:' + e.color + '">' + esc(e.title) + '</div>';
+      html += '<div class="tl-ev' + (e.end <= now ? ' past' : '') + '" data-short="' + esc(e.title.split(/[\s·:—-]+/)[0]) + '" style="left:' + x(s) + '%;width:' + Math.max(2.5, x(e.end) - x(s)) + '%;top:' + top + 'px;' + (lane ? 'height:30px;padding:5px 10px;font-size:15px;' : '') + 'background:' + e.color + '">' + esc(e.title) + '</div>';
     });
     if (now.getHours() >= H0 && now.getHours() < H1) html += '<div class="tl-now" style="left:' + x(now) + '%"><span>AGORA</span></div>';
     html += '<div class="tl-hours">';
@@ -389,6 +407,7 @@
     var dots = '', n = Math.min(items.length, 12);
     for (var k = 0; k < n; k++) dots += '<i' + (k === i % n ? ' class="on"' : '') + '></i>';
     setHTML('md-card-dots', dots);
+    fit('md-card-title', 28); fit('md-card-body', 18);
   }
   function renderDia() {
     var now = new Date(), today = dayStart(now), tomorrow = addDays(today, 1), w = S.wx;
@@ -486,11 +505,35 @@
     if (S.wxError && !DEMO) p.push('⚠ clima: ' + S.wxError);
     setText('status', p.join('   ·   '));
   }
+  function fitLabels() {
+    // rótulos da linha do tempo: reduz; se não couber, versão curta; se nem assim, sem texto (o compromisso está na agenda)
+    Array.prototype.forEach.call(document.querySelectorAll('.tl-ev, .tl-free'), function (el) {
+      if (fit(el, 13)) return;
+      if (el.dataset.short) { el.textContent = el.dataset.short; el.style.fontSize = ''; if (fit(el, 13)) return; }
+      el.textContent = '';
+    });
+  }
+  function fitAll() {
+    var m = S.mode;
+    {
+      fitLabels();
+      Array.prototype.forEach.call(document.querySelectorAll('#mm-news .news span'), function (el) { fit(el, 19); });
+      dropUntilFits('mm-news', '.news', 1);
+      fit('mm-free', 19);
+    }
+    {
+      fit('md-next-title', 32); fit('md-card-title', 28); fit('md-card-body', 18);
+      Array.prototype.forEach.call(document.querySelectorAll('#md-agenda .ev .t'), function (el) { fit(el, 22); });
+      dropUntilFits('md-agenda', '.ev', 1);
+    }
+    { fit('mn-ttitle', 32); fit('mn-tsub', 20); }
+  }
   function renderAll() {
     try { renderManha(); } catch (e) { console.log('manha', e); }
     try { renderDia(); } catch (e) { console.log('dia', e); }
     try { renderNoite(); } catch (e) { console.log('noite', e); }
     renderStatus();
+    try { fitAll(); } catch (e) { console.log('fit', e); }
   }
 
   // ---------- Demonstração ----------
