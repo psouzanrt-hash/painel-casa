@@ -1,15 +1,15 @@
 {
   "theme": {
-    "font": "Inter",
+    "font": "Inter Tight",
     "background": "#000000",
     "backgroundImage": "",
     "backgroundDim": 0.6,
-    "card": "rgba(16, 18, 24, 0.9)",
-    "row": "rgba(14, 16, 21, 0.9)",
-    "text": "#E8ECF3",
-    "muted": "#7D889B",
-    "accent": "#4F8EF7",
-    "warn": "#FF7A59"
+    "text": "#F2F0EC",
+    "muted": "#8C8984",
+    "dim": "#5E5C58",
+    "line": "#1F1E1C",
+    "accent": "#CDB38B",
+    "warn": "#E8865A"
   },
   "banner": "",
   "weather": {
@@ -33,5 +33,10 @@
       "color": "#3DD68C",
       "url": "https://calendar.google.com/calendar/ical/pt-br.brazilian%23holiday%40group.v.calendar.google.com/public/basic.ics"
     }
-  ]
+  ],
+  "calendarColors": {
+    "Pessoal": "#F2F0EC",
+    "USP": "#CDB38B",
+    "Feriados": "#6E7C74"
+  }
 }

@@ -8,7 +8,7 @@
   // ---------- Tema (vem do settings.json) ----------
   function applyTheme() {
     var t = CONFIG.theme || {}, r = document.documentElement.style;
-    var map = { background: '--bg', card: '--card', row: '--row', text: '--text', muted: '--muted', accent: '--accent', warn: '--warn' };
+    var map = { background: '--bg', text: '--text', muted: '--muted', dim: '--dim', line: '--line', accent: '--accent', warn: '--warn' };
     Object.keys(map).forEach(function (k) { if (t[k]) r.setProperty(map[k], t[k]); });
     if (t.font) {
       r.setProperty('--font', '"' + t.font + '", "SamsungOne", "Roboto", Arial, sans-serif');
@@ -23,7 +23,12 @@
       bg.style.backgroundImage = 'linear-gradient(rgba(0,0,0,' + (t.backgroundDim == null ? 0.6 : t.backgroundDim) + '),rgba(0,0,0,' +
         (t.backgroundDim == null ? 0.6 : t.backgroundDim) + ')),url("' + t.backgroundImage + '")';
     }
-    if (CONFIG.banner) { $('banner').textContent = CONFIG.banner; $('banner').className = 'card'; }
+    if (CONFIG.banner) { $('banner').textContent = CONFIG.banner; $('banner').className = ''; }
+    var cc = CONFIG.calendarColors || {};
+    CONFIG.calendars.forEach(function (c) { if (cc[c.name]) c.color = cc[c.name]; });
+    var seen = {}, leg = CONFIG.calendars.filter(function (c) { return !seen[c.name] && (seen[c.name] = 1); });
+    if (DEMO) leg = [{ name: 'Pessoal', color: cc.Pessoal || '#F2F0EC' }, { name: 'USP', color: cc.USP || '#CDB38B' }, { name: 'Feriados', color: cc.Feriados || '#6E7C74' }];
+    $('legend').innerHTML = leg.map(function (c) { return '<span><i class="dot" style="background:' + c.color + '"></i>' + esc(c.name) + '</span>'; }).join('');
   }
   var state = { events: [], calError: null, calUpdated: null, wUpdated: null, wError: null };
 
@@ -53,8 +58,8 @@
   // ---------- Relógio ----------
   function tickClock() {
     var now = new Date();
-    $('clock').textContent = hm(now);
-    $('date').textContent = cap(DIAS[now.getDay()]) + ', ' + now.getDate() + ' de ' + MESES[now.getMonth()];
+    $('clock').innerHTML = pad(now.getHours()) + '<span class="colon">:</span>' + pad(now.getMinutes());
+    $('date').textContent = cap(DIAS[now.getDay()].split('-')[0]) + ' · ' + now.getDate() + ' de ' + MESES[now.getMonth()];
     var n = CONFIG.night;
     var h = now.getHours();
     var isNight = n && (n.from <= n.to ? (h >= n.from && h < n.to) : (h >= n.from || h < n.to));
@@ -84,7 +89,10 @@
     })).then(function (lists) {
       var ok = lists.filter(function (l) { return l; });
       if (ok.length) {
-        state.events = [].concat.apply([], ok);
+        var seen = {};
+        state.events = [].concat.apply([], ok).filter(function (e) { // mesmo evento em duas agendas aparece uma vez só
+          var k = e.title + '|' + e.start.getTime(); if (seen[k]) return false; return (seen[k] = true);
+        });
         state.calUpdated = new Date();
       }
       state.calError = errors.length ? errors.join(' · ') : null;
@@ -97,8 +105,8 @@
     var live = !e.allDay && e.start <= now && e.end > now;
     var time = e.allDay ? 'dia todo' : (e.start < d0 ? 'até ' + hm(e.end) : hm(e.start));
     return '<div class="ev' + (past ? ' past' : '') + (live ? ' live' : '') + '">' +
-      '<i style="background:' + e.color + '"></i><b>' + time + '</b><span class="t">' + esc(e.title) +
-      (e.location ? '<em>' + esc(e.location.split(',')[0]) + '</em>' : '') + '</span></div>';
+      '<span class="tm">' + time + '</span><i class="dot" style="background:' + (past ? 'var(--dim)' : e.color) + '"></i>' +
+      '<span class="t">' + esc(e.title) + '</span><span class="loc">' + (e.location ? esc(e.location.split(',')[0]) : '') + '</span></div>';
   }
   function dayLabel(d0, today) {
     var diff = Math.round((d0 - today) / 86400000);
@@ -115,7 +123,7 @@
     });
     // Hoje: sempre aparece
     var todayEvs = evs.filter(function (e) { return e.start < tomorrow && e.end > today; });
-    var html = '<div class="day"><div class="day-h"><span>Hoje</span><small>' +
+    var html = '<div class="day"><div class="day-h"><b>Hoje</b><small>' +
       today.getDate() + ' ' + MESES[today.getMonth()].slice(0, 3) + '</small></div>';
     html += todayEvs.length ? todayEvs.map(function (e) { return evRow(e, today, now); }).join('')
       : '<div class="ev empty">Nada marcado hoje</div>';
@@ -134,7 +142,7 @@
     });
     groups.forEach(function (g) {
       var lbl = dayLabel(g.day, today);
-      html += '<div class="day"><div class="day-h"><span>' + lbl[0] + '</span><small>' +
+      html += '<div class="day"><div class="day-h"><b>' + lbl[0] + '</b><small>' +
         (lbl[1] || (g.day.getDate() + ' ' + MESES[g.day.getMonth()].slice(0, 3))) + '</small></div>' +
         g.evs.map(function (e) { return evRow(e, g.day, now); }).join('') + '</div>';
     });
@@ -143,17 +151,18 @@
     var upcoming = evs.filter(function (e) { return !e.allDay && e.end > now; })[0];
     if (upcoming) {
       var mins = Math.round((upcoming.start - now) / 60000), when;
-      if (mins <= 0) when = 'agora, até ' + hm(upcoming.end);
-      else if (mins < 60) when = 'em ' + mins + ' min · ' + hm(upcoming.start);
-      else if (upcoming.start < addDays(today, 1)) when = 'hoje às ' + hm(upcoming.start);
-      else if (upcoming.start < addDays(today, 2)) when = 'amanhã às ' + hm(upcoming.start);
-      else if (upcoming.start < addDays(today, 7)) when = DIAS_CURTO[upcoming.start.getDay()] + ' às ' + hm(upcoming.start);
-      else when = DIAS_CURTO[upcoming.start.getDay()] + ', ' + upcoming.start.getDate() + '/' + pad(upcoming.start.getMonth() + 1) + ' às ' + hm(upcoming.start);
+      if (mins <= 0) when = 'Agora';
+      else if (mins < 60) when = 'Próximo · em ' + mins + ' min';
+      else if (upcoming.start < addDays(today, 1)) when = 'Próximo · hoje';
+      else if (upcoming.start < addDays(today, 2)) when = 'Próximo · amanhã';
+      else if (upcoming.start < addDays(today, 7)) when = 'Próximo · ' + DIAS[upcoming.start.getDay()].split('-')[0];
+      else when = 'Próximo · ' + DIAS_CURTO[upcoming.start.getDay()] + ', ' + upcoming.start.getDate() + ' ' + MESES[upcoming.start.getMonth()].slice(0, 3);
       $('next-title').textContent = upcoming.title;
       $('next-when').textContent = when;
-      $('next').className = 'card' + (mins <= 15 ? ' soon' : '');
+      $('next-sub').textContent = hm(upcoming.start) + ' – ' + hm(upcoming.end) + (upcoming.location ? ' · ' + upcoming.location.split(',')[0] : '');
+      $('next').className = mins <= 15 ? 'soon' : '';
     } else {
-      $('next').className = 'card hidden';
+      $('next').className = 'hidden';
     }
     renderStatus();
   }
@@ -165,16 +174,17 @@
     61: ['Chuva fraca', 'rain'], 63: ['Chuva', 'rain'], 65: ['Chuva forte', 'rain'], 80: ['Pancadas fracas', 'rain'],
     81: ['Pancadas de chuva', 'rain'], 82: ['Pancadas fortes', 'rain'], 95: ['Tempestade', 'storm'], 96: ['Tempestade', 'storm'], 99: ['Tempestade', 'storm']
   };
+  var CLOUD = '<path d="M7 16a4 4 0 1 1 .7-7.94A5.5 5.5 0 0 1 18 10a3.5 3.5 0 0 1 0 7H7"/>';
   var ICONS = {
-    sun: '<circle cx="32" cy="32" r="12" fill="#FFC94D"/><g stroke="#FFC94D" stroke-width="4" stroke-linecap="round"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g>',
-    cloud: '<path d="M20 48h26a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 20 48z" fill="#B8C2D1"/>',
-    part: '<circle cx="24" cy="22" r="10" fill="#FFC94D"/><path d="M22 52h24a9 9 0 0 0 0-18 13 13 0 0 0-25-3A10 10 0 0 0 22 52z" fill="#B8C2D1"/>',
-    rain: '<path d="M20 40h26a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 20 40z" fill="#9AA6B8"/><g stroke="#5AA9FF" stroke-width="4" stroke-linecap="round"><path d="M22 47l-3 8M33 47l-3 8M44 47l-3 8"/></g>',
-    storm: '<path d="M20 38h26a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 20 38z" fill="#8A93A3"/><path d="M34 40l-8 12h7l-4 10 11-14h-7l4-8z" fill="#FFC94D"/>',
-    fog: '<g stroke="#B8C2D1" stroke-width="4" stroke-linecap="round"><path d="M12 24h40M8 34h44M14 44h36"/></g>'
+    sun: '<circle cx="12" cy="12" r="4.2" stroke="var(--accent)"/><path stroke="var(--accent)" d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
+    cloud: CLOUD,
+    part: '<path stroke="var(--accent)" d="M8.5 3.5v1.2M3.9 5.4l.9.9M2.5 10h1.2M12.2 6.3a4 4 0 0 0-7 3.3"/>' + CLOUD,
+    rain: CLOUD + '<path stroke="var(--accent)" d="M9 19l-1 2M13 19l-1 2M17 19l-1 2"/>',
+    storm: CLOUD + '<path stroke="var(--accent)" d="M13 17l-2 3h3l-2 3"/>',
+    fog: '<path d="M4 9h16M3 13h18M5 17h14"/>'
   };
   function wmo(code) { return WMO[code] || (code >= 71 && code <= 86 ? ['Frio intenso', 'cloud'] : ['—', 'cloud']); }
-  function icon(name, size) { return '<svg viewBox="0 0 64 64" width="' + size + '" height="' + size + '">' + ICONS[name] + '</svg>'; }
+  function icon(name, size, sw) { return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="var(--text)" stroke-width="' + (sw || 1) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + '</svg>'; }
 
   // Códigos do wttr.in (WWO) -> ícone
   function wwoIcon(c) {
@@ -210,8 +220,7 @@
 
   function loadWeather() {
     var w = CONFIG.weather;
-    $('w-label').textContent = 'Clima · ' + w.label;
-    var om = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
+        var om = 'https://api.open-meteo.com/v1/forecast?latitude=' + w.lat + '&longitude=' + w.lon +
       '&current=temperature_2m,weather_code,apparent_temperature' +
       '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
       '&timezone=America%2FSao_Paulo&forecast_days=5';
@@ -236,12 +245,11 @@
   }
 
   function renderWeather(n) {
-    $('w-icon').innerHTML = icon(n.icon, 110);
+    $('w-icon').innerHTML = icon(n.icon, 76, 1);
     $('w-temp').textContent = Math.round(n.temp) + '°';
-    $('w-desc').innerHTML = esc(n.desc) + '<br><small>sensação ' + Math.round(n.feels) + '°</small>';
+    $('w-desc').textContent = n.desc + ' · sensação ' + Math.round(n.feels) + '°';
     $('w-days').innerHTML = n.days.slice(0, 4).map(function (d) {
-      return '<div class="wd"><div>' + DIAS_CURTO[d.date.getDay()] + '</div>' + icon(d.icon, 52) +
-        '<div><b>' + Math.round(d.max) + '°</b> ' + Math.round(d.min) + '°</div><small>' + d.rain + '% chuva</small></div>';
+      return '<div class="wd"><div class="n">' + DIAS_CURTO[d.date.getDay()] + '</div><div class="mx">' + Math.round(d.max) + '°</div><div>' + Math.round(d.min) + '°</div></div>';
     }).join('');
     state.wUpdated = new Date();
     renderStatus();
@@ -263,7 +271,7 @@
     return { start: s, end: new Date(s.getTime() + durMin * 60000) };
   }
   function demoEvents(base) {
-    var B = '#4F8EF7', O = '#F2A541', G = '#3DD68C';
+    var B = '#F2F0EC', O = '#CDB38B', G = '#6E7C74';
     var list = [
       [0, 7, 30, 120, 'Aula', 'Faculdade', O],
       [0, 12, 0, 60, 'Almoço', '', G],

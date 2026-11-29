@@ -1,30 +1,35 @@
 <div id="bg"></div>
 <main id="board">
   <section id="left">
+    <div id="date" class="eyebrow">&nbsp;</div>
     <div id="clock">--:--</div>
-    <div id="date">&nbsp;</div>
+    <div class="rule"></div>
 
-    <div id="banner" class="card hidden"></div>
+    <div id="banner" class="hidden"></div>
 
-    <div id="next" class="card hidden">
-      <div class="label">Próximo</div>
+    <div id="next" class="hidden">
+      <div class="next-label"><span class="dot"></span><span id="next-when"></span></div>
       <div id="next-title"></div>
-      <div id="next-when"></div>
+      <div id="next-sub"></div>
     </div>
 
-    <div id="weather" class="card">
-      <div class="label" id="w-label">Clima</div>
+    <div id="weather">
       <div id="w-now">
         <div id="w-icon"></div>
-        <div id="w-temp">--°</div>
-        <div id="w-desc">carregando…</div>
+        <div>
+          <div id="w-temp">--°</div>
+          <div id="w-desc">carregando…</div>
+        </div>
       </div>
       <div id="w-days"></div>
     </div>
   </section>
 
   <section id="right">
-    <div class="label big">Agenda</div>
+    <div class="right-head">
+      <div class="eyebrow">Agenda</div>
+      <div id="legend"></div>
+    </div>
     <div id="agenda"></div>
     <div id="agenda-fade"></div>
   </section>
