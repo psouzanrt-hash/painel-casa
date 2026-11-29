@@ -51,7 +51,7 @@
     }
     if (e.keyCode === 13) { // botão OK: atualiza agenda e clima na hora
       $('status').textContent = 'Atualizando…';
-      loadCalendars(); loadWeather();
+      loadCalendars(); loadWeather(); loadMarkets();
     }
   });
 
@@ -165,6 +165,45 @@
       $('next').className = 'hidden';
     }
     renderStatus();
+  }
+
+  // ---------- Mercados ----------
+  function fmt(n, dec) { return n.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function mkCell(label, value, pct) {
+    var cls = pct > 0.005 ? 'up' : pct < -0.005 ? 'down' : '';
+    var sign = pct > 0 ? '+' : '';
+    return '<div class="mk"><div class="n">' + label + '</div><div class="v">' + value + '</div>' +
+      '<div class="c ' + cls + '">' + (pct == null || isNaN(pct) ? '—' : sign + fmt(pct, 2) + '%') + '</div></div>';
+  }
+  function yahoo(sym) {
+    return fetchText('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?range=1d&interval=1d')
+      .then(function (t) {
+        var m = JSON.parse(t).chart.result[0].meta, prev = m.chartPreviousClose || m.previousClose;
+        var pct = m.regularMarketChangePercent != null ? m.regularMarketChangePercent : (prev ? (m.regularMarketPrice / prev - 1) * 100 : null);
+        return { price: m.regularMarketPrice, pct: pct };
+      });
+  }
+  var MK = {};
+  function loadMarkets() {
+    if (CONFIG.markets === false) return;
+    var jobs = [
+      fetchText('https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL').then(function (t) {
+        var d = JSON.parse(t);
+        MK.USD = { v: fmt(+d.USDBRL.bid, 2), p: +d.USDBRL.pctChange };
+        MK.EUR = { v: fmt(+d.EURBRL.bid, 2), p: +d.EURBRL.pctChange };
+        MK.BTC = { v: fmt(+d.BTCBRL.bid / 1000, 0) + ' mil', p: +d.BTCBRL.pctChange };
+      }),
+      yahoo('^BVSP').then(function (r) { MK.IBOV = { v: fmt(r.price / 1000, 1) + ' mil', p: r.pct }; }),
+      yahoo('^IXIC').then(function (r) { MK.NASDAQ = { v: fmt(r.price, 0), p: r.pct }; })
+    ].map(function (p) { return p.catch(function () {}); });
+    Promise.all(jobs).then(renderMarkets);
+  }
+  function renderMarkets() {
+    var order = [['USD', 'Dólar'], ['EUR', 'Euro'], ['BTC', 'Bitcoin'], ['IBOV', 'Ibov'], ['NASDAQ', 'Nasdaq']];
+    if (DEMO && !MK.USD) MK = { USD: { v: '5,56', p: -1.65 }, EUR: { v: '6,08', p: -1.96 }, BTC: { v: '337 mil', p: 0.64 }, IBOV: { v: '176,6 mil', p: -0.13 }, NASDAQ: { v: '19.842', p: 0.52 } };
+    var html = order.map(function (o) { var m = MK[o[0]]; return mkCell(o[1], m ? m.v : '—', m ? m.p : null); }).join('');
+    $('markets').innerHTML = html;
+    $('markets').className = '';
   }
 
   // ---------- Clima ----------
@@ -310,5 +349,7 @@
   setInterval(keepAwake, 5 * 60000);
   setInterval(loadCalendars, CONFIG.calendarRefreshMin * 60000);
   setInterval(loadWeather, CONFIG.weatherRefreshMin * 60000);
+  loadMarkets();
+  setInterval(loadMarkets, (CONFIG.marketsRefreshMin || 5) * 60000);
   setTimeout(function () { location.reload(); }, CONFIG.fullReloadHours * 3600000);
 })();

@@ -38,5 +38,6 @@
     "Pessoal": "#F2F0EC",
     "USP": "#CDB38B",
     "Feriados": "#6E7C74"
-  }
+  },
+  "marketsRefreshMin": 5
 }

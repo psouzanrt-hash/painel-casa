@@ -55,3 +55,10 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 #agenda-fade { position: absolute; left: 96px; right: 0; bottom: 0; height: 160px; background: linear-gradient(transparent, var(--bg)); pointer-events: none; }
 #status { position: fixed; left: 104px; bottom: 24px; font-size: 16px; color: #3A3936; }
 #night { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; transition: opacity 3s; }
+
+#markets { margin-top: 56px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 20px; border-top: 1px solid var(--line); padding-top: 28px; }
+.mk .n { font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); }
+.mk .v { font-size: 28px; margin-top: 8px; white-space: nowrap; }
+.mk .c { font-size: 17px; margin-top: 4px; color: var(--muted); }
+.mk .c.up { color: #8DB89A; }
+.mk .c.down { color: #D4918A; }
