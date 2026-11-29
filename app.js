@@ -69,8 +69,11 @@
   function keepAwake() {
     try { webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF, function () {}, function () {}); } catch (e) {}
   }
+  var mbTimer;
+  function showModebar() { $('modebar').className = 'show'; clearTimeout(mbTimer); mbTimer = setTimeout(function () { $('modebar').className = ''; }, 6000); }
   document.addEventListener('keydown', function (e) {
     var k = e.keyCode;
+    if ([13, 37, 38, 39, 40].indexOf(k) >= 0) showModebar();
     if (k === 10009) { try { tizen.application.getCurrentApplication().exit(); } catch (err) {} }
     if (k === 13) { setText('status', 'Atualizando…'); loadCalendars(); loadWeather(); loadMarkets(); loadSparks(); loadBrief(); }
     if (k === 37 || k === 39) { // ◀ ▶ troca de modo
@@ -392,6 +395,7 @@
   function cardItems() {
     var b = S.brief || {}, items = [];
     localInsights().forEach(function (i) { items.push({ kind: 'Insight', title: i.title, body: i.body }); });
+    if (S.weekCard) items.splice(1, 0, S.weekCard);
     (b.insights || []).forEach(function (i) { items.push({ kind: 'Insight', title: i.title, body: i.body }); });
     (b.words || []).forEach(function (w) { items.push({ kind: w.lang === 'en' ? 'Vocabulário · inglês' : 'Vocabulário · português', title: w.word + (w.class ? '  ·  ' + w.class : ''), body: w.meaning + (w.example ? ' — “' + w.example + '”' : '') }); });
     (b.news || []).forEach(function (n) { items.push({ kind: 'Notícia · ' + n.source, title: n.title, body: n.summary || '' }); });
@@ -403,11 +407,13 @@
     if (!items.length) { $('md-card').style.visibility = 'hidden'; return; }
     $('md-card').style.visibility = 'visible';
     var i = ((S.card % items.length) + items.length) % items.length, it = items[i];
-    setText('md-card-kind', it.kind); setText('md-card-title', it.title); setText('md-card-body', it.body);
+    setText('md-card-kind', it.kind); setText('md-card-title', it.title);
+    var body = $('md-card-body'); body.style.fontSize = '';
+    if (it.html) { body.className = 'muted md-card-body chart'; body.innerHTML = it.html; } else { body.className = 'muted md-card-body'; body.textContent = it.body; }
     var dots = '', n = Math.min(items.length, 12);
     for (var k = 0; k < n; k++) dots += '<i' + (k === i % n ? ' class="on"' : '') + '></i>';
     setHTML('md-card-dots', dots);
-    fit('md-card-title', 28); fit('md-card-body', 18);
+    fit('md-card-title', 28); if (!it.html) fit('md-card-body', 18);
   }
   function renderDia() {
     var now = new Date(), today = dayStart(now), tomorrow = addDays(today, 1), w = S.wx;
@@ -426,7 +432,7 @@
     } else $('md-next').className = 'hidden';
     renderCard();
     setHTML('md-markets', MK_ORDER.map(function (o) {
-      var m = S.mk[o[0]]; return '<div class="mk"><div class="n">' + o[1] + '</div><div class="v">' + (m ? m.v : '—') + '</div><div class="c ' + pctCls(m && m.p) + '">' + pctTxt(m && m.p) + '</div></div>';
+      var m = S.mk[o[0]]; return '<div class="mk"><span class="n">' + o[1] + '</span><span class="v">' + (m ? m.v : '—') + '<small class="' + pctCls(m && m.p) + '">' + pctTxt(m && m.p) + '</small></span></div>';
     }).join(''));
 
     // agenda: hoje + próximos
@@ -435,7 +441,7 @@
       (todayEvs.length ? todayEvs.map(function (e) { return evRow(e, today, now); }).join('') : '<div class="ev empty">Nada marcado hoje</div>') + '</div>';
     var next = S.events.filter(function (e) { return e.start >= tomorrow; }).slice(0, CONFIG.maxUpcoming || 10), groups = [];
     next.forEach(function (e) { var d0 = dayStart(e.start), g = groups[groups.length - 1]; if (!g || g.day.getTime() !== d0.getTime()) groups.push(g = { day: d0, evs: [] }); g.evs.push(e); });
-    groups.forEach(function (g) {
+    groups.slice(0, CONFIG.diaDays || 2).forEach(function (g) {
       var l = dayLabel(g.day, today);
       html += '<div class="day"><div class="day-h"><b>' + l[0] + '</b><small>' + (l[1] || g.day.getDate() + ' ' + MESES[g.day.getMonth()].slice(0, 3)) + '</small></div>' + g.evs.map(function (e) { return evRow(e, g.day, now); }).join('') + '</div>';
     });
@@ -445,11 +451,11 @@
     var mon = addDays(today, -((today.getDay() + 6) % 7)), mins = [], tot = 0;
     for (var i = 0; i < 7; i++) { var m = busyMinutes(addDays(mon, i)); mins.push(m); tot += m; }
     var mx = Math.max.apply(null, mins.concat([240])), top = mins.indexOf(Math.max.apply(null, mins)), ti = (today.getDay() + 6) % 7;
-    setText('md-week-total', dur(tot) + ' no total');
-    setHTML('md-week', mins.map(function (m, i) {
-      var h = m ? Math.max(8, m / mx * 110) : 4, cls = i === top && m ? 'top' : i === ti ? 'today' : '';
-      return '<div class="wk"><em' + (cls === 'top' ? ' class="accent"' : '') + '>' + (m ? dur(m) : '—') + '</em><i class="' + cls + '" style="height:' + h + 'px"></i><b class="' + (i === ti ? 'today' : '') + '">' + DC[(i + 1) % 7].toUpperCase() + '</b></div>';
-    }).join(''));
+    var bars = mins.map(function (m, i) {
+      var h = m ? Math.max(8, m / mx * 84) : 3, cls = i === top && m ? 'top' : i === ti ? 'today' : '';
+      return '<div class="wk"><em' + (cls === 'top' ? ' class="accent"' : '') + '>' + (m ? dur(m) : '') + '</em><i class="' + cls + '" style="height:' + h + 'px"></i><b class="' + (i === ti ? 'today' : '') + '">' + DC[(i + 1) % 7].toUpperCase() + '</b></div>';
+    }).join('');
+    S.weekCard = tot ? { kind: 'Sua semana', title: dur(tot) + ' de compromissos nesta semana.', html: '<div class="wkcard">' + bars + '</div>' } : null;
   }
 
   // ============================================================
@@ -496,11 +502,8 @@
 
   // ============================================================
   function renderStatus() {
-    var p = [];
-    if (window.PAINEL) p.push('v' + PAINEL.version + (PAINEL.source !== 'online' ? ' (' + PAINEL.source + ')' : ''));
-    if (DEMO) p.push('prévia com dados de demonstração');
-    if (S.calUpdated) p.push('agenda ' + hm(S.calUpdated));
-    if (S.brief && S.brief.date) p.push('briefing ' + S.brief.date.split('-').reverse().slice(0, 2).join('/'));
+    var p = []; // só aparece algo aqui se houver problema
+    if (window.PAINEL && PAINEL.source !== 'online') p.push('sem conexão · mostrando a última versão salva');
     if (S.calError) p.push('⚠ ' + S.calError);
     if (S.wxError && !DEMO) p.push('⚠ clima: ' + S.wxError);
     setText('status', p.join('   ·   '));
