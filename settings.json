@@ -19,7 +19,7 @@
   },
   "lookAheadDays": 60,
   "maxUpcoming": 12,
-  "calendarRefreshMin": 10,
+  "calendarRefreshMin": 5,
   "weatherRefreshMin": 30,
   "fullReloadHours": 6,
   "night": {

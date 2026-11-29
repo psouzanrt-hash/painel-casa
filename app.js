@@ -44,6 +44,10 @@
     if (e.keyCode === 10009) { // botão Voltar fecha o app
       try { tizen.application.getCurrentApplication().exit(); } catch (err) {}
     }
+    if (e.keyCode === 13) { // botão OK: atualiza agenda e clima na hora
+      $('status').textContent = 'Atualizando…';
+      loadCalendars(); loadWeather();
+    }
   });
 
   // ---------- Relógio ----------
