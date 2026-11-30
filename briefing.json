@@ -1,52 +1,61 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T21:35:00-03:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:45:00-03:00",
   "news": [
     {
-      "source": "Suno",
-      "title": "Dólar cai quase 4% e fecha a R$ 5,51 com Trabuco confirmado na Fazenda",
-      "summary": "A confirmação de Luiz Carlos Trabuco no comando da Fazenda no próximo governo Lula derrubou o dólar na sexta; na semana, a moeda recuou cerca de 7%."
+      "source": "Startupi",
+      "title": "Dólar recua 7% na semana e fecha a R$ 5,52 com Trabuco na Fazenda",
+      "summary": "A escolha de Luiz Carlos Trabuco derrubou o câmbio e aliviou os juros futuros: o DI para janeiro de 2028 terminou a semana em 13,685%, e a Bolsa acumulou alta de mais de 6%."
     },
     {
-      "source": "Imirante",
-      "title": "Ibovespa recua 0,13% na sexta, mas sobe 6,13% na semana",
-      "summary": "O índice fechou aos 176.573 pontos depois de tocar 183.625 na abertura; foi a melhor semana da Bolsa desde o primeiro turno das eleições."
+      "source": "Times BR",
+      "title": "Semana traz PIB do 3º trimestre e Caged, com sinais de economia fraca",
+      "summary": "O IBGE divulga o PIB na quarta (2); as projeções vão de estabilidade a queda de 0,3%. Para o Caged de outubro, a estimativa é de cerca de 65 mil vagas, o menor saldo para o mês na série."
     },
     {
-      "source": "Ag. Brasil",
-      "title": "Lula sanciona ajuste fiscal que mira superávit em 2027",
-      "summary": "A lei permite bloqueios adicionais de despesas e reduz de 2,5% para 2% o limite de crescimento real dos gastos a partir do ano que vem."
+      "source": "A Tarde",
+      "title": "Lula deve anunciar novos ministros antes da cúpula do Mercosul",
+      "summary": "Só Trabuco foi confirmado oficialmente até agora. Camilo Santana é citado para a Casa Civil e Alckmin para uma nova pasta de Segurança Pública. A cúpula ocorre no Uruguai em 3 e 4 de dezembro."
     },
     {
-      "source": "InfoMoney",
-      "title": "Governo já prepara segunda rodada do ajuste, com foco em gastos obrigatórios",
-      "summary": "Depois do pacote de cerca de R$ 50 bilhões, a equipe econômica estuda uma PEC para mexer nas despesas obrigatórias, que dependerá de negociação com o Congresso."
+      "source": "Startupi",
+      "title": "Governo promete cortes de gastos nesta semana para destravar Orçamento 2027",
+      "summary": "A Comissão Mista de Orçamento reservou R$ 17,6 bilhões para novas despesas, e o governo se comprometeu a enviar propostas de cancelamento de gastos. A transição econômica começa hoje."
+    },
+    {
+      "source": "Observador",
+      "title": "Direita vence na Espanha, e Feijóo precisará do Vox para governar",
+      "summary": "O PP elegeu 132 deputados, o PSOE 116 e o Vox 52, seu recorde. A maioria exige 176 cadeiras; PP, Vox e UPN somam 186. Sánchez reconheceu a derrota, e as negociações ainda não começaram."
     }
   ],
   "insights": [
     {
-      "title": "Semana de virada no câmbio.",
-      "body": "O dólar recuou cerca de 7% em cinco dias com a definição do novo ministro da Fazenda. Vale acompanhar se o movimento se sustenta nas próximas sessões."
+      "title": "Hoje vence a 1ª parcela do 13º salário.",
+      "body": "Pela lei, o empregador paga a primeira metade até 30 de novembro e a segunda até 20 de dezembro. Vale conferir o depósito e planejar o uso antes das compras de fim de ano."
     },
     {
-      "title": "Dezembro começa amanhã.",
-      "body": "Bom momento para listar as três entregas que fecham o seu semestre e bloquear tempo para cada uma na agenda."
+      "title": "Focus de hoje mede o efeito Trabuco.",
+      "body": "O boletim anterior projetava dólar a R$ 5,55 e Selic a 13,75% no fim de 2026. Hoje sai a primeira leitura após a forte queda do câmbio na semana passada."
+    },
+    {
+      "title": "Semana cheia de dados e decisões.",
+      "body": "PIB na quarta, cúpula do Mercosul na quinta e payroll americano na sexta, além de possíveis anúncios de ministros. Dias assim tendem a trazer mais oscilação no câmbio."
     }
   ],
   "words": [
     {
       "lang": "pt",
-      "word": "parcimônia",
-      "class": "s.f.",
-      "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo",
-      "example": "O novo ministro promete conduzir as contas públicas com parcimônia."
+      "word": "açodamento",
+      "class": "s.m.",
+      "meaning": "pressa excessiva; precipitação ao agir ou concluir",
+      "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
     },
     {
       "lang": "en",
-      "word": "sanguine",
+      "word": "inchoate",
       "class": "adj.",
-      "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
-      "example": "Investors grew more sanguine after the finance minister was named."
+      "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
+      "example": "The new cabinet remains inchoate, with only one minister officially named."
     }
   ],
   "review": [
@@ -63,9 +72,9 @@
       "example": "Investors grew more sanguine after the finance minister was named."
     }
   ],
-  "vocabDay": 1,
+  "vocabDay": 2,
   "quote": {
-    "text": "Não é que tenhamos pouco tempo; é que perdemos muito dele.",
-    "author": "Sêneca, Sobre a brevidade da vida"
+    "text": "Das coisas existentes, algumas dependem de nós; outras não dependem de nós.",
+    "author": "Epicteto, Manual (Encheirídion)"
   }
 }
