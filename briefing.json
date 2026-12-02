@@ -1,80 +1,76 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:42:00-03:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:50:00-03:00",
   "news": [
     {
-      "source": "Times BR",
-      "title": "Ibovespa sobe 1% e fecha a 178,3 mil pontos; dólar volta a R$ 5,57",
-      "summary": "Na segunda (30), a Bolsa avançou 1,01% ainda embalada pela escolha de Trabuco e terminou novembro com alta de 6,2%. O dólar subiu 0,95%, a R$ 5,568, pressionado por remessas de lucros ao exterior."
+      "source": "TV Sim",
+      "title": "Ibovespa cai 2,08% e volta a 174,6 mil pontos; dólar sobe a R$ 5,59",
+      "summary": "No 1º pregão de dezembro, vagas acima do esperado nos EUA reforçaram a aposta em juros altos pelo Fed, e o discurso de Trabuco sem medidas fiscais detalhadas pesou. Itaú caiu 3,3%; Localiza, 9%."
     },
     {
-      "source": "O Povo",
-      "title": "Caged de outubro tem só 3,3 mil vagas, o pior resultado para o mês desde 2020",
-      "summary": "O saldo de 3.271 empregos formais ficou abaixo até da projeção mais pessimista do mercado (17 mil). De janeiro a outubro, foram 1,26 milhão de vagas, 30,7% a menos que no mesmo período de 2025."
+      "source": "InfoMoney",
+      "title": "IBGE divulga hoje o PIB do 3º trimestre; mercado prevê a 1ª queda desde 2021",
+      "summary": "Projeções de bancos e consultorias vão de -0,07% a -0,3% ante o 2º trimestre, após altas de 1,1% e 0,5% no ano. Juros altos e famílias endividadas são apontados como causa da perda de fôlego."
     },
     {
-      "source": "ND Mais",
-      "title": "Focus eleva inflação de 2027 pela 7ª semana e projeta dólar a R$ 5,60 em 2026",
-      "summary": "O boletim do BC passou o IPCA de 2026 para 5,17% e o de 2027 para 5,19%. A Selic esperada segue em 13,75% no fim de 2026 e 13% em 2027; o PIB de 2027 caiu para 0,9%."
+      "source": "Gazeta",
+      "title": "Lula confirma Alckmin no comando do futuro Ministério da Segurança Pública",
+      "summary": "O anúncio saiu na noite de segunda (30), por nota do Planalto. A pasta depende da PEC da Segurança, ainda não promulgada; Lula fala em criá-la por MP. Data da posse segue sem definição."
     },
     {
-      "source": "NC News",
-      "title": "Lula deve oficializar Camilo na Casa Civil e Alckmin na Segurança até quarta",
-      "summary": "Segundo aliados, os anúncios devem sair antes da cúpula do Mercosul, em Montevidéu, na quinta (3) e sexta (4). Até agora, só Trabuco, na Fazenda, teve o nome confirmado; Rui Costa é cotado para Minas e Energia."
+      "source": "Bus. Wire",
+      "title": "Morre Warren Buffett, aos 96 anos; Berkshire Hathaway anuncia a morte",
+      "summary": "A empresa comunicou na terça (1º) a morte de seu presidente emérito. A sucessão já estava em curso: Greg Abel é o CEO, e Howard Buffett, filho do investidor, preside o conselho desde setembro."
     },
     {
       "source": "10 Things",
-      "title": "Estônia fecha a fronteira terrestre com a Rússia por ao menos seis meses",
-      "summary": "Tallinn bloqueou as passagens rodoviárias e de pedestres após tentativa de incêndio numa fábrica de drones, atribuída a Moscou, que nega. O transporte ferroviário de carga ficou de fora da medida."
+      "title": "Rússia lança 40 mísseis e quase 100 drones contra a Ucrânia; seis mortos",
+      "summary": "Segundo Zelensky, o ataque de terça deixou nove regiões sem energia. Destroços atingiram a residência do embaixador britânico em Kiev, sem feridos, e Londres convocou o representante russo."
     }
   ],
   "insights": [
     {
-      "title": "Dezembro começa com o dólar de volta acima de R$ 5,50.",
-      "body": "Depois da queda de 7% na semana passada, a moeda subiu ontem com remessas típicas de fim de ano. O Focus projeta R$ 5,60 no fim de 2026."
+      "title": "PIB do 3º trimestre sai hoje.",
+      "body": "As projeções vão de -0,07% a -0,3% ante o trimestre anterior. Um resultado negativo seria o primeiro desde 2021 e pode reforçar o debate sobre cortes da Selic, hoje em 13,75%."
     },
     {
-      "title": "PIB do 3º trimestre sai amanhã.",
-      "body": "O IBGE divulga o dado na quarta (2). Com o Caged fraco e o Focus reduzindo o PIB de 2027, o número pode mexer nas apostas sobre cortes da Selic no ano que vem."
-    },
-    {
-      "title": "Segunda parcela do 13º sai até 20 de dezembro.",
-      "body": "Como o dia 20 cai num domingo, o pagamento deve vir antes. Início de mês é um bom momento para separar o valor para as despesas de fim de ano."
+      "title": "Juros longos dos EUA voltaram a passar de 5%.",
+      "body": "O título de 10 anos foi a 5,05% após dado forte de vagas. Juros mais altos lá fora tendem a pressionar o dólar e a Bolsa aqui, como se viu ontem."
     }
   ],
   "words": [
     {
       "lang": "pt",
-      "word": "exíguo",
-      "class": "adj.",
-      "meaning": "muito pequeno, escasso, insuficiente",
-      "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
+      "word": "tergiversar",
+      "class": "v.",
+      "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
+      "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
     },
     {
       "lang": "en",
-      "word": "inauspicious",
-      "class": "adj.",
-      "meaning": "que não promete sucesso; de mau presságio, desfavorável",
-      "example": "October's jobs report was an inauspicious start to the year-end hiring season."
+      "word": "doyen",
+      "class": "s.",
+      "meaning": "decano; o membro mais antigo e respeitado de um grupo ou área",
+      "example": "Warren Buffett, the doyen of value investing, died on Tuesday at 96."
     }
   ],
   "review": [
     {
       "lang": "pt",
-      "word": "açodamento",
-      "meaning": "pressa excessiva; precipitação ao agir ou concluir",
-      "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
+      "word": "exíguo",
+      "meaning": "muito pequeno, escasso, insuficiente",
+      "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
     },
     {
       "lang": "en",
-      "word": "inchoate",
-      "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
-      "example": "The new cabinet remains inchoate, with only one minister officially named."
+      "word": "sanguine",
+      "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
+      "example": "Investors grew more sanguine after the finance minister was named."
     }
   ],
-  "vocabDay": 3,
+  "vocabDay": 4,
   "quote": {
-    "text": "Enquanto a adiamos, a vida passa correndo.",
-    "author": "Sêneca, Cartas a Lucílio (Carta 1)"
+    "text": "Não são as coisas que perturbam os homens, mas as opiniões que eles têm sobre as coisas.",
+    "author": "Epicteto, Manual (Encheirídion), 5"
   }
 }
