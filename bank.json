@@ -1,79 +1,4140 @@
 {
-  "words": [
-    { "lang": "pt", "word": "idiossincrasia", "class": "s.f.", "meaning": "maneira de ser, de sentir ou de reagir própria de cada pessoa", "example": "Cada sócio tem suas idiossincrasias, e conhecê-las evita atritos." },
-    { "lang": "pt", "word": "peremptório", "class": "adj.", "meaning": "que não admite contestação; decisivo, terminante", "example": "O professor foi peremptório: não haveria segunda chamada." },
-    { "lang": "pt", "word": "perspicaz", "class": "adj.", "meaning": "que percebe com rapidez e agudeza o que não é evidente", "example": "Uma leitura perspicaz do balanço revelou o problema de caixa." },
-    { "lang": "pt", "word": "lacônico", "class": "adj.", "meaning": "que se expressa com pouquíssimas palavras; breve, conciso", "example": "A resposta do diretor foi lacônica: “Veremos.”" },
-    { "lang": "pt", "word": "inexorável", "class": "adj.", "meaning": "que não se pode deter nem evitar; implacável", "example": "O avanço inexorável do prazo exigiu foco total." },
-    { "lang": "pt", "word": "profícuo", "class": "adj.", "meaning": "que dá bons resultados; proveitoso, útil", "example": "Foi uma reunião profícua: saímos com três decisões." },
-    { "lang": "pt", "word": "conspícuo", "class": "adj.", "meaning": "que salta aos olhos; notável, ilustre", "example": "Sua ausência no evento foi conspícua." },
-    { "lang": "pt", "word": "ensejo", "class": "s.m.", "meaning": "ocasião oportuna, oportunidade", "example": "Aproveito o ensejo para agradecer o apoio de todos." },
-    { "lang": "pt", "word": "dirimir", "class": "v.", "meaning": "resolver, esclarecer, pôr fim a uma dúvida ou disputa", "example": "A reunião serviu para dirimir as dúvidas sobre o contrato." },
-    { "lang": "pt", "word": "anuir", "class": "v.", "meaning": "consentir, concordar, dar aprovação", "example": "O conselho anuiu à proposta sem ressalvas." },
-    { "lang": "pt", "word": "exíguo", "class": "adj.", "meaning": "muito pequeno, escasso, insuficiente", "example": "Com um prazo tão exíguo, era preciso priorizar." },
-    { "lang": "pt", "word": "verossímil", "class": "adj.", "meaning": "que parece verdadeiro; plausível", "example": "A projeção é verossímil, mas depende dos juros." },
-    { "lang": "pt", "word": "idôneo", "class": "adj.", "meaning": "adequado, apto; que merece confiança", "example": "Precisamos de um auditor idôneo e independente." },
-    { "lang": "pt", "word": "açodado", "class": "adj.", "meaning": "apressado em excesso, precipitado", "example": "Uma decisão açodada pode custar caro depois." },
-    { "lang": "pt", "word": "fleuma", "class": "s.f.", "meaning": "calma, serenidade, sangue-frio diante das situações", "example": "Respondeu às críticas com uma fleuma admirável." },
-    { "lang": "pt", "word": "incólume", "class": "adj.", "meaning": "livre de dano; ileso, intacto", "example": "A empresa saiu incólume da crise do setor." },
-    { "lang": "pt", "word": "tergiversar", "class": "v.", "meaning": "usar evasivas, fugir do assunto principal", "example": "Questionado sobre os números, o ministro tergiversou." },
-    { "lang": "pt", "word": "vicissitude", "class": "s.f.", "meaning": "mudança, alternância de situações, geralmente adversas", "example": "As vicissitudes do mercado exigem disciplina." },
-    { "lang": "pt", "word": "prolixo", "class": "adj.", "meaning": "que se estende demais ao falar ou escrever; difuso", "example": "O relatório era prolixo; o essencial cabia em uma página." },
-    { "lang": "pt", "word": "imbróglio", "class": "s.m.", "meaning": "situação confusa e complicada; embrulhada", "example": "O imbróglio jurídico atrasou a obra em meses." },
-    { "lang": "pt", "word": "recrudescer", "class": "v.", "meaning": "tornar-se mais intenso; agravar-se", "example": "A inflação voltou a recrudescer no fim do ano." },
-    { "lang": "pt", "word": "arrefecer", "class": "v.", "meaning": "perder força ou intensidade; esfriar", "example": "O entusiasmo dos investidores arrefeceu após o dado." },
-    { "lang": "pt", "word": "sobranceiro", "class": "adj.", "meaning": "que está acima; altivo, que demonstra superioridade", "example": "Manteve um tom sobranceiro durante toda a negociação." },
-    { "lang": "pt", "word": "pusilânime", "class": "adj.", "meaning": "que tem pouca coragem ou firmeza de ânimo; covarde", "example": "Uma liderança pusilânime evita decisões difíceis." },
-    { "lang": "pt", "word": "elucubração", "class": "s.f.", "meaning": "reflexão demorada e minuciosa; especulação teórica", "example": "Chega de elucubrações: vamos testar a hipótese." },
-    { "lang": "pt", "word": "plêiade", "class": "s.f.", "meaning": "grupo de pessoas ilustres ou talentosas", "example": "O painel reuniu uma plêiade de economistas." },
-    { "lang": "pt", "word": "solícito", "class": "adj.", "meaning": "pronto a ajudar; prestativo, atencioso", "example": "O atendente foi solícito e resolveu tudo em minutos." },
-    { "lang": "pt", "word": "diligente", "class": "adj.", "meaning": "cuidadoso, aplicado e rápido no que faz", "example": "Um analista diligente confere cada premissa." },
-    { "lang": "pt", "word": "epígono", "class": "s.m.", "meaning": "seguidor ou imitador de um mestre ou de uma escola", "example": "Mais do que um epígono, ele criou um estilo próprio." },
-    { "lang": "pt", "word": "proficiente", "class": "adj.", "meaning": "que domina bem um assunto ou habilidade; competente", "example": "É proficiente em modelagem financeira e em Python." },
-
-    { "lang": "en", "word": "perfunctory", "class": "adj.", "meaning": "feito por obrigação, com pouco cuidado ou interesse", "example": "He gave the report a perfunctory glance before signing it." },
-    { "lang": "en", "word": "obfuscate", "class": "v.", "meaning": "tornar obscuro ou confuso de propósito", "example": "The footnotes seemed designed to obfuscate the real costs." },
-    { "lang": "en", "word": "ubiquitous", "class": "adj.", "meaning": "presente em toda parte; onipresente", "example": "Smartphones have become ubiquitous in classrooms." },
-    { "lang": "en", "word": "equanimity", "class": "n.", "meaning": "serenidade e equilíbrio, sobretudo sob pressão", "example": "She handled the market sell-off with remarkable equanimity." },
-    { "lang": "en", "word": "recalcitrant", "class": "adj.", "meaning": "teimosamente resistente a autoridade ou controle", "example": "The board struggled with a recalcitrant minority shareholder." },
-    { "lang": "en", "word": "magnanimous", "class": "adj.", "meaning": "generoso e nobre, especialmente com um rival", "example": "He was magnanimous in victory and thanked his opponents." },
-    { "lang": "en", "word": "obsequious", "class": "adj.", "meaning": "servil, excessivamente ansioso por agradar", "example": "The obsequious assistant agreed with everything the CEO said." },
-    { "lang": "en", "word": "perspicacious", "class": "adj.", "meaning": "perspicaz, de percepção aguçada", "example": "A perspicacious investor spotted the trend years earlier." },
-    { "lang": "en", "word": "cogent", "class": "adj.", "meaning": "claro, lógico e convincente", "example": "She made a cogent case for delaying the launch." },
-    { "lang": "en", "word": "prescient", "class": "adj.", "meaning": "que antevê acontecimentos; presciente", "example": "His warning about rising rates proved prescient." },
-    { "lang": "en", "word": "fastidious", "class": "adj.", "meaning": "extremamente meticuloso e exigente com detalhes", "example": "A fastidious editor, she checked every figure twice." },
-    { "lang": "en", "word": "assiduous", "class": "adj.", "meaning": "dedicado, constante e cuidadoso no esforço", "example": "Assiduous preparation made the interview feel easy." },
-    { "lang": "en", "word": "capricious", "class": "adj.", "meaning": "inconstante, sujeito a mudanças súbitas", "example": "Capricious weather forced them to reschedule twice." },
-    { "lang": "en", "word": "egregious", "class": "adj.", "meaning": "flagrante, notoriamente ruim", "example": "The audit uncovered an egregious accounting error." },
-    { "lang": "en", "word": "pernicious", "class": "adj.", "meaning": "nocivo de modo gradual e pouco perceptível", "example": "Procrastination has a pernicious effect on long projects." },
-    { "lang": "en", "word": "quixotic", "class": "adj.", "meaning": "idealista a ponto de ser impraticável; quixotesco", "example": "Launching without funding was a quixotic idea." },
-    { "lang": "en", "word": "sagacious", "class": "adj.", "meaning": "sagaz, de bom julgamento e discernimento", "example": "A sagacious mentor knows when to stay silent." },
-    { "lang": "en", "word": "tenuous", "class": "adj.", "meaning": "frágil, fraco, pouco consistente", "example": "The link between the two events is tenuous at best." },
-    { "lang": "en", "word": "vicarious", "class": "adj.", "meaning": "vivido indiretamente, por meio da experiência de outra pessoa", "example": "He took vicarious pleasure in his friend's success." },
-    { "lang": "en", "word": "acumen", "class": "n.", "meaning": "perspicácia e rapidez de julgamento, sobretudo em negócios", "example": "Her business acumen turned a small shop into a chain." },
-    { "lang": "en", "word": "candor", "class": "n.", "meaning": "franqueza, sinceridade", "example": "I appreciated the candor of his feedback." },
-    { "lang": "en", "word": "hubris", "class": "n.", "meaning": "arrogância excessiva que leva à queda", "example": "Hubris led the firm to ignore obvious risks." },
-    { "lang": "en", "word": "impetuous", "class": "adj.", "meaning": "impulsivo, que age sem pensar", "example": "An impetuous trade wiped out a month of gains." },
-    { "lang": "en", "word": "pithy", "class": "adj.", "meaning": "breve e cheio de significado; incisivo", "example": "He summed up the strategy in one pithy sentence." },
-    { "lang": "en", "word": "parsimonious", "class": "adj.", "meaning": "extremamente econômico; avarento", "example": "The parsimonious budget left no room for surprises." },
-    { "lang": "en", "word": "deference", "class": "n.", "meaning": "respeito e consideração pela opinião de outra pessoa", "example": "In deference to the senior partner, she spoke last." },
-    { "lang": "en", "word": "juxtapose", "class": "v.", "meaning": "colocar lado a lado para comparar ou contrastar", "example": "The chart juxtaposes revenue with cash flow." },
-    { "lang": "en", "word": "nonchalant", "class": "adj.", "meaning": "despreocupado, que demonstra calma e indiferença", "example": "He seemed nonchalant despite the looming deadline." },
-    { "lang": "en", "word": "zealous", "class": "adj.", "meaning": "zeloso, fervoroso, cheio de entusiasmo", "example": "A zealous analyst, he stayed late to finish the model." },
-    { "lang": "en", "word": "inexorable", "class": "adj.", "meaning": "implacável, impossível de deter", "example": "The inexorable rise of interest rates squeezed margins." }
-  ],
-  "quotes": [
-    { "text": "Enquanto adiamos, a vida passa.", "author": "Sêneca, Cartas a Lucílio" },
-    { "text": "Não há vento favorável para quem não sabe aonde vai.", "author": "Sêneca, Cartas a Lucílio" },
-    { "text": "Sofremos mais na imaginação do que na realidade.", "author": "Sêneca, Cartas a Lucílio" },
-    { "text": "Não é que tenhamos pouco tempo; é que perdemos muito dele.", "author": "Sêneca, Sobre a brevidade da vida" },
-    { "text": "A alma tinge-se da cor dos seus pensamentos.", "author": "Marco Aurélio, Meditações" },
-    { "text": "Muito pouco é necessário para uma vida feliz.", "author": "Marco Aurélio, Meditações" },
-    { "text": "Se não é certo, não faça; se não é verdade, não diga.", "author": "Marco Aurélio, Meditações" },
-    { "text": "Não são as coisas que nos perturbam, mas as opiniões que temos sobre elas.", "author": "Epicteto, Manual" },
-    { "text": "Primeiro diga a si mesmo o que você quer ser; depois faça o que tem de fazer.", "author": "Epicteto, Discursos" },
-    { "text": "Toda a infelicidade dos homens vem de uma só coisa: não saber ficar quieto num quarto.", "author": "Blaise Pascal, Pensamentos" },
-    { "text": "Uma jornada de mil léguas começa com um passo.", "author": "Lao-Tsé, Tao Te Ching" },
-    { "text": "Ninguém está livre de dizer tolices; o mal é dizê-las com ênfase.", "author": "Michel de Montaigne, Ensaios" }
-  ]
+ "note": "Banco do Painel Casa: palavras (pt = português culto, en = inglês avançado) e citações de autoria confirmada. A tarefa diária acrescenta itens novos.",
+ "words": [
+  {
+   "lang": "en",
+   "word": "abate",
+   "class": "v.",
+   "meaning": "diminuir de intensidade; abrandar",
+   "example": "The storm abated by midnight."
+  },
+  {
+   "lang": "en",
+   "word": "aberration",
+   "class": "n.",
+   "meaning": "desvio do normal; anomalia",
+   "example": "The weak quarter was an aberration, not a trend."
+  },
+  {
+   "lang": "en",
+   "word": "abstruse",
+   "class": "adj.",
+   "meaning": "difícil de entender; obscuro",
+   "example": "The contract was written in abstruse legal language."
+  },
+  {
+   "lang": "en",
+   "word": "acquiesce",
+   "class": "v.",
+   "meaning": "aceitar em silêncio, sem protestar",
+   "example": "She acquiesced to the new deadline."
+  },
+  {
+   "lang": "en",
+   "word": "acumen",
+   "class": "n.",
+   "meaning": "perspicácia e rapidez de julgamento, sobretudo em negócios",
+   "example": "Her business acumen turned a small shop into a chain."
+  },
+  {
+   "lang": "en",
+   "word": "adroit",
+   "class": "adj.",
+   "meaning": "hábil, destro, engenhoso",
+   "example": "An adroit negotiator, he closed the deal in an hour."
+  },
+  {
+   "lang": "en",
+   "word": "affable",
+   "class": "adj.",
+   "meaning": "cordial, de trato fácil",
+   "example": "The affable professor made everyone feel welcome."
+  },
+  {
+   "lang": "en",
+   "word": "alacrity",
+   "class": "n.",
+   "meaning": "prontidão animada, disposição",
+   "example": "She accepted the offer with alacrity."
+  },
+  {
+   "lang": "en",
+   "word": "ameliorate",
+   "class": "v.",
+   "meaning": "melhorar, tornar menos ruim",
+   "example": "New policies aim to ameliorate traffic in the city."
+  },
+  {
+   "lang": "en",
+   "word": "anachronism",
+   "class": "n.",
+   "meaning": "algo fora de seu tempo",
+   "example": "Paper timesheets feel like an anachronism."
+  },
+  {
+   "lang": "en",
+   "word": "antithesis",
+   "class": "n.",
+   "meaning": "o oposto exato",
+   "example": "Rushing is the antithesis of careful analysis."
+  },
+  {
+   "lang": "en",
+   "word": "apathy",
+   "class": "n.",
+   "meaning": "falta de interesse ou entusiasmo",
+   "example": "Voter apathy was blamed for the low turnout."
+  },
+  {
+   "lang": "en",
+   "word": "arcane",
+   "class": "adj.",
+   "meaning": "conhecido por poucos; misterioso",
+   "example": "Tax law can feel arcane to beginners."
+  },
+  {
+   "lang": "en",
+   "word": "ardent",
+   "class": "adj.",
+   "meaning": "fervoroso, apaixonado",
+   "example": "He is an ardent supporter of public transport."
+  },
+  {
+   "lang": "en",
+   "word": "articulate",
+   "class": "adj.",
+   "meaning": "que se expressa com clareza",
+   "example": "An articulate candidate stands out in interviews."
+  },
+  {
+   "lang": "en",
+   "word": "ascetic",
+   "class": "adj.",
+   "meaning": "austero, que renuncia a prazeres",
+   "example": "He lived an ascetic life during exam season."
+  },
+  {
+   "lang": "en",
+   "word": "assiduous",
+   "class": "adj.",
+   "meaning": "dedicado, constante e cuidadoso no esforço",
+   "example": "Assiduous preparation made the interview feel easy."
+  },
+  {
+   "lang": "en",
+   "word": "astute",
+   "class": "adj.",
+   "meaning": "astuto, perspicaz",
+   "example": "An astute investor reads the footnotes."
+  },
+  {
+   "lang": "en",
+   "word": "audacious",
+   "class": "adj.",
+   "meaning": "ousado, audacioso",
+   "example": "It was an audacious plan to enter the market."
+  },
+  {
+   "lang": "en",
+   "word": "austere",
+   "class": "adj.",
+   "meaning": "austero, severo, sem luxo",
+   "example": "The government announced an austere budget."
+  },
+  {
+   "lang": "en",
+   "word": "avarice",
+   "class": "n.",
+   "meaning": "ganância, avareza",
+   "example": "Avarice drove the firm to cut corners."
+  },
+  {
+   "lang": "en",
+   "word": "banal",
+   "class": "adj.",
+   "meaning": "banal, sem originalidade",
+   "example": "The speech was full of banal clichés."
+  },
+  {
+   "lang": "en",
+   "word": "belie",
+   "class": "v.",
+   "meaning": "disfarçar, contradizer a aparência",
+   "example": "His calm voice belied his nervousness."
+  },
+  {
+   "lang": "en",
+   "word": "benevolent",
+   "class": "adj.",
+   "meaning": "bondoso, benevolente",
+   "example": "A benevolent donor funded the scholarship."
+  },
+  {
+   "lang": "en",
+   "word": "bolster",
+   "class": "v.",
+   "meaning": "reforçar, apoiar",
+   "example": "Strong results bolstered investor confidence."
+  },
+  {
+   "lang": "en",
+   "word": "bombastic",
+   "class": "adj.",
+   "meaning": "pomposo, empolado",
+   "example": "The CEO's bombastic claims raised eyebrows."
+  },
+  {
+   "lang": "en",
+   "word": "brevity",
+   "class": "n.",
+   "meaning": "brevidade, concisão",
+   "example": "Brevity is valued in executive summaries."
+  },
+  {
+   "lang": "en",
+   "word": "burgeoning",
+   "class": "adj.",
+   "meaning": "em rápido crescimento",
+   "example": "The burgeoning fintech scene attracts talent."
+  },
+  {
+   "lang": "en",
+   "word": "cacophony",
+   "class": "n.",
+   "meaning": "mistura desagradável de sons",
+   "example": "A cacophony of horns filled the avenue."
+  },
+  {
+   "lang": "en",
+   "word": "callous",
+   "class": "adj.",
+   "meaning": "insensível, indiferente ao sofrimento",
+   "example": "The layoffs were handled in a callous way."
+  },
+  {
+   "lang": "en",
+   "word": "camaraderie",
+   "class": "n.",
+   "meaning": "camaradagem, companheirismo",
+   "example": "Late nights built camaraderie in the team."
+  },
+  {
+   "lang": "en",
+   "word": "candor",
+   "class": "n.",
+   "meaning": "franqueza, sinceridade",
+   "example": "I appreciated the candor of his feedback."
+  },
+  {
+   "lang": "en",
+   "word": "capitulate",
+   "class": "v.",
+   "meaning": "render-se, ceder",
+   "example": "The board finally capitulated to shareholder pressure."
+  },
+  {
+   "lang": "en",
+   "word": "capricious",
+   "class": "adj.",
+   "meaning": "inconstante, sujeito a mudanças súbitas",
+   "example": "Capricious weather forced them to reschedule twice."
+  },
+  {
+   "lang": "en",
+   "word": "castigate",
+   "class": "v.",
+   "meaning": "repreender severamente",
+   "example": "The editor castigated the writer for the error."
+  },
+  {
+   "lang": "en",
+   "word": "catalyst",
+   "class": "n.",
+   "meaning": "catalisador, agente de mudança",
+   "example": "The merger was a catalyst for growth."
+  },
+  {
+   "lang": "en",
+   "word": "caveat",
+   "class": "n.",
+   "meaning": "ressalva, advertência",
+   "example": "One caveat: the data covers only six months."
+  },
+  {
+   "lang": "en",
+   "word": "censure",
+   "class": "v.",
+   "meaning": "censurar formalmente",
+   "example": "Parliament voted to censure the minister."
+  },
+  {
+   "lang": "en",
+   "word": "chicanery",
+   "class": "n.",
+   "meaning": "trapaça, artimanha",
+   "example": "Accounting chicanery hid the losses."
+  },
+  {
+   "lang": "en",
+   "word": "circumspect",
+   "class": "adj.",
+   "meaning": "cauteloso, prudente",
+   "example": "Be circumspect when discussing salaries."
+  },
+  {
+   "lang": "en",
+   "word": "clandestine",
+   "class": "adj.",
+   "meaning": "clandestino, secreto",
+   "example": "They held clandestine meetings with rivals."
+  },
+  {
+   "lang": "en",
+   "word": "coalesce",
+   "class": "v.",
+   "meaning": "unir-se, formar um todo",
+   "example": "Ideas began to coalesce into a business plan."
+  },
+  {
+   "lang": "en",
+   "word": "cogent",
+   "class": "adj.",
+   "meaning": "claro, lógico e convincente",
+   "example": "She made a cogent case for delaying the launch."
+  },
+  {
+   "lang": "en",
+   "word": "complacent",
+   "class": "adj.",
+   "meaning": "acomodado, satisfeito demais",
+   "example": "Market leaders often grow complacent."
+  },
+  {
+   "lang": "en",
+   "word": "conciliatory",
+   "class": "adj.",
+   "meaning": "conciliador",
+   "example": "He struck a conciliatory tone after the dispute."
+  },
+  {
+   "lang": "en",
+   "word": "conflagration",
+   "class": "n.",
+   "meaning": "grande incêndio; conflito",
+   "example": "The border clash risked a wider conflagration."
+  },
+  {
+   "lang": "en",
+   "word": "conundrum",
+   "class": "n.",
+   "meaning": "enigma, dilema difícil",
+   "example": "Pricing the product was a real conundrum."
+  },
+  {
+   "lang": "en",
+   "word": "corroborate",
+   "class": "v.",
+   "meaning": "confirmar, comprovar",
+   "example": "Two sources corroborated the story."
+  },
+  {
+   "lang": "en",
+   "word": "credulous",
+   "class": "adj.",
+   "meaning": "crédulo, que acredita fácil",
+   "example": "Credulous buyers fell for the scam."
+  },
+  {
+   "lang": "en",
+   "word": "culpable",
+   "class": "adj.",
+   "meaning": "culpado, responsável",
+   "example": "The engineer was found culpable for the failure."
+  },
+  {
+   "lang": "en",
+   "word": "cursory",
+   "class": "adj.",
+   "meaning": "rápido e superficial",
+   "example": "A cursory review missed the key error."
+  },
+  {
+   "lang": "en",
+   "word": "dearth",
+   "class": "n.",
+   "meaning": "escassez, falta",
+   "example": "There is a dearth of qualified engineers."
+  },
+  {
+   "lang": "en",
+   "word": "debacle",
+   "class": "n.",
+   "meaning": "fiasco, colapso",
+   "example": "The launch was a public debacle."
+  },
+  {
+   "lang": "en",
+   "word": "decorum",
+   "class": "n.",
+   "meaning": "decoro, comportamento adequado",
+   "example": "Maintain decorum in client meetings."
+  },
+  {
+   "lang": "en",
+   "word": "deference",
+   "class": "n.",
+   "meaning": "respeito e consideração pela opinião de outra pessoa",
+   "example": "In deference to the senior partner, she spoke last."
+  },
+  {
+   "lang": "en",
+   "word": "deft",
+   "class": "adj.",
+   "meaning": "hábil, rápido e preciso",
+   "example": "A deft touch saved the negotiation."
+  },
+  {
+   "lang": "en",
+   "word": "deleterious",
+   "class": "adj.",
+   "meaning": "prejudicial, nocivo",
+   "example": "Lack of sleep has deleterious effects on focus."
+  },
+  {
+   "lang": "en",
+   "word": "demur",
+   "class": "v.",
+   "meaning": "objetar, hesitar",
+   "example": "She demurred when asked to work weekends."
+  },
+  {
+   "lang": "en",
+   "word": "denigrate",
+   "class": "v.",
+   "meaning": "depreciar, difamar",
+   "example": "Never denigrate a former employer in interviews."
+  },
+  {
+   "lang": "en",
+   "word": "deride",
+   "class": "v.",
+   "meaning": "ridicularizar",
+   "example": "Critics derided the plan as unrealistic."
+  },
+  {
+   "lang": "en",
+   "word": "desultory",
+   "class": "adj.",
+   "meaning": "desconexo, sem método",
+   "example": "They had a desultory conversation about the weather."
+  },
+  {
+   "lang": "en",
+   "word": "diffident",
+   "class": "adj.",
+   "meaning": "tímido, sem autoconfiança",
+   "example": "A diffident intern rarely spoke in meetings."
+  },
+  {
+   "lang": "en",
+   "word": "dilatory",
+   "class": "adj.",
+   "meaning": "que tende a atrasar",
+   "example": "Dilatory tactics delayed the vote."
+  },
+  {
+   "lang": "en",
+   "word": "discerning",
+   "class": "adj.",
+   "meaning": "criterioso, de bom gosto",
+   "example": "Discerning clients expect impeccable service."
+  },
+  {
+   "lang": "en",
+   "word": "disparage",
+   "class": "v.",
+   "meaning": "menosprezar",
+   "example": "He disparaged the competition's product."
+  },
+  {
+   "lang": "en",
+   "word": "disseminate",
+   "class": "v.",
+   "meaning": "disseminar, divulgar",
+   "example": "The study was disseminated widely."
+  },
+  {
+   "lang": "en",
+   "word": "dogmatic",
+   "class": "adj.",
+   "meaning": "dogmático, inflexível",
+   "example": "A dogmatic approach ignores new evidence."
+  },
+  {
+   "lang": "en",
+   "word": "dubious",
+   "class": "adj.",
+   "meaning": "duvidoso, suspeito",
+   "example": "The claims seemed dubious at best."
+  },
+  {
+   "lang": "en",
+   "word": "ebullient",
+   "class": "adj.",
+   "meaning": "efervescente, entusiasmado",
+   "example": "The ebullient founder celebrated the funding round."
+  },
+  {
+   "lang": "en",
+   "word": "eclectic",
+   "class": "adj.",
+   "meaning": "eclético, variado",
+   "example": "She has an eclectic taste in music."
+  },
+  {
+   "lang": "en",
+   "word": "efficacy",
+   "class": "n.",
+   "meaning": "eficácia",
+   "example": "The efficacy of the policy is still debated."
+  },
+  {
+   "lang": "en",
+   "word": "effrontery",
+   "class": "n.",
+   "meaning": "descaramento, ousadia insolente",
+   "example": "He had the effrontery to ask for a raise after missing deadlines."
+  },
+  {
+   "lang": "en",
+   "word": "egregious",
+   "class": "adj.",
+   "meaning": "flagrante, notoriamente ruim",
+   "example": "The audit uncovered an egregious accounting error."
+  },
+  {
+   "lang": "en",
+   "word": "elucidate",
+   "class": "v.",
+   "meaning": "esclarecer, elucidar",
+   "example": "Could you elucidate the methodology?"
+  },
+  {
+   "lang": "en",
+   "word": "emulate",
+   "class": "v.",
+   "meaning": "imitar para igualar ou superar",
+   "example": "Young analysts emulate their mentors."
+  },
+  {
+   "lang": "en",
+   "word": "enervate",
+   "class": "v.",
+   "meaning": "enfraquecer, esgotar",
+   "example": "The heat enervated everyone by noon."
+  },
+  {
+   "lang": "en",
+   "word": "enigmatic",
+   "class": "adj.",
+   "meaning": "enigmático, misterioso",
+   "example": "He gave an enigmatic smile."
+  },
+  {
+   "lang": "en",
+   "word": "ephemeral",
+   "class": "adj.",
+   "meaning": "efêmero, passageiro",
+   "example": "Viral fame is often ephemeral."
+  },
+  {
+   "lang": "en",
+   "word": "equanimity",
+   "class": "n.",
+   "meaning": "serenidade e equilíbrio, sobretudo sob pressão",
+   "example": "She handled the market sell-off with remarkable equanimity."
+  },
+  {
+   "lang": "en",
+   "word": "equivocate",
+   "class": "v.",
+   "meaning": "usar linguagem ambígua para fugir da verdade",
+   "example": "The minister equivocated when asked about the deficit."
+  },
+  {
+   "lang": "en",
+   "word": "erudite",
+   "class": "adj.",
+   "meaning": "erudito, culto",
+   "example": "An erudite speaker quoted Montaigne."
+  },
+  {
+   "lang": "en",
+   "word": "esoteric",
+   "class": "adj.",
+   "meaning": "esotérico, para poucos",
+   "example": "The talk covered esoteric points of derivatives pricing."
+  },
+  {
+   "lang": "en",
+   "word": "espouse",
+   "class": "v.",
+   "meaning": "adotar, defender (uma ideia)",
+   "example": "She espouses a minimalist lifestyle."
+  },
+  {
+   "lang": "en",
+   "word": "exacerbate",
+   "class": "v.",
+   "meaning": "agravar, piorar",
+   "example": "Panic selling exacerbated the crash."
+  },
+  {
+   "lang": "en",
+   "word": "exculpate",
+   "class": "v.",
+   "meaning": "inocentar",
+   "example": "New evidence exculpated the accused."
+  },
+  {
+   "lang": "en",
+   "word": "exemplary",
+   "class": "adj.",
+   "meaning": "exemplar",
+   "example": "Her exemplary work earned a promotion."
+  },
+  {
+   "lang": "en",
+   "word": "exhort",
+   "class": "v.",
+   "meaning": "exortar, incentivar fortemente",
+   "example": "The coach exhorted the team to keep going."
+  },
+  {
+   "lang": "en",
+   "word": "exigent",
+   "class": "adj.",
+   "meaning": "urgente; exigente",
+   "example": "Exigent circumstances required a quick decision."
+  },
+  {
+   "lang": "en",
+   "word": "expedient",
+   "class": "adj.",
+   "meaning": "conveniente, prático (mesmo que pouco ético)",
+   "example": "Cutting quality was expedient but short-sighted."
+  },
+  {
+   "lang": "en",
+   "word": "extol",
+   "class": "v.",
+   "meaning": "exaltar, louvar",
+   "example": "The review extolled the new design."
+  },
+  {
+   "lang": "en",
+   "word": "facetious",
+   "class": "adj.",
+   "meaning": "jocoso fora de hora",
+   "example": "His facetious remark offended the client."
+  },
+  {
+   "lang": "en",
+   "word": "fallacious",
+   "class": "adj.",
+   "meaning": "falacioso, enganoso",
+   "example": "The argument rests on a fallacious premise."
+  },
+  {
+   "lang": "en",
+   "word": "fastidious",
+   "class": "adj.",
+   "meaning": "extremamente meticuloso e exigente com detalhes",
+   "example": "A fastidious editor, she checked every figure twice."
+  },
+  {
+   "lang": "en",
+   "word": "fatuous",
+   "class": "adj.",
+   "meaning": "tolo, fútil",
+   "example": "It was a fatuous question."
+  },
+  {
+   "lang": "en",
+   "word": "fervent",
+   "class": "adj.",
+   "meaning": "fervoroso, ardente",
+   "example": "A fervent believer in lifelong learning."
+  },
+  {
+   "lang": "en",
+   "word": "flagrant",
+   "class": "adj.",
+   "meaning": "flagrante, evidente",
+   "example": "A flagrant violation of the rules."
+  },
+  {
+   "lang": "en",
+   "word": "foment",
+   "class": "v.",
+   "meaning": "fomentar, instigar",
+   "example": "Rumors fomented panic among investors."
+  },
+  {
+   "lang": "en",
+   "word": "forbearance",
+   "class": "n.",
+   "meaning": "paciência, tolerância",
+   "example": "She showed great forbearance with the delays."
+  },
+  {
+   "lang": "en",
+   "word": "fortuitous",
+   "class": "adj.",
+   "meaning": "fortuito, casual (e feliz)",
+   "example": "A fortuitous meeting led to a job offer."
+  },
+  {
+   "lang": "en",
+   "word": "furtive",
+   "class": "adj.",
+   "meaning": "furtivo, disfarçado",
+   "example": "He cast a furtive glance at his phone."
+  },
+  {
+   "lang": "en",
+   "word": "garrulous",
+   "class": "adj.",
+   "meaning": "tagarela",
+   "example": "The garrulous driver talked the whole trip."
+  },
+  {
+   "lang": "en",
+   "word": "gregarious",
+   "class": "adj.",
+   "meaning": "sociável, que gosta de companhia",
+   "example": "A gregarious personality helps in sales."
+  },
+  {
+   "lang": "en",
+   "word": "guile",
+   "class": "n.",
+   "meaning": "astúcia, malícia",
+   "example": "He won the deal through guile rather than merit."
+  },
+  {
+   "lang": "en",
+   "word": "hackneyed",
+   "class": "adj.",
+   "meaning": "batido, clichê",
+   "example": "Avoid hackneyed phrases in your cover letter."
+  },
+  {
+   "lang": "en",
+   "word": "harbinger",
+   "class": "n.",
+   "meaning": "prenúncio, arauto",
+   "example": "Falling yields were a harbinger of recession."
+  },
+  {
+   "lang": "en",
+   "word": "hegemony",
+   "class": "n.",
+   "meaning": "hegemonia, domínio",
+   "example": "The firm's hegemony in the sector is fading."
+  },
+  {
+   "lang": "en",
+   "word": "hubris",
+   "class": "n.",
+   "meaning": "arrogância excessiva que leva à queda",
+   "example": "Hubris led the firm to ignore obvious risks."
+  },
+  {
+   "lang": "en",
+   "word": "iconoclast",
+   "class": "n.",
+   "meaning": "iconoclasta, que ataca convenções",
+   "example": "An iconoclast in a conservative industry."
+  },
+  {
+   "lang": "en",
+   "word": "idiosyncratic",
+   "class": "adj.",
+   "meaning": "peculiar, idiossincrático",
+   "example": "His idiosyncratic style puzzled the team."
+  },
+  {
+   "lang": "en",
+   "word": "ignominious",
+   "class": "adj.",
+   "meaning": "vergonhoso, humilhante",
+   "example": "The club suffered an ignominious defeat."
+  },
+  {
+   "lang": "en",
+   "word": "imminent",
+   "class": "adj.",
+   "meaning": "iminente",
+   "example": "A rate cut seemed imminent."
+  },
+  {
+   "lang": "en",
+   "word": "impassive",
+   "class": "adj.",
+   "meaning": "impassível, sem emoção",
+   "example": "She remained impassive during the questioning."
+  },
+  {
+   "lang": "en",
+   "word": "impeccable",
+   "class": "adj.",
+   "meaning": "impecável",
+   "example": "Impeccable formatting signals attention to detail."
+  },
+  {
+   "lang": "en",
+   "word": "impervious",
+   "class": "adj.",
+   "meaning": "impermeável; insensível a",
+   "example": "He seemed impervious to criticism."
+  },
+  {
+   "lang": "en",
+   "word": "impetuous",
+   "class": "adj.",
+   "meaning": "impulsivo, que age sem pensar",
+   "example": "An impetuous trade wiped out a month of gains."
+  },
+  {
+   "lang": "en",
+   "word": "implacable",
+   "class": "adj.",
+   "meaning": "implacável",
+   "example": "An implacable opponent in court."
+  },
+  {
+   "lang": "en",
+   "word": "inadvertent",
+   "class": "adj.",
+   "meaning": "inadvertido, sem querer",
+   "example": "An inadvertent error in the formula."
+  },
+  {
+   "lang": "en",
+   "word": "incisive",
+   "class": "adj.",
+   "meaning": "incisivo, perspicaz",
+   "example": "She asked an incisive question about margins."
+  },
+  {
+   "lang": "en",
+   "word": "incongruous",
+   "class": "adj.",
+   "meaning": "incongruente, destoante",
+   "example": "The modern sculpture looked incongruous in the old hall."
+  },
+  {
+   "lang": "en",
+   "word": "indefatigable",
+   "class": "adj.",
+   "meaning": "incansável",
+   "example": "An indefatigable researcher."
+  },
+  {
+   "lang": "en",
+   "word": "indolent",
+   "class": "adj.",
+   "meaning": "indolente, preguiçoso",
+   "example": "An indolent approach won't pass the exam."
+  },
+  {
+   "lang": "en",
+   "word": "ineffable",
+   "class": "adj.",
+   "meaning": "inefável, indescritível",
+   "example": "The view from the summit was ineffable."
+  },
+  {
+   "lang": "en",
+   "word": "inexorable",
+   "class": "adj.",
+   "meaning": "implacável, impossível de deter",
+   "example": "The inexorable rise of interest rates squeezed margins."
+  },
+  {
+   "lang": "en",
+   "word": "ingenuous",
+   "class": "adj.",
+   "meaning": "ingênuo, sincero demais",
+   "example": "It was ingenuous to trust the offer."
+  },
+  {
+   "lang": "en",
+   "word": "inimical",
+   "class": "adj.",
+   "meaning": "hostil, prejudicial",
+   "example": "Policies inimical to growth."
+  },
+  {
+   "lang": "en",
+   "word": "innocuous",
+   "class": "adj.",
+   "meaning": "inofensivo",
+   "example": "An innocuous question started the debate."
+  },
+  {
+   "lang": "en",
+   "word": "insipid",
+   "class": "adj.",
+   "meaning": "insípido, sem graça",
+   "example": "The presentation was insipid."
+  },
+  {
+   "lang": "en",
+   "word": "intransigent",
+   "class": "adj.",
+   "meaning": "intransigente",
+   "example": "Intransigent negotiators stalled the deal."
+  },
+  {
+   "lang": "en",
+   "word": "inundate",
+   "class": "v.",
+   "meaning": "inundar, sobrecarregar",
+   "example": "We were inundated with applications."
+  },
+  {
+   "lang": "en",
+   "word": "irascible",
+   "class": "adj.",
+   "meaning": "irascível, irritadiço",
+   "example": "An irascible boss makes for a tense office."
+  },
+  {
+   "lang": "en",
+   "word": "jettison",
+   "class": "v.",
+   "meaning": "descartar, abandonar",
+   "example": "The company jettisoned its unprofitable units."
+  },
+  {
+   "lang": "en",
+   "word": "judicious",
+   "class": "adj.",
+   "meaning": "sensato, criterioso",
+   "example": "A judicious use of debt can fuel growth."
+  },
+  {
+   "lang": "en",
+   "word": "juxtapose",
+   "class": "v.",
+   "meaning": "colocar lado a lado para comparar ou contrastar",
+   "example": "The chart juxtaposes revenue with cash flow."
+  },
+  {
+   "lang": "en",
+   "word": "lethargic",
+   "class": "adj.",
+   "meaning": "letárgico, sem energia",
+   "example": "The market was lethargic before the holidays."
+  },
+  {
+   "lang": "en",
+   "word": "levity",
+   "class": "n.",
+   "meaning": "leveza, humor em momento sério",
+   "example": "A bit of levity eased the tension."
+  },
+  {
+   "lang": "en",
+   "word": "loquacious",
+   "class": "adj.",
+   "meaning": "loquaz, falante",
+   "example": "The loquacious host barely let guests speak."
+  },
+  {
+   "lang": "en",
+   "word": "lucid",
+   "class": "adj.",
+   "meaning": "lúcido, claro",
+   "example": "She gave a lucid explanation of the model."
+  },
+  {
+   "lang": "en",
+   "word": "lugubrious",
+   "class": "adj.",
+   "meaning": "lúgubre, sombrio",
+   "example": "A lugubrious tone filled the meeting room."
+  },
+  {
+   "lang": "en",
+   "word": "magnanimous",
+   "class": "adj.",
+   "meaning": "generoso e nobre, especialmente com um rival",
+   "example": "He was magnanimous in victory and thanked his opponents."
+  },
+  {
+   "lang": "en",
+   "word": "malleable",
+   "class": "adj.",
+   "meaning": "maleável",
+   "example": "Young minds are malleable."
+  },
+  {
+   "lang": "en",
+   "word": "maverick",
+   "class": "n.",
+   "meaning": "independente, que segue o próprio caminho",
+   "example": "A maverick investor who ignored the consensus."
+  },
+  {
+   "lang": "en",
+   "word": "mendacious",
+   "class": "adj.",
+   "meaning": "mentiroso",
+   "example": "The report contained mendacious claims."
+  },
+  {
+   "lang": "en",
+   "word": "meticulous",
+   "class": "adj.",
+   "meaning": "meticuloso",
+   "example": "Meticulous notes saved him in the exam."
+  },
+  {
+   "lang": "en",
+   "word": "mollify",
+   "class": "v.",
+   "meaning": "acalmar, apaziguar",
+   "example": "The refund mollified the angry customer."
+  },
+  {
+   "lang": "en",
+   "word": "morose",
+   "class": "adj.",
+   "meaning": "melancólico, taciturno",
+   "example": "He was morose after the rejection."
+  },
+  {
+   "lang": "en",
+   "word": "mundane",
+   "class": "adj.",
+   "meaning": "mundano, rotineiro",
+   "example": "Automate the mundane tasks first."
+  },
+  {
+   "lang": "en",
+   "word": "myriad",
+   "class": "adj.",
+   "meaning": "inúmeros",
+   "example": "There are myriad ways to solve this."
+  },
+  {
+   "lang": "en",
+   "word": "nascent",
+   "class": "adj.",
+   "meaning": "nascente, incipiente",
+   "example": "A nascent industry with huge potential."
+  },
+  {
+   "lang": "en",
+   "word": "nefarious",
+   "class": "adj.",
+   "meaning": "nefasto, perverso",
+   "example": "A nefarious scheme to defraud investors."
+  },
+  {
+   "lang": "en",
+   "word": "negligible",
+   "class": "adj.",
+   "meaning": "insignificante",
+   "example": "The impact on costs was negligible."
+  },
+  {
+   "lang": "en",
+   "word": "nonchalant",
+   "class": "adj.",
+   "meaning": "despreocupado, que demonstra calma e indiferença",
+   "example": "He seemed nonchalant despite the looming deadline."
+  },
+  {
+   "lang": "en",
+   "word": "obdurate",
+   "class": "adj.",
+   "meaning": "obstinado, inflexível",
+   "example": "He remained obdurate despite the evidence."
+  },
+  {
+   "lang": "en",
+   "word": "obfuscate",
+   "class": "v.",
+   "meaning": "tornar obscuro ou confuso de propósito",
+   "example": "The footnotes seemed designed to obfuscate the real costs."
+  },
+  {
+   "lang": "en",
+   "word": "oblique",
+   "class": "adj.",
+   "meaning": "indireto, oblíquo",
+   "example": "She made an oblique reference to the scandal."
+  },
+  {
+   "lang": "en",
+   "word": "obsequious",
+   "class": "adj.",
+   "meaning": "servil, excessivamente ansioso por agradar",
+   "example": "The obsequious assistant agreed with everything the CEO said."
+  },
+  {
+   "lang": "en",
+   "word": "obstinate",
+   "class": "adj.",
+   "meaning": "obstinado, teimoso",
+   "example": "An obstinate refusal to adapt."
+  },
+  {
+   "lang": "en",
+   "word": "onerous",
+   "class": "adj.",
+   "meaning": "oneroso, pesado",
+   "example": "Onerous regulations slowed the project."
+  },
+  {
+   "lang": "en",
+   "word": "opaque",
+   "class": "adj.",
+   "meaning": "opaco, pouco transparente",
+   "example": "The fund's fee structure is opaque."
+  },
+  {
+   "lang": "en",
+   "word": "opulent",
+   "class": "adj.",
+   "meaning": "opulento, luxuoso",
+   "example": "An opulent hotel lobby."
+  },
+  {
+   "lang": "en",
+   "word": "ostensible",
+   "class": "adj.",
+   "meaning": "aparente, alegado",
+   "example": "The ostensible reason was budget cuts."
+  },
+  {
+   "lang": "en",
+   "word": "ostentatious",
+   "class": "adj.",
+   "meaning": "ostentoso",
+   "example": "An ostentatious display of wealth."
+  },
+  {
+   "lang": "en",
+   "word": "palpable",
+   "class": "adj.",
+   "meaning": "palpável",
+   "example": "The tension in the room was palpable."
+  },
+  {
+   "lang": "en",
+   "word": "panacea",
+   "class": "n.",
+   "meaning": "panaceia",
+   "example": "No single policy is a panacea."
+  },
+  {
+   "lang": "en",
+   "word": "paragon",
+   "class": "n.",
+   "meaning": "modelo de perfeição",
+   "example": "A paragon of integrity."
+  },
+  {
+   "lang": "en",
+   "word": "pariah",
+   "class": "n.",
+   "meaning": "pária, excluído",
+   "example": "The firm became a pariah after the scandal."
+  },
+  {
+   "lang": "en",
+   "word": "parsimonious",
+   "class": "adj.",
+   "meaning": "extremamente econômico; avarento",
+   "example": "The parsimonious budget left no room for surprises."
+  },
+  {
+   "lang": "en",
+   "word": "paucity",
+   "class": "n.",
+   "meaning": "escassez",
+   "example": "A paucity of reliable data."
+  },
+  {
+   "lang": "en",
+   "word": "pedantic",
+   "class": "adj.",
+   "meaning": "pedante",
+   "example": "A pedantic focus on minor details."
+  },
+  {
+   "lang": "en",
+   "word": "penchant",
+   "class": "n.",
+   "meaning": "inclinação, gosto",
+   "example": "He has a penchant for long walks."
+  },
+  {
+   "lang": "en",
+   "word": "penurious",
+   "class": "adj.",
+   "meaning": "paupérrimo; muito avarento",
+   "example": "A penurious childhood shaped his values."
+  },
+  {
+   "lang": "en",
+   "word": "perfunctory",
+   "class": "adj.",
+   "meaning": "feito por obrigação, com pouco cuidado ou interesse",
+   "example": "He gave the report a perfunctory glance before signing it."
+  },
+  {
+   "lang": "en",
+   "word": "peripatetic",
+   "class": "adj.",
+   "meaning": "itinerante",
+   "example": "A peripatetic consultant always on planes."
+  },
+  {
+   "lang": "en",
+   "word": "pernicious",
+   "class": "adj.",
+   "meaning": "nocivo de modo gradual e pouco perceptível",
+   "example": "Procrastination has a pernicious effect on long projects."
+  },
+  {
+   "lang": "en",
+   "word": "perspicacious",
+   "class": "adj.",
+   "meaning": "perspicaz, de percepção aguçada",
+   "example": "A perspicacious investor spotted the trend years earlier."
+  },
+  {
+   "lang": "en",
+   "word": "perspicuous",
+   "class": "adj.",
+   "meaning": "claro, fácil de entender",
+   "example": "A perspicuous summary of the findings."
+  },
+  {
+   "lang": "en",
+   "word": "pervasive",
+   "class": "adj.",
+   "meaning": "difundido, onipresente",
+   "example": "The pervasive use of AI in offices."
+  },
+  {
+   "lang": "en",
+   "word": "petulant",
+   "class": "adj.",
+   "meaning": "petulante, irritadiço",
+   "example": "A petulant reply to a simple question."
+  },
+  {
+   "lang": "en",
+   "word": "philanthropic",
+   "class": "adj.",
+   "meaning": "filantrópico",
+   "example": "A philanthropic foundation funds the program."
+  },
+  {
+   "lang": "en",
+   "word": "pithy",
+   "class": "adj.",
+   "meaning": "breve e cheio de significado; incisivo",
+   "example": "He summed up the strategy in one pithy sentence."
+  },
+  {
+   "lang": "en",
+   "word": "placate",
+   "class": "v.",
+   "meaning": "apaziguar",
+   "example": "The manager tried to placate the team."
+  },
+  {
+   "lang": "en",
+   "word": "platitude",
+   "class": "n.",
+   "meaning": "chavão, lugar-comum",
+   "example": "The speech was a string of platitudes."
+  },
+  {
+   "lang": "en",
+   "word": "plethora",
+   "class": "n.",
+   "meaning": "pletora, excesso",
+   "example": "A plethora of options can paralyze choice."
+  },
+  {
+   "lang": "en",
+   "word": "poignant",
+   "class": "adj.",
+   "meaning": "pungente, comovente",
+   "example": "A poignant farewell speech."
+  },
+  {
+   "lang": "en",
+   "word": "precarious",
+   "class": "adj.",
+   "meaning": "precário, instável",
+   "example": "A precarious financial position."
+  },
+  {
+   "lang": "en",
+   "word": "precocious",
+   "class": "adj.",
+   "meaning": "precoce",
+   "example": "A precocious talent for mathematics."
+  },
+  {
+   "lang": "en",
+   "word": "predilection",
+   "class": "n.",
+   "meaning": "predileção",
+   "example": "A predilection for classical music."
+  },
+  {
+   "lang": "en",
+   "word": "prescient",
+   "class": "adj.",
+   "meaning": "que antevê acontecimentos; presciente",
+   "example": "His warning about rising rates proved prescient."
+  },
+  {
+   "lang": "en",
+   "word": "proclivity",
+   "class": "n.",
+   "meaning": "propensão, tendência",
+   "example": "A proclivity for risk-taking."
+  },
+  {
+   "lang": "en",
+   "word": "prodigious",
+   "class": "adj.",
+   "meaning": "prodigioso, enorme",
+   "example": "A prodigious memory for numbers."
+  },
+  {
+   "lang": "en",
+   "word": "profligate",
+   "class": "adj.",
+   "meaning": "perdulário, esbanjador",
+   "example": "Profligate spending drained the reserves."
+  },
+  {
+   "lang": "en",
+   "word": "proliferate",
+   "class": "v.",
+   "meaning": "proliferar",
+   "example": "Startups proliferated after the reform."
+  },
+  {
+   "lang": "en",
+   "word": "propensity",
+   "class": "n.",
+   "meaning": "propensão",
+   "example": "A propensity to overthink decisions."
+  },
+  {
+   "lang": "en",
+   "word": "propitious",
+   "class": "adj.",
+   "meaning": "propício, favorável",
+   "example": "A propitious moment to launch."
+  },
+  {
+   "lang": "en",
+   "word": "prosaic",
+   "class": "adj.",
+   "meaning": "prosaico, comum",
+   "example": "The truth was more prosaic."
+  },
+  {
+   "lang": "en",
+   "word": "proscribe",
+   "class": "v.",
+   "meaning": "proibir",
+   "example": "The rules proscribe insider trading."
+  },
+  {
+   "lang": "en",
+   "word": "provincial",
+   "class": "adj.",
+   "meaning": "provinciano, de visão estreita",
+   "example": "A provincial attitude toward foreign ideas."
+  },
+  {
+   "lang": "en",
+   "word": "prudent",
+   "class": "adj.",
+   "meaning": "prudente",
+   "example": "It is prudent to keep an emergency fund."
+  },
+  {
+   "lang": "en",
+   "word": "pugnacious",
+   "class": "adj.",
+   "meaning": "belicoso, briguento",
+   "example": "A pugnacious interviewer."
+  },
+  {
+   "lang": "en",
+   "word": "punctilious",
+   "class": "adj.",
+   "meaning": "meticuloso com regras e detalhes",
+   "example": "A punctilious approach to compliance."
+  },
+  {
+   "lang": "en",
+   "word": "querulous",
+   "class": "adj.",
+   "meaning": "queixoso, rabugento",
+   "example": "A querulous tone in every email."
+  },
+  {
+   "lang": "en",
+   "word": "quintessential",
+   "class": "adj.",
+   "meaning": "quintessencial, típico",
+   "example": "The quintessential São Paulo traffic jam."
+  },
+  {
+   "lang": "en",
+   "word": "quixotic",
+   "class": "adj.",
+   "meaning": "idealista a ponto de ser impraticável; quixotesco",
+   "example": "Launching without funding was a quixotic idea."
+  },
+  {
+   "lang": "en",
+   "word": "rancor",
+   "class": "n.",
+   "meaning": "rancor",
+   "example": "The divorce ended without rancor."
+  },
+  {
+   "lang": "en",
+   "word": "rapacious",
+   "class": "adj.",
+   "meaning": "voraz, ganancioso",
+   "example": "Rapacious lenders exploited borrowers."
+  },
+  {
+   "lang": "en",
+   "word": "rebuke",
+   "class": "v.",
+   "meaning": "repreender",
+   "example": "The judge rebuked the lawyer."
+  },
+  {
+   "lang": "en",
+   "word": "recalcitrant",
+   "class": "adj.",
+   "meaning": "teimosamente resistente a autoridade ou controle",
+   "example": "The board struggled with a recalcitrant minority shareholder."
+  },
+  {
+   "lang": "en",
+   "word": "recluse",
+   "class": "n.",
+   "meaning": "recluso, eremita",
+   "example": "He became a recluse after retiring."
+  },
+  {
+   "lang": "en",
+   "word": "redolent",
+   "class": "adj.",
+   "meaning": "que evoca; perfumado",
+   "example": "A café redolent of fresh coffee."
+  },
+  {
+   "lang": "en",
+   "word": "refute",
+   "class": "v.",
+   "meaning": "refutar",
+   "example": "The data refutes the claim."
+  },
+  {
+   "lang": "en",
+   "word": "relegate",
+   "class": "v.",
+   "meaning": "relegar, rebaixar",
+   "example": "The issue was relegated to a footnote."
+  },
+  {
+   "lang": "en",
+   "word": "relinquish",
+   "class": "v.",
+   "meaning": "renunciar a, abrir mão",
+   "example": "He relinquished control of the company."
+  },
+  {
+   "lang": "en",
+   "word": "remiss",
+   "class": "adj.",
+   "meaning": "negligente",
+   "example": "I would be remiss not to thank the team."
+  },
+  {
+   "lang": "en",
+   "word": "reprehensible",
+   "class": "adj.",
+   "meaning": "repreensível",
+   "example": "Reprehensible behavior toward staff."
+  },
+  {
+   "lang": "en",
+   "word": "reproach",
+   "class": "n.",
+   "meaning": "censura, repreensão",
+   "example": "Her conduct was beyond reproach."
+  },
+  {
+   "lang": "en",
+   "word": "repudiate",
+   "class": "v.",
+   "meaning": "repudiar",
+   "example": "He repudiated the earlier statement."
+  },
+  {
+   "lang": "en",
+   "word": "rescind",
+   "class": "v.",
+   "meaning": "revogar, anular",
+   "example": "The offer was rescinded."
+  },
+  {
+   "lang": "en",
+   "word": "reticent",
+   "class": "adj.",
+   "meaning": "reservado, reticente",
+   "example": "He was reticent about his plans."
+  },
+  {
+   "lang": "en",
+   "word": "reverent",
+   "class": "adj.",
+   "meaning": "reverente",
+   "example": "A reverent silence in the cathedral."
+  },
+  {
+   "lang": "en",
+   "word": "sagacious",
+   "class": "adj.",
+   "meaning": "sagaz, de bom julgamento e discernimento",
+   "example": "A sagacious mentor knows when to stay silent."
+  },
+  {
+   "lang": "en",
+   "word": "sanctimonious",
+   "class": "adj.",
+   "meaning": "hipócrita, moralista",
+   "example": "A sanctimonious lecture on ethics."
+  },
+  {
+   "lang": "en",
+   "word": "scrupulous",
+   "class": "adj.",
+   "meaning": "escrupuloso",
+   "example": "Scrupulous attention to detail."
+  },
+  {
+   "lang": "en",
+   "word": "scrutinize",
+   "class": "v.",
+   "meaning": "examinar minuciosamente",
+   "example": "Investors scrutinized the balance sheet."
+  },
+  {
+   "lang": "en",
+   "word": "serendipity",
+   "class": "n.",
+   "meaning": "acaso feliz",
+   "example": "Serendipity led to the discovery."
+  },
+  {
+   "lang": "en",
+   "word": "soporific",
+   "class": "adj.",
+   "meaning": "soporífero, que dá sono",
+   "example": "A soporific lecture after lunch."
+  },
+  {
+   "lang": "en",
+   "word": "specious",
+   "class": "adj.",
+   "meaning": "enganosamente plausível",
+   "example": "A specious argument that collapsed under scrutiny."
+  },
+  {
+   "lang": "en",
+   "word": "spurious",
+   "class": "adj.",
+   "meaning": "espúrio, falso",
+   "example": "A spurious correlation between the two series."
+  },
+  {
+   "lang": "en",
+   "word": "squander",
+   "class": "v.",
+   "meaning": "desperdiçar",
+   "example": "Don't squander the opportunity."
+  },
+  {
+   "lang": "en",
+   "word": "staid",
+   "class": "adj.",
+   "meaning": "sóbrio, conservador",
+   "example": "A staid old bank modernizing its app."
+  },
+  {
+   "lang": "en",
+   "word": "stoic",
+   "class": "adj.",
+   "meaning": "estoico",
+   "example": "A stoic response to bad news."
+  },
+  {
+   "lang": "en",
+   "word": "strident",
+   "class": "adj.",
+   "meaning": "estridente; agressivo",
+   "example": "Strident criticism from the opposition."
+  },
+  {
+   "lang": "en",
+   "word": "stringent",
+   "class": "adj.",
+   "meaning": "rigoroso",
+   "example": "Stringent safety standards."
+  },
+  {
+   "lang": "en",
+   "word": "substantiate",
+   "class": "v.",
+   "meaning": "comprovar",
+   "example": "Can you substantiate that claim?"
+  },
+  {
+   "lang": "en",
+   "word": "succinct",
+   "class": "adj.",
+   "meaning": "sucinto",
+   "example": "A succinct answer impresses interviewers."
+  },
+  {
+   "lang": "en",
+   "word": "superfluous",
+   "class": "adj.",
+   "meaning": "supérfluo",
+   "example": "Cut the superfluous slides."
+  },
+  {
+   "lang": "en",
+   "word": "surreptitious",
+   "class": "adj.",
+   "meaning": "sorrateiro",
+   "example": "A surreptitious look at the answers."
+  },
+  {
+   "lang": "en",
+   "word": "tacit",
+   "class": "adj.",
+   "meaning": "tácito",
+   "example": "A tacit agreement not to compete."
+  },
+  {
+   "lang": "en",
+   "word": "taciturn",
+   "class": "adj.",
+   "meaning": "taciturno, calado",
+   "example": "A taciturn engineer who let results speak."
+  },
+  {
+   "lang": "en",
+   "word": "tantamount",
+   "class": "adj.",
+   "meaning": "equivalente a",
+   "example": "Silence was tantamount to approval."
+  },
+  {
+   "lang": "en",
+   "word": "temerity",
+   "class": "n.",
+   "meaning": "temeridade, audácia",
+   "example": "He had the temerity to interrupt the CEO."
+  },
+  {
+   "lang": "en",
+   "word": "tenacious",
+   "class": "adj.",
+   "meaning": "tenaz",
+   "example": "A tenacious pursuit of the internship."
+  },
+  {
+   "lang": "en",
+   "word": "tenuous",
+   "class": "adj.",
+   "meaning": "frágil, fraco, pouco consistente",
+   "example": "The link between the two events is tenuous at best."
+  },
+  {
+   "lang": "en",
+   "word": "torpid",
+   "class": "adj.",
+   "meaning": "apático, entorpecido",
+   "example": "A torpid economy after the shock."
+  },
+  {
+   "lang": "en",
+   "word": "tractable",
+   "class": "adj.",
+   "meaning": "tratável, manejável",
+   "example": "A tractable problem once broken down."
+  },
+  {
+   "lang": "en",
+   "word": "transient",
+   "class": "adj.",
+   "meaning": "transitório",
+   "example": "Transient volatility after the announcement."
+  },
+  {
+   "lang": "en",
+   "word": "trepidation",
+   "class": "n.",
+   "meaning": "apreensão, receio",
+   "example": "He opened the results with trepidation."
+  },
+  {
+   "lang": "en",
+   "word": "trite",
+   "class": "adj.",
+   "meaning": "banal, batido",
+   "example": "A trite motivational quote."
+  },
+  {
+   "lang": "en",
+   "word": "truculent",
+   "class": "adj.",
+   "meaning": "agressivo, beligerante",
+   "example": "A truculent reply to a fair question."
+  },
+  {
+   "lang": "en",
+   "word": "ubiquitous",
+   "class": "adj.",
+   "meaning": "presente em toda parte; onipresente",
+   "example": "Smartphones have become ubiquitous in classrooms."
+  },
+  {
+   "lang": "en",
+   "word": "unequivocal",
+   "class": "adj.",
+   "meaning": "inequívoco",
+   "example": "An unequivocal commitment to quality."
+  },
+  {
+   "lang": "en",
+   "word": "unscrupulous",
+   "class": "adj.",
+   "meaning": "inescrupuloso",
+   "example": "Unscrupulous brokers misled clients."
+  },
+  {
+   "lang": "en",
+   "word": "untenable",
+   "class": "adj.",
+   "meaning": "insustentável",
+   "example": "The position became untenable."
+  },
+  {
+   "lang": "en",
+   "word": "urbane",
+   "class": "adj.",
+   "meaning": "refinado, cortês",
+   "example": "An urbane host at the dinner."
+  },
+  {
+   "lang": "en",
+   "word": "vacillate",
+   "class": "v.",
+   "meaning": "vacilar, hesitar",
+   "example": "He vacillated between two offers."
+  },
+  {
+   "lang": "en",
+   "word": "venerable",
+   "class": "adj.",
+   "meaning": "venerável",
+   "example": "A venerable institution founded in 1893."
+  },
+  {
+   "lang": "en",
+   "word": "veracity",
+   "class": "n.",
+   "meaning": "veracidade",
+   "example": "Check the veracity of every source."
+  },
+  {
+   "lang": "en",
+   "word": "verbose",
+   "class": "adj.",
+   "meaning": "prolixo",
+   "example": "A verbose report nobody finished."
+  },
+  {
+   "lang": "en",
+   "word": "vicarious",
+   "class": "adj.",
+   "meaning": "vivido indiretamente, por meio da experiência de outra pessoa",
+   "example": "He took vicarious pleasure in his friend's success."
+  },
+  {
+   "lang": "en",
+   "word": "vindicate",
+   "class": "v.",
+   "meaning": "justificar, provar que estava certo",
+   "example": "The results vindicated her strategy."
+  },
+  {
+   "lang": "en",
+   "word": "virulent",
+   "class": "adj.",
+   "meaning": "virulento, hostil",
+   "example": "A virulent attack on the proposal."
+  },
+  {
+   "lang": "en",
+   "word": "vociferous",
+   "class": "adj.",
+   "meaning": "vociferante, ruidoso",
+   "example": "Vociferous opposition to the tax."
+  },
+  {
+   "lang": "en",
+   "word": "wane",
+   "class": "v.",
+   "meaning": "declinar, minguar",
+   "example": "Interest in the trend began to wane."
+  },
+  {
+   "lang": "en",
+   "word": "wary",
+   "class": "adj.",
+   "meaning": "cauteloso, desconfiado",
+   "example": "Be wary of guaranteed returns."
+  },
+  {
+   "lang": "en",
+   "word": "whimsical",
+   "class": "adj.",
+   "meaning": "extravagante, caprichoso",
+   "example": "A whimsical design for a café."
+  },
+  {
+   "lang": "en",
+   "word": "zealous",
+   "class": "adj.",
+   "meaning": "zeloso, fervoroso, cheio de entusiasmo",
+   "example": "A zealous analyst, he stayed late to finish the model."
+  },
+  {
+   "lang": "en",
+   "word": "zenith",
+   "class": "n.",
+   "meaning": "zênite, auge",
+   "example": "The empire at its zenith."
+  },
+  {
+   "lang": "pt",
+   "word": "abnegação",
+   "class": "s.f.",
+   "meaning": "renúncia aos próprios interesses em favor de outros ou de uma causa",
+   "example": "Cuidou do projeto com abnegação, mesmo sem reconhecimento."
+  },
+  {
+   "lang": "pt",
+   "word": "abstruso",
+   "class": "adj.",
+   "meaning": "difícil de compreender; obscuro, confuso",
+   "example": "O edital, escrito em linguagem abstrusa, gerou dezenas de dúvidas."
+  },
+  {
+   "lang": "pt",
+   "word": "acrimônia",
+   "class": "s.f.",
+   "meaning": "aspereza no trato ou nas palavras; azedume",
+   "example": "A discussão terminou em acrimônia entre os sócios."
+  },
+  {
+   "lang": "pt",
+   "word": "acurado",
+   "class": "adj.",
+   "meaning": "feito com cuidado e precisão",
+   "example": "Fez um levantamento acurado dos custos."
+  },
+  {
+   "lang": "pt",
+   "word": "admoestar",
+   "class": "v.",
+   "meaning": "repreender de forma branda; advertir",
+   "example": "O orientador admoestou o grupo pelo atraso na entrega."
+  },
+  {
+   "lang": "pt",
+   "word": "adágio",
+   "class": "s.m.",
+   "meaning": "provérbio, máxima",
+   "example": "Diz o adágio: devagar se vai ao longe."
+  },
+  {
+   "lang": "pt",
+   "word": "afável",
+   "class": "adj.",
+   "meaning": "de trato agradável, cordial e gentil",
+   "example": "Apesar do cargo, era afável com todos na equipe."
+  },
+  {
+   "lang": "pt",
+   "word": "alvissareiro",
+   "class": "adj.",
+   "meaning": "que traz boas notícias; promissor",
+   "example": "Os primeiros números do trimestre foram alvissareiros."
+  },
+  {
+   "lang": "pt",
+   "word": "alvitre",
+   "class": "s.m.",
+   "meaning": "sugestão, proposta, conselho",
+   "example": "Aceitou o alvitre do mentor."
+  },
+  {
+   "lang": "pt",
+   "word": "amealhar",
+   "class": "v.",
+   "meaning": "juntar aos poucos; poupar",
+   "example": "Amealhou o suficiente para a reserva de emergência."
+  },
+  {
+   "lang": "pt",
+   "word": "anacrônico",
+   "class": "adj.",
+   "meaning": "que está fora de seu tempo; ultrapassado",
+   "example": "O processo de aprovação em papel parece anacrônico."
+  },
+  {
+   "lang": "pt",
+   "word": "anuir",
+   "class": "v.",
+   "meaning": "consentir, concordar, dar aprovação",
+   "example": "O conselho anuiu à proposta sem ressalvas."
+  },
+  {
+   "lang": "pt",
+   "word": "anódino",
+   "class": "adj.",
+   "meaning": "inofensivo, sem importância; insosso",
+   "example": "Deu uma resposta anódina para não se comprometer."
+  },
+  {
+   "lang": "pt",
+   "word": "apanágio",
+   "class": "s.m.",
+   "meaning": "característica própria de alguém ou de algo; privilégio",
+   "example": "A pontualidade é apanágio dos bons profissionais."
+  },
+  {
+   "lang": "pt",
+   "word": "aquiescer",
+   "class": "v.",
+   "meaning": "consentir, concordar",
+   "example": "A diretoria aquiesceu ao novo cronograma."
+  },
+  {
+   "lang": "pt",
+   "word": "ardil",
+   "class": "s.m.",
+   "meaning": "artifício para enganar; estratagema",
+   "example": "O desconto era um ardil para fidelizar clientes."
+  },
+  {
+   "lang": "pt",
+   "word": "arguto",
+   "class": "adj.",
+   "meaning": "de raciocínio agudo e sutil; perspicaz",
+   "example": "Um arguto observador do mercado previu a virada."
+  },
+  {
+   "lang": "pt",
+   "word": "arraigado",
+   "class": "adj.",
+   "meaning": "profundamente enraizado; firme",
+   "example": "Mudar hábitos arraigados exige constância."
+  },
+  {
+   "lang": "pt",
+   "word": "arrefecer",
+   "class": "v.",
+   "meaning": "perder força ou intensidade; esfriar",
+   "example": "O entusiasmo dos investidores arrefeceu após o dado."
+  },
+  {
+   "lang": "pt",
+   "word": "assertivo",
+   "class": "adj.",
+   "meaning": "que afirma com segurança e clareza, sem agressividade",
+   "example": "Seja assertivo ao negociar o prazo."
+  },
+  {
+   "lang": "pt",
+   "word": "assomo",
+   "class": "s.m.",
+   "meaning": "manifestação súbita de um sentimento",
+   "example": "Num assomo de coragem, pediu o aumento."
+  },
+  {
+   "lang": "pt",
+   "word": "atávico",
+   "class": "adj.",
+   "meaning": "herdado de gerações anteriores; ancestral",
+   "example": "Tinha um medo quase atávico de dívidas."
+  },
+  {
+   "lang": "pt",
+   "word": "azáfama",
+   "class": "s.f.",
+   "meaning": "pressa, grande atividade",
+   "example": "A azáfama da semana de provas cansa."
+  },
+  {
+   "lang": "pt",
+   "word": "açodado",
+   "class": "adj.",
+   "meaning": "apressado em excesso, precipitado",
+   "example": "Uma decisão açodada pode custar caro depois."
+  },
+  {
+   "lang": "pt",
+   "word": "bazófia",
+   "class": "s.f.",
+   "meaning": "vaidade, fanfarronice",
+   "example": "Falava das conquistas com bazófia."
+  },
+  {
+   "lang": "pt",
+   "word": "beligerante",
+   "class": "adj.",
+   "meaning": "que está em guerra ou tem atitude combativa",
+   "example": "Adotou um tom beligerante na reunião de condomínio."
+  },
+  {
+   "lang": "pt",
+   "word": "blandícia",
+   "class": "s.f.",
+   "meaning": "afago, lisonja delicada",
+   "example": "Não se deixou levar pelas blandícias do vendedor."
+  },
+  {
+   "lang": "pt",
+   "word": "bonomia",
+   "class": "s.f.",
+   "meaning": "bondade simples, boa índole",
+   "example": "A bonomia do professor deixava a turma à vontade."
+  },
+  {
+   "lang": "pt",
+   "word": "cabal",
+   "class": "adj.",
+   "meaning": "completo, pleno; que não deixa dúvida",
+   "example": "O laudo apresentou prova cabal do defeito."
+  },
+  {
+   "lang": "pt",
+   "word": "caquético",
+   "class": "adj.",
+   "meaning": "enfraquecido pela idade ou pela doença; decadente",
+   "example": "A estrutura caquética da ponte exigia reforço urgente."
+  },
+  {
+   "lang": "pt",
+   "word": "catártico",
+   "class": "adj.",
+   "meaning": "que provoca alívio emocional ou purificação",
+   "example": "Terminar a última prova foi quase catártico."
+  },
+  {
+   "lang": "pt",
+   "word": "chancela",
+   "class": "s.f.",
+   "meaning": "aprovação oficial; selo, aval",
+   "example": "O projeto recebeu a chancela da reitoria."
+  },
+  {
+   "lang": "pt",
+   "word": "circunspecto",
+   "class": "adj.",
+   "meaning": "sério, prudente, que pondera antes de agir",
+   "example": "Manteve-se circunspecto diante das especulações."
+  },
+  {
+   "lang": "pt",
+   "word": "cizânia",
+   "class": "s.f.",
+   "meaning": "discórdia, desavença",
+   "example": "Um boato bastou para semear cizânia no grupo."
+  },
+  {
+   "lang": "pt",
+   "word": "cognoscível",
+   "class": "adj.",
+   "meaning": "que se pode conhecer",
+   "example": "Nem todo risco é cognoscível de antemão."
+  },
+  {
+   "lang": "pt",
+   "word": "coibir",
+   "class": "v.",
+   "meaning": "impedir, reprimir, refrear",
+   "example": "A nova regra pretende coibir fraudes nas licitações."
+  },
+  {
+   "lang": "pt",
+   "word": "comezinho",
+   "class": "adj.",
+   "meaning": "simples, corriqueiro, trivial",
+   "example": "Perdeu o dia resolvendo questões comezinhas."
+  },
+  {
+   "lang": "pt",
+   "word": "compungido",
+   "class": "adj.",
+   "meaning": "arrependido, pesaroso",
+   "example": "Pediu desculpas com ar compungido."
+  },
+  {
+   "lang": "pt",
+   "word": "concatenar",
+   "class": "v.",
+   "meaning": "encadear, ligar ideias em sequência lógica",
+   "example": "É preciso concatenar os argumentos antes de escrever."
+  },
+  {
+   "lang": "pt",
+   "word": "condescendente",
+   "class": "adj.",
+   "meaning": "que cede com facilidade; que trata com superioridade benevolente",
+   "example": "Respondeu em tom condescendente, o que irritou a todos."
+  },
+  {
+   "lang": "pt",
+   "word": "conjectura",
+   "class": "s.f.",
+   "meaning": "suposição, hipótese",
+   "example": "Por ora, é só conjectura."
+  },
+  {
+   "lang": "pt",
+   "word": "conluio",
+   "class": "s.m.",
+   "meaning": "combinação secreta para prejudicar alguém",
+   "example": "A investigação apontou conluio entre fornecedores."
+  },
+  {
+   "lang": "pt",
+   "word": "conspícuo",
+   "class": "adj.",
+   "meaning": "que salta aos olhos; notável, ilustre",
+   "example": "Sua ausência no evento foi conspícua."
+  },
+  {
+   "lang": "pt",
+   "word": "contumaz",
+   "class": "adj.",
+   "meaning": "teimoso, que persiste num hábito ou erro",
+   "example": "Era um atrasador contumaz."
+  },
+  {
+   "lang": "pt",
+   "word": "corolário",
+   "class": "s.m.",
+   "meaning": "consequência direta de algo já demonstrado",
+   "example": "A alta dos juros teve como corolário o crédito mais caro."
+  },
+  {
+   "lang": "pt",
+   "word": "cotejar",
+   "class": "v.",
+   "meaning": "comparar, confrontar",
+   "example": "Convém cotejar as duas propostas antes de decidir."
+  },
+  {
+   "lang": "pt",
+   "word": "cáustico",
+   "class": "adj.",
+   "meaning": "que queima; mordaz, sarcástico",
+   "example": "Fez um comentário cáustico sobre o relatório."
+  },
+  {
+   "lang": "pt",
+   "word": "célere",
+   "class": "adj.",
+   "meaning": "rápido, veloz",
+   "example": "A justiça precisa ser célere sem perder a qualidade."
+  },
+  {
+   "lang": "pt",
+   "word": "decano",
+   "class": "s.m.",
+   "meaning": "o membro mais antigo de uma corporação",
+   "example": "O decano do departamento abriu a cerimônia."
+  },
+  {
+   "lang": "pt",
+   "word": "deletério",
+   "class": "adj.",
+   "meaning": "nocivo, prejudicial",
+   "example": "O excesso de reuniões tem efeito deletério na produtividade."
+  },
+  {
+   "lang": "pt",
+   "word": "demagogia",
+   "class": "s.f.",
+   "meaning": "discurso que explora emoções populares para obter poder",
+   "example": "A proposta soou como pura demagogia eleitoral."
+  },
+  {
+   "lang": "pt",
+   "word": "denegrir",
+   "class": "v.",
+   "meaning": "manchar a reputação; difamar",
+   "example": "Não denigra o concorrente."
+  },
+  {
+   "lang": "pt",
+   "word": "denodo",
+   "class": "s.m.",
+   "meaning": "coragem, bravura, empenho",
+   "example": "Defendeu o projeto com denodo até o fim."
+  },
+  {
+   "lang": "pt",
+   "word": "depreender",
+   "class": "v.",
+   "meaning": "deduzir, inferir",
+   "example": "Do relatório depreende-se que a margem caiu."
+  },
+  {
+   "lang": "pt",
+   "word": "desdouro",
+   "class": "s.m.",
+   "meaning": "desonra, descrédito",
+   "example": "Não há desdouro em pedir ajuda."
+  },
+  {
+   "lang": "pt",
+   "word": "desiderato",
+   "class": "s.m.",
+   "meaning": "aquilo que se deseja; aspiração",
+   "example": "Formar-se com distinção era seu desiderato."
+  },
+  {
+   "lang": "pt",
+   "word": "destro",
+   "class": "adj.",
+   "meaning": "hábil, ágil; que usa preferencialmente a mão direita",
+   "example": "Mostrou-se destro na condução das negociações."
+  },
+  {
+   "lang": "pt",
+   "word": "diatribe",
+   "class": "s.f.",
+   "meaning": "crítica violenta e amarga",
+   "example": "O artigo era uma diatribe contra a reforma."
+  },
+  {
+   "lang": "pt",
+   "word": "diligente",
+   "class": "adj.",
+   "meaning": "cuidadoso, aplicado e rápido no que faz",
+   "example": "Um analista diligente confere cada premissa."
+  },
+  {
+   "lang": "pt",
+   "word": "dirimir",
+   "class": "v.",
+   "meaning": "resolver, esclarecer, pôr fim a uma dúvida ou disputa",
+   "example": "A reunião serviu para dirimir as dúvidas sobre o contrato."
+  },
+  {
+   "lang": "pt",
+   "word": "dissimulado",
+   "class": "adj.",
+   "meaning": "que esconde suas intenções; fingido",
+   "example": "Desconfie de elogios dissimulados."
+  },
+  {
+   "lang": "pt",
+   "word": "diuturno",
+   "class": "adj.",
+   "meaning": "que dura muito; constante",
+   "example": "Foi fruto de um trabalho diuturno de anos."
+  },
+  {
+   "lang": "pt",
+   "word": "diáfano",
+   "class": "adj.",
+   "meaning": "transparente, translúcido; delicado",
+   "example": "Uma névoa diáfana cobria o vale ao amanhecer."
+  },
+  {
+   "lang": "pt",
+   "word": "débil",
+   "class": "adj.",
+   "meaning": "fraco, frágil",
+   "example": "O argumento era débil e caiu na primeira pergunta."
+  },
+  {
+   "lang": "pt",
+   "word": "díspar",
+   "class": "adj.",
+   "meaning": "desigual, diferente",
+   "example": "Os dois candidatos têm perfis bem díspares."
+  },
+  {
+   "lang": "pt",
+   "word": "dúctil",
+   "class": "adj.",
+   "meaning": "maleável, flexível",
+   "example": "Um líder dúctil se adapta à equipe."
+  },
+  {
+   "lang": "pt",
+   "word": "efêmero",
+   "class": "adj.",
+   "meaning": "que dura pouco; passageiro",
+   "example": "O sucesso das redes pode ser efêmero."
+  },
+  {
+   "lang": "pt",
+   "word": "egrégio",
+   "class": "adj.",
+   "meaning": "distinto, ilustre, notável",
+   "example": "O egrégio tribunal julgou o recurso."
+  },
+  {
+   "lang": "pt",
+   "word": "elegíaco",
+   "class": "adj.",
+   "meaning": "melancólico, lamentoso",
+   "example": "Escreveu um texto elegíaco sobre a antiga casa."
+  },
+  {
+   "lang": "pt",
+   "word": "elucubração",
+   "class": "s.f.",
+   "meaning": "reflexão demorada e minuciosa; especulação teórica",
+   "example": "Chega de elucubrações: vamos testar a hipótese."
+  },
+  {
+   "lang": "pt",
+   "word": "elóquio",
+   "class": "s.m.",
+   "meaning": "maneira de falar; discurso",
+   "example": "Impressionou a banca com um elóquio claro e preciso."
+  },
+  {
+   "lang": "pt",
+   "word": "empedernido",
+   "class": "adj.",
+   "meaning": "endurecido, insensível, inflexível",
+   "example": "Nem o cético mais empedernido negaria os dados."
+  },
+  {
+   "lang": "pt",
+   "word": "emérito",
+   "class": "adj.",
+   "meaning": "que se distinguiu na profissão; aposentado com honras",
+   "example": "É professor emérito da universidade."
+  },
+  {
+   "lang": "pt",
+   "word": "encômio",
+   "class": "s.m.",
+   "meaning": "elogio, louvor",
+   "example": "O discurso foi um longo encômio ao fundador."
+  },
+  {
+   "lang": "pt",
+   "word": "enfático",
+   "class": "adj.",
+   "meaning": "que dá ênfase; categórico",
+   "example": "Foi enfático ao negar a demissão."
+  },
+  {
+   "lang": "pt",
+   "word": "enredo",
+   "class": "s.m.",
+   "meaning": "trama, intriga",
+   "example": "O enredo da negociação era complexo."
+  },
+  {
+   "lang": "pt",
+   "word": "ensejo",
+   "class": "s.m.",
+   "meaning": "ocasião oportuna, oportunidade",
+   "example": "Aproveito o ensejo para agradecer o apoio de todos."
+  },
+  {
+   "lang": "pt",
+   "word": "entabular",
+   "class": "v.",
+   "meaning": "dar início a uma conversa ou negociação",
+   "example": "Os dois países entabularam conversas comerciais."
+  },
+  {
+   "lang": "pt",
+   "word": "epígono",
+   "class": "s.m.",
+   "meaning": "seguidor ou imitador de um mestre ou de uma escola",
+   "example": "Mais do que um epígono, ele criou um estilo próprio."
+  },
+  {
+   "lang": "pt",
+   "word": "epítome",
+   "class": "s.m.",
+   "meaning": "resumo; exemplo perfeito de algo",
+   "example": "Ele é o epítome da disciplina."
+  },
+  {
+   "lang": "pt",
+   "word": "escorreito",
+   "class": "adj.",
+   "meaning": "correto, sem defeitos",
+   "example": "Escreveu um texto escorreito, sem um erro sequer."
+  },
+  {
+   "lang": "pt",
+   "word": "escrutínio",
+   "class": "s.m.",
+   "meaning": "exame minucioso",
+   "example": "A proposta passou por escrutínio rigoroso."
+  },
+  {
+   "lang": "pt",
+   "word": "esdrúxulo",
+   "class": "adj.",
+   "meaning": "estranho, extravagante",
+   "example": "Propôs uma solução esdrúxula para o problema."
+  },
+  {
+   "lang": "pt",
+   "word": "esmero",
+   "class": "s.m.",
+   "meaning": "cuidado extremo, capricho",
+   "example": "Preparou a apresentação com esmero."
+  },
+  {
+   "lang": "pt",
+   "word": "espúrio",
+   "class": "adj.",
+   "meaning": "ilegítimo, falso, não autêntico",
+   "example": "Os dados espúrios comprometeram a análise."
+  },
+  {
+   "lang": "pt",
+   "word": "estoico",
+   "class": "adj.",
+   "meaning": "que suporta adversidades com firmeza e serenidade",
+   "example": "Recebeu a má notícia com calma estoica."
+  },
+  {
+   "lang": "pt",
+   "word": "estrênuo",
+   "class": "adj.",
+   "meaning": "esforçado, corajoso, valente",
+   "example": "Foi um estrênuo defensor da reforma."
+  },
+  {
+   "lang": "pt",
+   "word": "estupefato",
+   "class": "adj.",
+   "meaning": "espantado, atônito",
+   "example": "Ficou estupefato com o resultado."
+  },
+  {
+   "lang": "pt",
+   "word": "exasperar",
+   "class": "v.",
+   "meaning": "irritar ao extremo; agravar",
+   "example": "A demora no atendimento exasperou os clientes."
+  },
+  {
+   "lang": "pt",
+   "word": "exequível",
+   "class": "adj.",
+   "meaning": "que se pode executar; viável",
+   "example": "O plano é ambicioso, mas exequível."
+  },
+  {
+   "lang": "pt",
+   "word": "exortar",
+   "class": "v.",
+   "meaning": "estimular, incentivar com palavras",
+   "example": "O técnico exortou o time a não desistir."
+  },
+  {
+   "lang": "pt",
+   "word": "exíguo",
+   "class": "adj.",
+   "meaning": "muito pequeno, escasso, insuficiente",
+   "example": "Com um prazo tão exíguo, era preciso priorizar."
+  },
+  {
+   "lang": "pt",
+   "word": "exímio",
+   "class": "adj.",
+   "meaning": "excelente, notável",
+   "example": "Uma exímia oradora."
+  },
+  {
+   "lang": "pt",
+   "word": "exórdio",
+   "class": "s.m.",
+   "meaning": "introdução de um discurso",
+   "example": "No exórdio, o palestrante citou Machado de Assis."
+  },
+  {
+   "lang": "pt",
+   "word": "facúndia",
+   "class": "s.f.",
+   "meaning": "facilidade e elegância no falar; eloquência",
+   "example": "Sua facúndia conquistou o júri."
+  },
+  {
+   "lang": "pt",
+   "word": "falácia",
+   "class": "s.f.",
+   "meaning": "argumento enganoso ou falso",
+   "example": "Comparar os dois casos é uma falácia."
+  },
+  {
+   "lang": "pt",
+   "word": "fastígio",
+   "class": "s.m.",
+   "meaning": "o ponto mais alto; auge",
+   "example": "Estava no fastígio da carreira quando se aposentou."
+  },
+  {
+   "lang": "pt",
+   "word": "fatídico",
+   "class": "adj.",
+   "meaning": "que traz desgraça; funesto",
+   "example": "Lembro bem daquele fatídico dia de prova."
+  },
+  {
+   "lang": "pt",
+   "word": "fausto",
+   "class": "adj.",
+   "meaning": "feliz, próspero (s.m.: luxo, pompa)",
+   "example": "Foi um ano fausto para a empresa."
+  },
+  {
+   "lang": "pt",
+   "word": "fidedigno",
+   "class": "adj.",
+   "meaning": "digno de fé; confiável",
+   "example": "Só trabalhe com fontes fidedignas."
+  },
+  {
+   "lang": "pt",
+   "word": "fleuma",
+   "class": "s.f.",
+   "meaning": "calma, serenidade, sangue-frio diante das situações",
+   "example": "Respondeu às críticas com uma fleuma admirável."
+  },
+  {
+   "lang": "pt",
+   "word": "fortuito",
+   "class": "adj.",
+   "meaning": "casual, acidental, imprevisto",
+   "example": "O encontro fortuito rendeu uma parceria."
+  },
+  {
+   "lang": "pt",
+   "word": "fremente",
+   "class": "adj.",
+   "meaning": "agitado, vibrante, trêmulo",
+   "example": "A plateia, fremente, aguardava o anúncio."
+  },
+  {
+   "lang": "pt",
+   "word": "frugal",
+   "class": "adj.",
+   "meaning": "moderado, simples, especialmente na alimentação",
+   "example": "Leva uma vida frugal e investe a diferença."
+  },
+  {
+   "lang": "pt",
+   "word": "fugaz",
+   "class": "adj.",
+   "meaning": "rápido, passageiro",
+   "example": "Foi um momento fugaz de euforia."
+  },
+  {
+   "lang": "pt",
+   "word": "galhardia",
+   "class": "s.f.",
+   "meaning": "elegância, garbo; generosidade",
+   "example": "Aceitou a derrota com galhardia."
+  },
+  {
+   "lang": "pt",
+   "word": "grandiloquente",
+   "class": "adj.",
+   "meaning": "que fala de modo pomposo e exagerado",
+   "example": "O discurso grandiloquente não convenceu ninguém."
+  },
+  {
+   "lang": "pt",
+   "word": "granjear",
+   "class": "v.",
+   "meaning": "conquistar, obter (simpatia, fama)",
+   "example": "Granjeou o respeito dos colegas."
+  },
+  {
+   "lang": "pt",
+   "word": "hermético",
+   "class": "adj.",
+   "meaning": "totalmente fechado; difícil de entender",
+   "example": "O texto era hermético até para especialistas."
+  },
+  {
+   "lang": "pt",
+   "word": "hesitante",
+   "class": "adj.",
+   "meaning": "que vacila, indeciso",
+   "example": "Deu um passo hesitante rumo à nova carreira."
+  },
+  {
+   "lang": "pt",
+   "word": "hodierno",
+   "class": "adj.",
+   "meaning": "atual, dos dias de hoje",
+   "example": "Os desafios hodiernos exigem novas soluções."
+  },
+  {
+   "lang": "pt",
+   "word": "idiossincrasia",
+   "class": "s.f.",
+   "meaning": "maneira de ser, de sentir ou de reagir própria de cada pessoa",
+   "example": "Cada sócio tem suas idiossincrasias, e conhecê-las evita atritos."
+  },
+  {
+   "lang": "pt",
+   "word": "idílico",
+   "class": "adj.",
+   "meaning": "poético, ideal, encantador",
+   "example": "Passaram férias num lugar idílico."
+  },
+  {
+   "lang": "pt",
+   "word": "idôneo",
+   "class": "adj.",
+   "meaning": "adequado, apto; que merece confiança",
+   "example": "Precisamos de um auditor idôneo e independente."
+  },
+  {
+   "lang": "pt",
+   "word": "ignaro",
+   "class": "adj.",
+   "meaning": "ignorante, que não sabe",
+   "example": "Não seja ignaro quanto aos próprios gastos."
+  },
+  {
+   "lang": "pt",
+   "word": "ilação",
+   "class": "s.f.",
+   "meaning": "conclusão tirada de fatos; dedução",
+   "example": "É uma ilação precipitada a partir de um único dado."
+  },
+  {
+   "lang": "pt",
+   "word": "imanente",
+   "class": "adj.",
+   "meaning": "que é inerente a algo; que existe dentro de si",
+   "example": "O risco é imanente a qualquer investimento."
+  },
+  {
+   "lang": "pt",
+   "word": "imbróglio",
+   "class": "s.m.",
+   "meaning": "situação confusa e complicada; embrulhada",
+   "example": "O imbróglio jurídico atrasou a obra em meses."
+  },
+  {
+   "lang": "pt",
+   "word": "impertérrito",
+   "class": "adj.",
+   "meaning": "que não se assusta; intrépido",
+   "example": "Seguiu impertérrito diante das críticas."
+  },
+  {
+   "lang": "pt",
+   "word": "impoluto",
+   "class": "adj.",
+   "meaning": "sem mancha; íntegro, honesto",
+   "example": "Tinha uma reputação impoluta no mercado."
+  },
+  {
+   "lang": "pt",
+   "word": "imprecação",
+   "class": "s.f.",
+   "meaning": "praga, maldição",
+   "example": "Saiu do jogo murmurando imprecações."
+  },
+  {
+   "lang": "pt",
+   "word": "impávido",
+   "class": "adj.",
+   "meaning": "destemido, que não se abala",
+   "example": "Seguiu impávido apesar das críticas."
+  },
+  {
+   "lang": "pt",
+   "word": "inane",
+   "class": "adj.",
+   "meaning": "vazio, fútil, sem sentido",
+   "example": "Perderam horas numa discussão inane."
+  },
+  {
+   "lang": "pt",
+   "word": "inaudito",
+   "class": "adj.",
+   "meaning": "nunca ouvido; extraordinário",
+   "example": "Um crescimento inaudito em tão pouco tempo."
+  },
+  {
+   "lang": "pt",
+   "word": "incauto",
+   "class": "adj.",
+   "meaning": "que não tem cautela; imprudente",
+   "example": "Investidores incautos caíram no golpe."
+  },
+  {
+   "lang": "pt",
+   "word": "incipiente",
+   "class": "adj.",
+   "meaning": "que está no início; principiante",
+   "example": "O mercado ainda é incipiente no Brasil."
+  },
+  {
+   "lang": "pt",
+   "word": "incólume",
+   "class": "adj.",
+   "meaning": "livre de dano; ileso, intacto",
+   "example": "A empresa saiu incólume da crise do setor."
+  },
+  {
+   "lang": "pt",
+   "word": "indelével",
+   "class": "adj.",
+   "meaning": "que não se pode apagar",
+   "example": "Aquele professor deixou uma marca indelével."
+  },
+  {
+   "lang": "pt",
+   "word": "indômito",
+   "class": "adj.",
+   "meaning": "que não se deixa dominar",
+   "example": "Tinha um espírito indômito."
+  },
+  {
+   "lang": "pt",
+   "word": "inefável",
+   "class": "adj.",
+   "meaning": "que não se pode exprimir em palavras",
+   "example": "Sentiu uma alegria inefável ao ser aprovado."
+  },
+  {
+   "lang": "pt",
+   "word": "inelutável",
+   "class": "adj.",
+   "meaning": "inevitável",
+   "example": "A mudança tecnológica é inelutável."
+  },
+  {
+   "lang": "pt",
+   "word": "inerme",
+   "class": "adj.",
+   "meaning": "sem defesa; desarmado",
+   "example": "Sem reserva de emergência, ficou inerme diante da crise."
+  },
+  {
+   "lang": "pt",
+   "word": "inexorável",
+   "class": "adj.",
+   "meaning": "que não se pode deter nem evitar; implacável",
+   "example": "O avanço inexorável do prazo exigiu foco total."
+  },
+  {
+   "lang": "pt",
+   "word": "inquirir",
+   "class": "v.",
+   "meaning": "perguntar, investigar",
+   "example": "O auditor inquiriu sobre cada lançamento."
+  },
+  {
+   "lang": "pt",
+   "word": "insigne",
+   "class": "adj.",
+   "meaning": "notável, célebre",
+   "example": "Um insigne jurista assinou o parecer."
+  },
+  {
+   "lang": "pt",
+   "word": "intempestivo",
+   "class": "adj.",
+   "meaning": "fora de hora; inoportuno",
+   "example": "Fez um comentário intempestivo durante a homenagem."
+  },
+  {
+   "lang": "pt",
+   "word": "intrépido",
+   "class": "adj.",
+   "meaning": "corajoso, ousado",
+   "example": "Um empreendedor intrépido aposta onde outros hesitam."
+  },
+  {
+   "lang": "pt",
+   "word": "inveterado",
+   "class": "adj.",
+   "meaning": "muito antigo, enraizado",
+   "example": "Um leitor inveterado."
+  },
+  {
+   "lang": "pt",
+   "word": "inócuo",
+   "class": "adj.",
+   "meaning": "que não faz mal; sem efeito",
+   "example": "A medida foi inócua contra a inflação."
+  },
+  {
+   "lang": "pt",
+   "word": "jactância",
+   "class": "s.f.",
+   "meaning": "vaidade, ostentação, presunção",
+   "example": "Falava das conquistas sem jactância."
+  },
+  {
+   "lang": "pt",
+   "word": "judicioso",
+   "class": "adj.",
+   "meaning": "que tem bom juízo; sensato",
+   "example": "Fez um uso judicioso dos recursos."
+  },
+  {
+   "lang": "pt",
+   "word": "labor",
+   "class": "s.m.",
+   "meaning": "trabalho, esforço",
+   "example": "O resultado é fruto de anos de labor."
+  },
+  {
+   "lang": "pt",
+   "word": "lacuna",
+   "class": "s.f.",
+   "meaning": "espaço vazio; falha, omissão",
+   "example": "O relatório tem uma lacuna importante."
+  },
+  {
+   "lang": "pt",
+   "word": "lacônico",
+   "class": "adj.",
+   "meaning": "que se expressa com pouquíssimas palavras; breve, conciso",
+   "example": "A resposta do diretor foi lacônica: “Veremos.”"
+  },
+  {
+   "lang": "pt",
+   "word": "lancinante",
+   "class": "adj.",
+   "meaning": "que provoca dor aguda; pungente",
+   "example": "Sentiu uma dor lancinante no joelho."
+  },
+  {
+   "lang": "pt",
+   "word": "lapidar",
+   "class": "adj.",
+   "meaning": "conciso e perfeito na forma (v.: polir pedras)",
+   "example": "Resumiu a estratégia numa frase lapidar."
+  },
+  {
+   "lang": "pt",
+   "word": "lassidão",
+   "class": "s.f.",
+   "meaning": "cansaço, fadiga, frouxidão",
+   "example": "Uma lassidão tomou conta dele no fim do semestre."
+  },
+  {
+   "lang": "pt",
+   "word": "leniente",
+   "class": "adj.",
+   "meaning": "brando, tolerante, indulgente",
+   "example": "O juiz foi leniente com o réu primário."
+  },
+  {
+   "lang": "pt",
+   "word": "letargia",
+   "class": "s.f.",
+   "meaning": "estado de torpor, apatia",
+   "example": "O mercado saiu da letargia após o anúncio."
+  },
+  {
+   "lang": "pt",
+   "word": "libelo",
+   "class": "s.m.",
+   "meaning": "escrito que acusa ou difama",
+   "example": "O artigo era um libelo contra a gestão anterior."
+  },
+  {
+   "lang": "pt",
+   "word": "limiar",
+   "class": "s.m.",
+   "meaning": "soleira, entrada; ponto inicial",
+   "example": "Estamos no limiar de uma nova fase."
+  },
+  {
+   "lang": "pt",
+   "word": "loquaz",
+   "class": "adj.",
+   "meaning": "que fala muito; tagarela",
+   "example": "O loquaz vendedor não deixava ninguém falar."
+  },
+  {
+   "lang": "pt",
+   "word": "lábil",
+   "class": "adj.",
+   "meaning": "instável, que muda com facilidade",
+   "example": "Tem um humor lábil antes das provas."
+  },
+  {
+   "lang": "pt",
+   "word": "lúcido",
+   "class": "adj.",
+   "meaning": "que pensa com clareza",
+   "example": "Fez uma análise lúcida da crise."
+  },
+  {
+   "lang": "pt",
+   "word": "magnânimo",
+   "class": "adj.",
+   "meaning": "generoso, nobre de espírito",
+   "example": "Foi magnânimo com quem o havia criticado."
+  },
+  {
+   "lang": "pt",
+   "word": "malogro",
+   "class": "s.m.",
+   "meaning": "fracasso, frustração",
+   "example": "O malogro do primeiro negócio ensinou muito."
+  },
+  {
+   "lang": "pt",
+   "word": "meticuloso",
+   "class": "adj.",
+   "meaning": "extremamente cuidadoso com detalhes",
+   "example": "Um engenheiro meticuloso confere cada cálculo."
+  },
+  {
+   "lang": "pt",
+   "word": "mister",
+   "class": "s.m.",
+   "meaning": "ofício, necessidade",
+   "example": "Faz-se mister revisar o orçamento."
+  },
+  {
+   "lang": "pt",
+   "word": "mitigar",
+   "class": "v.",
+   "meaning": "suavizar, atenuar",
+   "example": "O seguro serve para mitigar riscos."
+  },
+  {
+   "lang": "pt",
+   "word": "modorra",
+   "class": "s.f.",
+   "meaning": "sonolência, apatia, preguiça",
+   "example": "Depois do almoço, uma modorra tomou o escritório."
+  },
+  {
+   "lang": "pt",
+   "word": "mordaz",
+   "class": "adj.",
+   "meaning": "que critica com ironia corrosiva",
+   "example": "Seu humor mordaz nem sempre é bem recebido."
+  },
+  {
+   "lang": "pt",
+   "word": "mote",
+   "class": "s.m.",
+   "meaning": "tema, lema, assunto central",
+   "example": "O mote da campanha era confiança."
+  },
+  {
+   "lang": "pt",
+   "word": "nefasto",
+   "class": "adj.",
+   "meaning": "que causa dano; funesto",
+   "example": "A decisão teve consequências nefastas."
+  },
+  {
+   "lang": "pt",
+   "word": "nevrálgico",
+   "class": "adj.",
+   "meaning": "central, decisivo; sensível",
+   "example": "O ponto nevrálgico do projeto é o cronograma."
+  },
+  {
+   "lang": "pt",
+   "word": "néscio",
+   "class": "adj.",
+   "meaning": "ignorante, tolo",
+   "example": "Só um néscio ignoraria os sinais de alerta."
+  },
+  {
+   "lang": "pt",
+   "word": "obliterar",
+   "class": "v.",
+   "meaning": "apagar, eliminar por completo",
+   "example": "A crise obliterou anos de crescimento."
+  },
+  {
+   "lang": "pt",
+   "word": "obsoleto",
+   "class": "adj.",
+   "meaning": "que caiu em desuso; ultrapassado",
+   "example": "O software ficou obsoleto."
+  },
+  {
+   "lang": "pt",
+   "word": "obstinado",
+   "class": "adj.",
+   "meaning": "persistente, teimoso",
+   "example": "Obstinado, refez o modelo até que fechasse."
+  },
+  {
+   "lang": "pt",
+   "word": "ominoso",
+   "class": "adj.",
+   "meaning": "de mau agouro; ameaçador",
+   "example": "Nuvens ominosas anunciavam a tempestade."
+  },
+  {
+   "lang": "pt",
+   "word": "oneroso",
+   "class": "adj.",
+   "meaning": "pesado, custoso",
+   "example": "O financiamento ficou oneroso demais."
+  },
+  {
+   "lang": "pt",
+   "word": "opróbrio",
+   "class": "s.m.",
+   "meaning": "vergonha, desonra",
+   "example": "O escândalo cobriu a empresa de opróbrio."
+  },
+  {
+   "lang": "pt",
+   "word": "ostracismo",
+   "class": "s.m.",
+   "meaning": "exclusão, afastamento da vida pública",
+   "example": "Após o fracasso, caiu no ostracismo."
+  },
+  {
+   "lang": "pt",
+   "word": "palpável",
+   "class": "adj.",
+   "meaning": "que se pode tocar; evidente",
+   "example": "Os resultados já são palpáveis."
+  },
+  {
+   "lang": "pt",
+   "word": "panaceia",
+   "class": "s.f.",
+   "meaning": "remédio para todos os males",
+   "example": "Tecnologia não é panaceia para problemas de gestão."
+  },
+  {
+   "lang": "pt",
+   "word": "paradigma",
+   "class": "s.m.",
+   "meaning": "modelo, padrão de referência",
+   "example": "O projeto virou paradigma para outras cidades."
+  },
+  {
+   "lang": "pt",
+   "word": "paroxismo",
+   "class": "s.m.",
+   "meaning": "o grau máximo de uma sensação ou crise",
+   "example": "A tensão chegou ao paroxismo na reta final."
+  },
+  {
+   "lang": "pt",
+   "word": "patente",
+   "class": "adj.",
+   "meaning": "claro, evidente (s.f.: registro de invenção)",
+   "example": "Era patente o cansaço da equipe."
+  },
+  {
+   "lang": "pt",
+   "word": "pecha",
+   "class": "s.f.",
+   "meaning": "defeito, mácula, má fama",
+   "example": "Quer se livrar da pecha de impontual."
+  },
+  {
+   "lang": "pt",
+   "word": "pedante",
+   "class": "adj.",
+   "meaning": "que ostenta conhecimento de forma afetada",
+   "example": "Evite um tom pedante na apresentação."
+  },
+  {
+   "lang": "pt",
+   "word": "pejorativo",
+   "class": "adj.",
+   "meaning": "que tem sentido depreciativo",
+   "example": "Usou o termo em sentido pejorativo."
+  },
+  {
+   "lang": "pt",
+   "word": "peremptoriamente",
+   "class": "adv.",
+   "meaning": "de forma decisiva, sem admitir réplica",
+   "example": "Recusou peremptoriamente a proposta."
+  },
+  {
+   "lang": "pt",
+   "word": "peremptório",
+   "class": "adj.",
+   "meaning": "que não admite contestação; decisivo, terminante",
+   "example": "O professor foi peremptório: não haveria segunda chamada."
+  },
+  {
+   "lang": "pt",
+   "word": "perene",
+   "class": "adj.",
+   "meaning": "que dura para sempre; contínuo",
+   "example": "Busca uma fonte de renda perene."
+  },
+  {
+   "lang": "pt",
+   "word": "perfunctório",
+   "class": "adj.",
+   "meaning": "feito por obrigação, superficial",
+   "example": "Fez uma revisão perfunctória do contrato."
+  },
+  {
+   "lang": "pt",
+   "word": "pernicioso",
+   "class": "adj.",
+   "meaning": "muito nocivo, prejudicial",
+   "example": "O hábito de adiar é pernicioso."
+  },
+  {
+   "lang": "pt",
+   "word": "perquirir",
+   "class": "v.",
+   "meaning": "investigar a fundo",
+   "example": "O auditor perquiriu cada contrato."
+  },
+  {
+   "lang": "pt",
+   "word": "perspicaz",
+   "class": "adj.",
+   "meaning": "que percebe com rapidez e agudeza o que não é evidente",
+   "example": "Uma leitura perspicaz do balanço revelou o problema de caixa."
+  },
+  {
+   "lang": "pt",
+   "word": "pertinaz",
+   "class": "adj.",
+   "meaning": "persistente, tenaz",
+   "example": "Com estudo pertinaz, passou na prova."
+  },
+  {
+   "lang": "pt",
+   "word": "plausível",
+   "class": "adj.",
+   "meaning": "que se pode admitir; razoável",
+   "example": "É uma explicação plausível para a queda."
+  },
+  {
+   "lang": "pt",
+   "word": "pletora",
+   "class": "s.f.",
+   "meaning": "excesso, superabundância",
+   "example": "Há uma pletora de cursos, mas poucos bons."
+  },
+  {
+   "lang": "pt",
+   "word": "plêiade",
+   "class": "s.f.",
+   "meaning": "grupo de pessoas ilustres ou talentosas",
+   "example": "O painel reuniu uma plêiade de economistas."
+  },
+  {
+   "lang": "pt",
+   "word": "polímata",
+   "class": "s.m.",
+   "meaning": "pessoa de saber em muitas áreas",
+   "example": "Leonardo da Vinci é o polímata por excelência."
+  },
+  {
+   "lang": "pt",
+   "word": "preclaro",
+   "class": "adj.",
+   "meaning": "ilustre, famoso, notável",
+   "example": "Um preclaro professor da Poli abriu o evento."
+  },
+  {
+   "lang": "pt",
+   "word": "precário",
+   "class": "adj.",
+   "meaning": "instável, insuficiente",
+   "example": "A situação financeira era precária."
+  },
+  {
+   "lang": "pt",
+   "word": "precípuo",
+   "class": "adj.",
+   "meaning": "principal, essencial",
+   "example": "O objetivo precípuo é reduzir custos."
+  },
+  {
+   "lang": "pt",
+   "word": "prelúdio",
+   "class": "s.m.",
+   "meaning": "o que precede e anuncia algo",
+   "example": "A alta foi o prelúdio de uma correção."
+  },
+  {
+   "lang": "pt",
+   "word": "premente",
+   "class": "adj.",
+   "meaning": "urgente, que pressiona",
+   "example": "Há uma necessidade premente de caixa."
+  },
+  {
+   "lang": "pt",
+   "word": "presciência",
+   "class": "s.f.",
+   "meaning": "conhecimento antecipado do futuro",
+   "example": "Teve a presciência de vender antes da queda."
+  },
+  {
+   "lang": "pt",
+   "word": "primazia",
+   "class": "s.f.",
+   "meaning": "prioridade, superioridade",
+   "example": "A segurança tem primazia sobre o prazo."
+  },
+  {
+   "lang": "pt",
+   "word": "probo",
+   "class": "adj.",
+   "meaning": "honesto, íntegro",
+   "example": "Um gestor probo presta contas de tudo."
+  },
+  {
+   "lang": "pt",
+   "word": "procrastinar",
+   "class": "v.",
+   "meaning": "adiar, deixar para depois",
+   "example": "Procrastinar a revisão só aumenta o trabalho."
+  },
+  {
+   "lang": "pt",
+   "word": "proficiente",
+   "class": "adj.",
+   "meaning": "que domina bem um assunto ou habilidade; competente",
+   "example": "É proficiente em modelagem financeira e em Python."
+  },
+  {
+   "lang": "pt",
+   "word": "profuso",
+   "class": "adj.",
+   "meaning": "abundante, copioso",
+   "example": "A palestra trouxe exemplos profusos."
+  },
+  {
+   "lang": "pt",
+   "word": "profícuo",
+   "class": "adj.",
+   "meaning": "que dá bons resultados; proveitoso, útil",
+   "example": "Foi uma reunião profícua: saímos com três decisões."
+  },
+  {
+   "lang": "pt",
+   "word": "prolixo",
+   "class": "adj.",
+   "meaning": "que se estende demais ao falar ou escrever; difuso",
+   "example": "O relatório era prolixo; o essencial cabia em uma página."
+  },
+  {
+   "lang": "pt",
+   "word": "propalar",
+   "class": "v.",
+   "meaning": "divulgar, espalhar",
+   "example": "Não propale boatos sem checar."
+  },
+  {
+   "lang": "pt",
+   "word": "prosaico",
+   "class": "adj.",
+   "meaning": "comum, sem poesia; trivial",
+   "example": "Por trás da descoberta havia um motivo prosaico."
+  },
+  {
+   "lang": "pt",
+   "word": "pródigo",
+   "class": "adj.",
+   "meaning": "que gasta em excesso; generoso",
+   "example": "Foi pródigo em elogios à equipe."
+  },
+  {
+   "lang": "pt",
+   "word": "pueril",
+   "class": "adj.",
+   "meaning": "infantil, ingênuo",
+   "example": "Foi uma desculpa pueril."
+  },
+  {
+   "lang": "pt",
+   "word": "pusilânime",
+   "class": "adj.",
+   "meaning": "que tem pouca coragem ou firmeza de ânimo; covarde",
+   "example": "Uma liderança pusilânime evita decisões difíceis."
+  },
+  {
+   "lang": "pt",
+   "word": "quimera",
+   "class": "s.f.",
+   "meaning": "fantasia, sonho irrealizável",
+   "example": "Para muitos, a paz duradoura parece quimera."
+  },
+  {
+   "lang": "pt",
+   "word": "quiproquó",
+   "class": "s.m.",
+   "meaning": "confusão causada por um mal-entendido",
+   "example": "O quiproquó das salas atrasou a prova."
+  },
+  {
+   "lang": "pt",
+   "word": "rarefeito",
+   "class": "adj.",
+   "meaning": "pouco denso; escasso",
+   "example": "O ar rarefeito da altitude cansa rápido."
+  },
+  {
+   "lang": "pt",
+   "word": "recrudescer",
+   "class": "v.",
+   "meaning": "tornar-se mais intenso; agravar-se",
+   "example": "A inflação voltou a recrudescer no fim do ano."
+  },
+  {
+   "lang": "pt",
+   "word": "recôndito",
+   "class": "adj.",
+   "meaning": "escondido, oculto, íntimo",
+   "example": "Guardava a lembrança num canto recôndito da memória."
+  },
+  {
+   "lang": "pt",
+   "word": "redarguir",
+   "class": "v.",
+   "meaning": "replicar, responder argumentando",
+   "example": "O candidato redarguiu com dados."
+  },
+  {
+   "lang": "pt",
+   "word": "refutar",
+   "class": "v.",
+   "meaning": "contestar com provas; rebater",
+   "example": "Refutou a tese ponto por ponto."
+  },
+  {
+   "lang": "pt",
+   "word": "reiterar",
+   "class": "v.",
+   "meaning": "repetir, renovar",
+   "example": "Reitero meu interesse pela vaga."
+  },
+  {
+   "lang": "pt",
+   "word": "relapso",
+   "class": "adj.",
+   "meaning": "negligente, descuidado",
+   "example": "Foi relapso com os prazos do semestre."
+  },
+  {
+   "lang": "pt",
+   "word": "renitente",
+   "class": "adj.",
+   "meaning": "que resiste, teimoso",
+   "example": "A inflação renitente preocupa o Banco Central."
+  },
+  {
+   "lang": "pt",
+   "word": "resiliente",
+   "class": "adj.",
+   "meaning": "que se recupera de adversidades",
+   "example": "Uma equipe resiliente aprende com os erros."
+  },
+  {
+   "lang": "pt",
+   "word": "reticente",
+   "class": "adj.",
+   "meaning": "que hesita em falar; reservado",
+   "example": "Ficou reticente ao comentar o salário."
+  },
+  {
+   "lang": "pt",
+   "word": "retumbante",
+   "class": "adj.",
+   "meaning": "estrondoso, que repercute muito",
+   "example": "Foi um sucesso retumbante."
+  },
+  {
+   "lang": "pt",
+   "word": "rubricar",
+   "class": "v.",
+   "meaning": "assinar de forma abreviada; vistar",
+   "example": "Rubrique todas as páginas do contrato."
+  },
+  {
+   "lang": "pt",
+   "word": "réprobo",
+   "class": "adj.",
+   "meaning": "condenado, rejeitado",
+   "example": "Tratado como réprobo após o escândalo."
+  },
+  {
+   "lang": "pt",
+   "word": "sagaz",
+   "class": "adj.",
+   "meaning": "astuto, perspicaz",
+   "example": "Uma leitura sagaz do cenário evitou o prejuízo."
+  },
+  {
+   "lang": "pt",
+   "word": "salutar",
+   "class": "adj.",
+   "meaning": "saudável, benéfico",
+   "example": "Uma pausa no meio da tarde é salutar."
+  },
+  {
+   "lang": "pt",
+   "word": "sectário",
+   "class": "adj.",
+   "meaning": "intolerante, partidário fanático",
+   "example": "Evite debates sectários."
+  },
+  {
+   "lang": "pt",
+   "word": "sibilino",
+   "class": "adj.",
+   "meaning": "enigmático, de difícil interpretação",
+   "example": "Deu uma resposta sibilina sobre o futuro."
+  },
+  {
+   "lang": "pt",
+   "word": "sinecura",
+   "class": "s.f.",
+   "meaning": "cargo bem pago e de pouco trabalho",
+   "example": "Não confunda estágio com sinecura."
+  },
+  {
+   "lang": "pt",
+   "word": "sobejo",
+   "class": "adj.",
+   "meaning": "excessivo, de sobra",
+   "example": "Há motivos sobejos para comemorar."
+  },
+  {
+   "lang": "pt",
+   "word": "sobranceiro",
+   "class": "adj.",
+   "meaning": "que está acima; altivo, que demonstra superioridade",
+   "example": "Manteve um tom sobranceiro durante toda a negociação."
+  },
+  {
+   "lang": "pt",
+   "word": "sofisma",
+   "class": "s.m.",
+   "meaning": "argumento aparentemente válido, mas falso",
+   "example": "Esse raciocínio é um sofisma."
+  },
+  {
+   "lang": "pt",
+   "word": "solerte",
+   "class": "adj.",
+   "meaning": "astuto, sagaz, engenhoso",
+   "example": "Um negociador solerte conseguiu o desconto."
+  },
+  {
+   "lang": "pt",
+   "word": "solícito",
+   "class": "adj.",
+   "meaning": "pronto a ajudar; prestativo, atencioso",
+   "example": "O atendente foi solícito e resolveu tudo em minutos."
+  },
+  {
+   "lang": "pt",
+   "word": "subjacente",
+   "class": "adj.",
+   "meaning": "que está por baixo; implícito",
+   "example": "Há um problema subjacente de gestão."
+  },
+  {
+   "lang": "pt",
+   "word": "sublimar",
+   "class": "v.",
+   "meaning": "elevar, purificar; transformar em algo mais nobre",
+   "example": "Sublimou a frustração em estudo."
+  },
+  {
+   "lang": "pt",
+   "word": "subterfúgio",
+   "class": "s.m.",
+   "meaning": "pretexto para escapar de uma dificuldade",
+   "example": "Usou o feriado como subterfúgio para adiar."
+  },
+  {
+   "lang": "pt",
+   "word": "sucinto",
+   "class": "adj.",
+   "meaning": "breve, resumido",
+   "example": "Seja sucinto no e-mail ao recrutador."
+  },
+  {
+   "lang": "pt",
+   "word": "suplantar",
+   "class": "v.",
+   "meaning": "superar, ultrapassar",
+   "example": "A demanda suplantou todas as projeções."
+  },
+  {
+   "lang": "pt",
+   "word": "sôfrego",
+   "class": "adj.",
+   "meaning": "ansioso, ávido, impaciente",
+   "example": "Leu o resultado com olhar sôfrego."
+  },
+  {
+   "lang": "pt",
+   "word": "taciturno",
+   "class": "adj.",
+   "meaning": "calado, tristonho",
+   "example": "Andava taciturno desde a reunião."
+  },
+  {
+   "lang": "pt",
+   "word": "tangível",
+   "class": "adj.",
+   "meaning": "que se pode tocar ou medir",
+   "example": "Precisamos de metas tangíveis."
+  },
+  {
+   "lang": "pt",
+   "word": "tenaz",
+   "class": "adj.",
+   "meaning": "persistente, firme",
+   "example": "Foi tenaz na busca pelo estágio."
+  },
+  {
+   "lang": "pt",
+   "word": "tergiversar",
+   "class": "v.",
+   "meaning": "usar evasivas, fugir do assunto principal",
+   "example": "Questionado sobre os números, o ministro tergiversou."
+  },
+  {
+   "lang": "pt",
+   "word": "tergiversação",
+   "class": "s.f.",
+   "meaning": "evasiva, rodeio",
+   "example": "Chega de tergiversação: qual é o número?"
+  },
+  {
+   "lang": "pt",
+   "word": "tirocínio",
+   "class": "s.m.",
+   "meaning": "prática, experiência adquirida",
+   "example": "O tirocínio do estágio ensina o que a aula não ensina."
+  },
+  {
+   "lang": "pt",
+   "word": "torpor",
+   "class": "s.m.",
+   "meaning": "entorpecimento, apatia",
+   "example": "O calor deixava todos num torpor."
+  },
+  {
+   "lang": "pt",
+   "word": "transigir",
+   "class": "v.",
+   "meaning": "ceder, fazer concessões",
+   "example": "Não transija com a ética."
+  },
+  {
+   "lang": "pt",
+   "word": "tributário",
+   "class": "adj.",
+   "meaning": "que paga tributo; dependente (s.m.: afluente)",
+   "example": "O país é tributário das exportações agrícolas."
+  },
+  {
+   "lang": "pt",
+   "word": "tácito",
+   "class": "adj.",
+   "meaning": "não expresso, mas subentendido",
+   "example": "Havia um acordo tácito entre eles."
+  },
+  {
+   "lang": "pt",
+   "word": "tépido",
+   "class": "adj.",
+   "meaning": "morno; pouco entusiasmado",
+   "example": "A proposta teve recepção tépida."
+  },
+  {
+   "lang": "pt",
+   "word": "tíbio",
+   "class": "adj.",
+   "meaning": "morno; frouxo, sem firmeza",
+   "example": "Uma liderança tíbia não inspira ninguém."
+  },
+  {
+   "lang": "pt",
+   "word": "ubíquo",
+   "class": "adj.",
+   "meaning": "que está em toda parte; onipresente",
+   "example": "O celular tornou-se ubíquo."
+  },
+  {
+   "lang": "pt",
+   "word": "ufanismo",
+   "class": "s.m.",
+   "meaning": "orgulho exagerado do próprio país",
+   "example": "O discurso tinha um tom de ufanismo."
+  },
+  {
+   "lang": "pt",
+   "word": "urdir",
+   "class": "v.",
+   "meaning": "tramar, maquinar; tecer",
+   "example": "Urdiram um plano para virar o jogo."
+  },
+  {
+   "lang": "pt",
+   "word": "usura",
+   "class": "s.f.",
+   "meaning": "juro excessivo; avareza",
+   "example": "Juros de cartão beiram a usura."
+  },
+  {
+   "lang": "pt",
+   "word": "vaticínio",
+   "class": "s.m.",
+   "meaning": "previsão, profecia",
+   "example": "O vaticínio dos analistas não se confirmou."
+  },
+  {
+   "lang": "pt",
+   "word": "veemente",
+   "class": "adj.",
+   "meaning": "intenso, enérgico",
+   "example": "Fez uma defesa veemente do projeto."
+  },
+  {
+   "lang": "pt",
+   "word": "venal",
+   "class": "adj.",
+   "meaning": "que se deixa subornar; vendável",
+   "example": "Um fiscal venal comprometeu a obra."
+  },
+  {
+   "lang": "pt",
+   "word": "verossímil",
+   "class": "adj.",
+   "meaning": "que parece verdadeiro; plausível",
+   "example": "A projeção é verossímil, mas depende dos juros."
+  },
+  {
+   "lang": "pt",
+   "word": "vetusto",
+   "class": "adj.",
+   "meaning": "muito antigo, venerável",
+   "example": "O vetusto prédio da faculdade foi restaurado."
+  },
+  {
+   "lang": "pt",
+   "word": "vicissitude",
+   "class": "s.f.",
+   "meaning": "mudança, alternância de situações, geralmente adversas",
+   "example": "As vicissitudes do mercado exigem disciplina."
+  },
+  {
+   "lang": "pt",
+   "word": "vilipendiar",
+   "class": "v.",
+   "meaning": "desprezar, tratar com desonra",
+   "example": "Não vilipendie o trabalho alheio."
+  },
+  {
+   "lang": "pt",
+   "word": "vindouro",
+   "class": "adj.",
+   "meaning": "que há de vir; futuro",
+   "example": "Planeje os anos vindouros com calma."
+  },
+  {
+   "lang": "pt",
+   "word": "virtuose",
+   "class": "s.m.",
+   "meaning": "pessoa de grande habilidade técnica",
+   "example": "Um virtuose do Excel resolveu em minutos."
+  },
+  {
+   "lang": "pt",
+   "word": "vitupério",
+   "class": "s.m.",
+   "meaning": "insulto, ofensa grave",
+   "example": "Respondeu aos vitupérios com silêncio."
+  },
+  {
+   "lang": "pt",
+   "word": "volúvel",
+   "class": "adj.",
+   "meaning": "inconstante, que muda facilmente",
+   "example": "O mercado é volúvel no curto prazo."
+  },
+  {
+   "lang": "pt",
+   "word": "zeloso",
+   "class": "adj.",
+   "meaning": "cuidadoso, diligente",
+   "example": "Um zeloso revisor encontrou o erro."
+  },
+  {
+   "lang": "pt",
+   "word": "zênite",
+   "class": "s.m.",
+   "meaning": "o ponto mais alto; apogeu",
+   "example": "A empresa estava no zênite quando veio a crise."
+  },
+  {
+   "lang": "pt",
+   "word": "áulico",
+   "class": "adj.",
+   "meaning": "próprio da corte; bajulador",
+   "example": "O ministro cercou-se de conselheiros áulicos."
+  },
+  {
+   "lang": "pt",
+   "word": "édito",
+   "class": "s.m.",
+   "meaning": "ordem ou decreto de autoridade",
+   "example": "O édito real proibia a exportação de ouro."
+  },
+  {
+   "lang": "pt",
+   "word": "írrito",
+   "class": "adj.",
+   "meaning": "nulo, sem efeito jurídico",
+   "example": "O contrato foi declarado írrito."
+  },
+  {
+   "lang": "pt",
+   "word": "óbice",
+   "class": "s.m.",
+   "meaning": "obstáculo, impedimento",
+   "example": "Não há óbice legal à contratação."
+  }
+ ],
+ "quotes": [
+  {
+   "text": "Enquanto adiamos, a vida passa.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Não há vento favorável para quem não sabe aonde vai.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Sofremos mais na imaginação do que na realidade.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Não é que tenhamos pouco tempo; é que perdemos muito dele.",
+   "author": "Sêneca, Sobre a brevidade da vida"
+  },
+  {
+   "text": "Ninguém é bom por acaso; a virtude precisa ser aprendida.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Pobre não é quem tem pouco, mas quem deseja mais.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Ensinando, aprendemos.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "A alma tinge-se da cor dos seus pensamentos.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "Muito pouco é necessário para uma vida feliz.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "Se não é certo, não faça; se não é verdade, não diga.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "Não percas mais tempo discutindo como deve ser um homem bom. Sê um.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "O que impede a ação faz avançar a ação. O que está no caminho torna-se o caminho.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "A melhor vingança é não ser como quem te fez mal.",
+   "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "Não são as coisas que nos perturbam, mas as opiniões que temos sobre elas.",
+   "author": "Epicteto, Manual"
+  },
+  {
+   "text": "Primeiro diga a si mesmo o que você quer ser; depois faça o que tem de fazer.",
+   "author": "Epicteto, Discursos"
+  },
+  {
+   "text": "Algumas coisas estão em nosso poder; outras, não.",
+   "author": "Epicteto, Manual"
+  },
+  {
+   "text": "Nenhum grande feito surge de repente.",
+   "author": "Epicteto, Discursos"
+  },
+  {
+   "text": "Toda a infelicidade dos homens vem de uma só coisa: não saber ficar quieto num quarto.",
+   "author": "Blaise Pascal, Pensamentos"
+  },
+  {
+   "text": "O coração tem razões que a própria razão desconhece.",
+   "author": "Blaise Pascal, Pensamentos"
+  },
+  {
+   "text": "Escrevi esta carta mais longa porque não tive tempo de fazê-la mais curta.",
+   "author": "Blaise Pascal, Cartas Provinciais"
+  },
+  {
+   "text": "Uma jornada de mil léguas começa com um passo.",
+   "author": "Lao-Tsé, Tao Te Ching"
+  },
+  {
+   "text": "Quem conhece os outros é inteligente; quem conhece a si mesmo é iluminado.",
+   "author": "Lao-Tsé, Tao Te Ching"
+  },
+  {
+   "text": "Quem sabe que tem o bastante é rico.",
+   "author": "Lao-Tsé, Tao Te Ching"
+  },
+  {
+   "text": "Ninguém está livre de dizer tolices; o mal é dizê-las com ênfase.",
+   "author": "Michel de Montaigne, Ensaios"
+  },
+  {
+   "text": "A maior coisa do mundo é saber ser de si mesmo.",
+   "author": "Michel de Montaigne, Ensaios"
+  },
+  {
+   "text": "Saber o que sabes e saber o que não sabes: isso é o verdadeiro conhecimento.",
+   "author": "Confúcio, Analectos"
+  },
+  {
+   "text": "Aprender sem pensar é inútil; pensar sem aprender é perigoso.",
+   "author": "Confúcio, Analectos"
+  },
+  {
+   "text": "O homem superior é modesto no falar, mas excede-se no agir.",
+   "author": "Confúcio, Analectos"
+  },
+  {
+   "text": "Errar e não corrigir: isso é que é errar.",
+   "author": "Confúcio, Analectos"
+  },
+  {
+   "text": "Uma andorinha só não faz verão, nem um dia apenas.",
+   "author": "Aristóteles, Ética a Nicômaco"
+  },
+  {
+   "text": "Tornamo-nos justos praticando atos justos, e corajosos praticando atos de coragem.",
+   "author": "Aristóteles, Ética a Nicômaco"
+  },
+  {
+   "text": "Uma vida sem exame não vale a pena ser vivida.",
+   "author": "Sócrates, segundo Platão (Apologia)"
+  },
+  {
+   "text": "Tudo flui; nada permanece.",
+   "author": "Heráclito, segundo Platão (Crátilo)"
+  },
+  {
+   "text": "Nenhum homem entra duas vezes no mesmo rio.",
+   "author": "Heráclito, fragmentos (via Platão, Crátilo)"
+  },
+  {
+   "text": "O caráter de um homem é o seu destino.",
+   "author": "Heráclito, fragmentos"
+  },
+  {
+   "text": "A esperança é o sonho do homem acordado.",
+   "author": "atribuída a Aristóteles por Diógenes Laércio"
+  },
+  {
+   "text": "Ser ou não ser, eis a questão.",
+   "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "Há mais coisas entre o céu e a terra do que sonha a nossa vã filosofia.",
+   "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "Nada é bom ou mau, mas o pensamento o torna assim.",
+   "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "O passado é prólogo.",
+   "author": "William Shakespeare, A Tempestade"
+  },
+  {
+   "text": "Nossas dúvidas são traidoras e nos fazem perder o bem que poderíamos conquistar, por medo de tentar.",
+   "author": "William Shakespeare, Medida por Medida"
+  },
+  {
+   "text": "A brevidade é a alma do espírito.",
+   "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "Tudo vale a pena se a alma não é pequena.",
+   "author": "Fernando Pessoa, Mensagem"
+  },
+  {
+   "text": "Navegar é preciso; viver não é preciso.",
+   "author": "Fernando Pessoa (retomando lema latino)"
+  },
+  {
+   "text": "O poeta é um fingidor. Finge tão completamente que chega a fingir que é dor a dor que deveras sente.",
+   "author": "Fernando Pessoa, Autopsicografia"
+  },
+  {
+   "text": "Tenho em mim todos os sonhos do mundo.",
+   "author": "Fernando Pessoa (Álvaro de Campos), Tabacaria"
+  },
+  {
+   "text": "Ao vencedor, as batatas!",
+   "author": "Machado de Assis, Quincas Borba"
+  },
+  {
+   "text": "A vida é uma ópera e uma grande ópera.",
+   "author": "Machado de Assis, Dom Casmurro"
+  },
+  {
+   "text": "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.",
+   "author": "Machado de Assis, Memórias Póstumas de Brás Cubas"
+  },
+  {
+   "text": "O sertanejo é, antes de tudo, um forte.",
+   "author": "Euclides da Cunha, Os Sertões"
+  },
+  {
+   "text": "Viver é muito perigoso.",
+   "author": "João Guimarães Rosa, Grande Sertão: Veredas"
+  },
+  {
+   "text": "O correr da vida embrulha tudo; a vida é assim: esquenta e esfria, aperta e daí afrouxa, sossega e depois desinquieta. O que ela quer da gente é coragem.",
+   "author": "João Guimarães Rosa, Grande Sertão: Veredas"
+  },
+  {
+   "text": "Mestre não é quem sempre ensina, mas quem de repente aprende.",
+   "author": "João Guimarães Rosa, Grande Sertão: Veredas"
+  },
+  {
+   "text": "Tu te tornas eternamente responsável por aquilo que cativas.",
+   "author": "Antoine de Saint-Exupéry, O Pequeno Príncipe"
+  },
+  {
+   "text": "O essencial é invisível aos olhos.",
+   "author": "Antoine de Saint-Exupéry, O Pequeno Príncipe"
+  },
+  {
+   "text": "A perfeição é atingida não quando não há mais nada a acrescentar, mas quando não há mais nada a retirar.",
+   "author": "Antoine de Saint-Exupéry, Terra dos Homens"
+  },
+  {
+   "text": "Penso, logo existo.",
+   "author": "René Descartes, Discurso do Método"
+  },
+  {
+   "text": "Dividir cada uma das dificuldades em tantas parcelas quanto possível e necessário para melhor resolvê-las.",
+   "author": "René Descartes, Discurso do Método"
+  },
+  {
+   "text": "Se vi mais longe, foi por estar sobre os ombros de gigantes.",
+   "author": "Isaac Newton, carta a Robert Hooke (1675)"
+  },
+  {
+   "text": "Saber é poder.",
+   "author": "Francis Bacon, Meditationes Sacrae"
+  },
+  {
+   "text": "A leitura faz o homem completo; a conversa, o homem pronto; a escrita, o homem exato.",
+   "author": "Francis Bacon, Ensaios"
+  },
+  {
+   "text": "O homem nasce livre, e por toda parte encontra-se acorrentado.",
+   "author": "Jean-Jacques Rousseau, O Contrato Social"
+  },
+  {
+   "text": "É preciso cultivar o nosso jardim.",
+   "author": "Voltaire, Cândido"
+  },
+  {
+   "text": "O melhor é inimigo do bom.",
+   "author": "Voltaire, La Bégueule"
+  },
+  {
+   "text": "Aquele que tem um porquê para viver suporta quase qualquer como.",
+   "author": "Friedrich Nietzsche, Crepúsculo dos Ídolos"
+  },
+  {
+   "text": "O que não me mata me fortalece.",
+   "author": "Friedrich Nietzsche, Crepúsculo dos Ídolos"
+  },
+  {
+   "text": "A vida só pode ser compreendida olhando-se para trás; mas só pode ser vivida olhando-se para a frente.",
+   "author": "Søren Kierkegaard, Diários"
+  },
+  {
+   "text": "Os limites da minha linguagem significam os limites do meu mundo.",
+   "author": "Ludwig Wittgenstein, Tractatus Logico-Philosophicus"
+  },
+  {
+   "text": "Tudo o que é sólido desmancha no ar.",
+   "author": "Karl Marx e Friedrich Engels, Manifesto Comunista"
+  },
+  {
+   "text": "No longo prazo, estaremos todos mortos.",
+   "author": "John Maynard Keynes, Um Tratado sobre a Reforma Monetária"
+  },
+  {
+   "text": "Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos o nosso jantar, mas da atenção que dão ao próprio interesse.",
+   "author": "Adam Smith, A Riqueza das Nações"
+  },
+  {
+   "text": "A dificuldade não está tanto em desenvolver ideias novas, mas em escapar das antigas.",
+   "author": "John Maynard Keynes, Teoria Geral"
+  },
+  {
+   "text": "O preço é o que você paga; o valor é o que você leva.",
+   "author": "Warren Buffett, carta aos acionistas da Berkshire Hathaway (2008)"
+  },
+  {
+   "text": "Regra nº 1: nunca perca dinheiro. Regra nº 2: nunca esqueça a regra nº 1.",
+   "author": "Warren Buffett, frase recorrente em entrevistas"
+  },
+  {
+   "text": "No curto prazo, o mercado é uma máquina de votar; no longo prazo, é uma balança.",
+   "author": "Benjamin Graham, segundo Warren Buffett"
+  },
+  {
+   "text": "O investidor inteligente é um realista que vende aos otimistas e compra dos pessimistas.",
+   "author": "Benjamin Graham, O Investidor Inteligente"
+  },
+  {
+   "text": "Amas a vida? Então não desperdices o tempo, pois é dele que a vida é feita.",
+   "author": "Benjamin Franklin, Almanaque do Pobre Ricardo"
+  },
+  {
+   "text": "Bem feito é melhor que bem dito.",
+   "author": "Benjamin Franklin, Almanaque do Pobre Ricardo"
+  },
+  {
+   "text": "A imaginação é mais importante que o conhecimento.",
+   "author": "Albert Einstein, entrevista ao Saturday Evening Post (1929)"
+  },
+  {
+   "text": "Nem tudo que pode ser contado conta, e nem tudo que conta pode ser contado.",
+   "author": "William Bruce Cameron, Informal Sociology (frequentemente atribuída a Einstein)"
+  },
+  {
+   "text": "Quem tem um martelo vê tudo como prego.",
+   "author": "Abraham Maslow, The Psychology of Science (paráfrase)"
+  },
+  {
+   "text": "A melhor maneira de prever o futuro é inventá-lo.",
+   "author": "Alan Kay, Xerox PARC (1971)"
+  },
+  {
+   "text": "Não há nada tão inútil quanto fazer com grande eficiência algo que não deveria ser feito.",
+   "author": "Peter Drucker, Harvard Business Review (1963)"
+  },
+  {
+   "text": "A democracia é a pior forma de governo, exceto todas as outras que já foram tentadas.",
+   "author": "Winston Churchill, discurso na Câmara dos Comuns (1947)"
+  },
+  {
+   "text": "Isto não é o fim. Não é nem o começo do fim. Mas é, talvez, o fim do começo.",
+   "author": "Winston Churchill, discurso em Londres (1942)"
+  },
+  {
+   "text": "Tenho um sonho.",
+   "author": "Martin Luther King Jr., discurso em Washington (1963)"
+  },
+  {
+   "text": "A educação é a arma mais poderosa que você pode usar para mudar o mundo.",
+   "author": "Nelson Mandela, discurso (2003)"
+  },
+  {
+   "text": "Quem não sabe o que procura não entende o que encontra.",
+   "author": "Claude Bernard, Introdução ao Estudo da Medicina Experimental"
+  },
+  {
+   "text": "A sorte favorece apenas a mente preparada.",
+   "author": "Louis Pasteur, conferência em Lille (1854)"
+  },
+  {
+   "text": "O começo é a parte mais importante do trabalho.",
+   "author": "Platão, A República"
+  }
+ ]
 }

@@ -79,15 +79,15 @@
     if (k === 10252 || k === 415 || k === 19) { setText('status', 'Atualizando…'); loadCalendars(); loadWeather(); loadMarkets(); loadSparks(); loadBrief(); } // Play/Pause: atualiza tudo
     if (k === 13) { // OK: pede um novo
       if (S.mode === 'dia') newCard();
-      else if (S.mode === 'manha') { var bw = (S.bank && S.bank.words) || []; S.mWords = [pickRandom(bw.filter(function (w) { return w.lang === 'pt'; }), []), pickRandom(bw.filter(function (w) { return w.lang === 'en'; }), [])].filter(Boolean); renderAll(); }
-      else { if (!S.reveal) S.reveal = true; else { var hw = ((S.bank && S.bank.words) || []); S.nWord = pickRandom(hw, []); S.reveal = false; } restartReveal(); renderNoite(); }
+      else if (S.mode === 'manha') { S.mWords = [newWord('pt'), newWord('en')].filter(Boolean); renderAll(); }
+      else { if (!S.reveal) S.reveal = true; else { S.nWord = newWord(Math.random() < 0.5 ? 'pt' : 'en'); S.reveal = false; } restartReveal(); renderNoite(); }
     }
     if (k === 37 || k === 39) { // ◀ ▶ troca de modo
       var i = MODES.indexOf(S.mode);
       S.manual = MODES[(i + (k === 39 ? 1 : MODES.length - 1)) % MODES.length];
       S.manualAt = Date.now(); applyMode();
     }
-    if (k === 38 || k === 40) { S.override = null; S.card += (k === 40 ? 1 : -1); restartRotation(); renderCard(); } // ▲ ▼ troca o cartão
+    if (k === 38 || k === 40) { restartRotation(); advance(k === 40 ? 1 : -1); } // ▲ ▼ troca o cartão
   });
 
   // ---------- Modos ----------
@@ -317,8 +317,57 @@
   function loadBrief() {
     var base = (window.PAINEL && PAINEL.base) || './';
     fetchText(base + 'briefing.json').then(function (t) { S.brief = JSON.parse(t); renderAll(); }).catch(function () {});
-    fetchText(base + 'bank.json').then(function (t) { S.bank = JSON.parse(t); }).catch(function () {});
+    fetchText(base + 'bank.json').then(function (t) { S.bank = JSON.parse(t); daySet(); }).catch(function () {});
   }
+  // Palavras e citações do dia: um conjunto fixo por dia, e nada volta antes de GAP_DAYS.
+  // O histórico fica no localStorage da TV (sobrevive a reinícios do app).
+  var HIST_KEY = 'painel-hist-v1', DAY_KEY = 'painel-day-v1', GAP_DAYS = 14, PER_DAY = { pt: 6, en: 6, q: 4 };
+  function lsGet(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return S['_' + k] || d; } }
+  function lsSet(k, v) { S['_' + k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function dayNum() { var d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
+  function wKey(w) { return 'w:' + w.word.toLowerCase(); }
+  function qKey(q) { return 'q:' + q.text; }
+  function drawFresh(list, keyFn) {
+    if (!list.length) return null;
+    var hist = lsGet(HIST_KEY, {}), today = dayNum();
+    var ok = list.filter(function (x) { var h = hist[keyFn(x)]; return h == null || today - h >= GAP_DAYS; });
+    if (!ok.length) ok = list.slice().sort(function (a, b) { return (hist[keyFn(a)] || 0) - (hist[keyFn(b)] || 0); }).slice(0, Math.max(1, Math.ceil(list.length / 4)));
+    var it = ok[Math.floor(Math.random() * ok.length)];
+    hist[keyFn(it)] = today; lsSet(HIST_KEY, hist);
+    return it;
+  }
+  function bankWords(lang) { return ((S.bank && S.bank.words) || []).filter(function (w) { return w.lang === lang; }); }
+  function bankQuotes() { return (S.bank && S.bank.quotes) || []; }
+  function daySet() {
+    var d = lsGet(DAY_KEY, null), today = dayNum();
+    if (!S.bank || !S.bank.words) return d || { day: today, pt: [], en: [], q: [], idx: { pt: 0, en: 0, q: 0 } };
+    if (!d || d.day !== today || !d.pt.length) {
+      // as palavras do briefing de hoje também entram no histórico, para não reaparecerem logo
+      var hist = lsGet(HIST_KEY, {});
+      ((S.brief && S.brief.words) || []).forEach(function (w) { hist[wKey(w)] = today; }); lsSet(HIST_KEY, hist);
+      d = { day: today, pt: [], en: [], q: [], idx: { pt: 0, en: 0, q: 0 } };
+      ['pt', 'en'].forEach(function (l) { for (var n = 0; n < PER_DAY[l]; n++) { var w = drawFresh(bankWords(l).filter(function (x) { return d[l].indexOf(x.word) < 0; }), wKey); if (w) d[l].push(w.word); } });
+      for (var n = 0; n < PER_DAY.q; n++) { var q = drawFresh(bankQuotes().filter(function (x) { return d.q.indexOf(x.text) < 0; }), qKey); if (q) d.q.push(q.text); }
+      lsSet(DAY_KEY, d);
+    }
+    return d;
+  }
+  function findWord(word) { var l = (S.bank && S.bank.words) || []; for (var i = 0; i < l.length; i++) if (l[i].word === word) return l[i]; return null; }
+  function findQuote(t) { var l = bankQuotes(); for (var i = 0; i < l.length; i++) if (l[i].text === t) return l[i]; return null; }
+  // próximo item do conjunto do dia (gira dentro dele)
+  function dayNext(kind) {
+    var d = daySet(), arr = d[kind]; if (!arr || !arr.length) return null;
+    var it = arr[d.idx[kind] % arr.length]; d.idx[kind] = (d.idx[kind] + 1) % arr.length; lsSet(DAY_KEY, d);
+    return kind === 'q' ? findQuote(it) : findWord(it);
+  }
+  function randWord(lang) { return dayNext(lang); }
+  function randQuote() { return dayNext('q'); }
+  // OK no controle: traz algo inédito (respeitando os 14 dias) e soma ao conjunto do dia
+  function newWord(lang) { var d = daySet(), w = drawFresh(bankWords(lang).filter(function (x) { return d[lang].indexOf(x.word) < 0; }), wKey); if (w) { d[lang].push(w.word); d.idx[lang] = 0; lsSet(DAY_KEY, d); } return w; }
+  function newQuote() { var d = daySet(), q = drawFresh(bankQuotes().filter(function (x) { return d.q.indexOf(x.text) < 0; }), qKey); if (q) { d.q.push(q.text); lsSet(DAY_KEY, d); } return q; }
+  // variação de frases: muda a cada dia, estável durante o dia
+  function hashStr(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+  function V(key, arr) { var d = new Date(); return arr[hashStr(d.toDateString() + key) % arr.length]; }
   function pickRandom(list, notIn) {
     var c = list.filter(function (x) { return notIn.indexOf(x) < 0; });
     if (!c.length) c = list;
@@ -334,10 +383,17 @@
     var isTest = function (e) { return /prova|p\d\b|entrega|prazo|deadline|exame|apresenta|substitutiva|recupera/i.test(e.title); };
     // ---- HOJE
     var fb = freeBlocks(today, 8, 22, now).sort(function (a, b) { return (b.e - b.s) - (a.e - a.s); })[0];
-    if (fb) add('hoje', 'Você tem ' + dur((fb.e - fb.s) / 60000) + ' livres ' + period(fb.s) + '.', 'Entre ' + hm(fb.s) + ' e ' + hm(fb.e) + '. Um bom bloco para foco profundo — estudo, leitura ou o que está adiado.');
+    if (fb) { var a1 = hm(fb.s), a2 = hm(fb.e), dd1 = dur((fb.e - fb.s) / 60000);
+      add('hoje', V('fb-t', ['Você tem ' + dd1 + ' livres ' + period(fb.s) + '.', dd1 + ' sem nada marcado ' + period(fb.s) + '.', 'Janela de ' + dd1 + ' ' + period(fb.s) + '.']),
+        V('fb-b', ['Entre ' + a1 + ' e ' + a2 + '. Um bom bloco para foco profundo — estudo, leitura ou o que está adiado.',
+          'De ' + a1 + ' a ' + a2 + '. Que tal atacar a tarefa mais difícil da semana?',
+          'Das ' + a1 + ' às ' + a2 + '. Silencie as notificações e use para algo que exige concentração.',
+          'Entre ' + a1 + ' e ' + a2 + '. Ótimo para revisar a matéria ou avançar um projeto pessoal.',
+          'De ' + a1 + ' a ' + a2 + '. Escolha uma única prioridade e proteja esse tempo.'])); }
     var tEv = eventsOn(today).filter(function (e) { return !e.allDay; }), left = tEv.filter(function (e) { return e.end > now; });
     if (tEv.length) add('hoje', left.length ? (left.length === 1 ? 'Falta 1 compromisso hoje.' : 'Faltam ' + left.length + ' compromissos hoje.') : 'Agenda de hoje concluída.',
-      left.length ? 'O último termina às ' + hm(left[left.length - 1].end) + '. ' + (left.length > 2 ? 'Reserve 10 minutos entre eles para respirar.' : 'Dá para fechar o dia com folga.') : 'Bom momento para revisar o dia e preparar amanhã.');
+      left.length ? 'O último termina às ' + hm(left[left.length - 1].end) + '. ' + (left.length > 2 ? V('lf2', ['Reserve 10 minutos entre eles para respirar.', 'Deixe margem para deslocamentos e imprevistos.', 'Vá um de cada vez — sem olhar para o próximo antes da hora.']) : V('lf1', ['Dá para fechar o dia com folga.', 'Sobra tempo para algo que você vem adiando.', 'Um dia leve: aproveite para descansar de verdade.']))
+        : V('lf0', ['Bom momento para revisar o dia e preparar amanhã.', 'Três minutos anotando o que funcionou hoje valem muito.', 'Desligue o modo trabalho — amanhã começa melhor assim.']));
     if (S.wx && S.wx.hours) {
       var rain = S.wx.hours.filter(function (x) { return x.h >= now.getHours(); }).sort(function (a, b) { return b.p - a.p; })[0];
       if (rain && rain.p >= 50) add('hoje', 'Leve guarda-chuva.', rain.p + '% de chance de chuva por volta das ' + rain.h + 'h.');
@@ -348,8 +404,8 @@
     // ---- SEMANA (próximos 7 dias)
     var best = null, total = 0, freeDays = [];
     for (var i = 0; i < 7; i++) { var d = addDays(today, i), m = busyMinutes(d); total += m; if (!best || m > best.m) best = { d: d, m: m }; if (i > 0 && !m) freeDays.push(d); }
-    if (best && best.m >= 180) add('semana', (best.d.getTime() === today.getTime() ? 'Hoje' : dayName(best.d)) + ' é o dia mais cheio da semana.', dur(best.m) + ' em compromissos. ' + (best.d > today ? 'Vale adiantar o que puder antes.' : 'Proteja intervalos curtos entre um e outro.'));
-    if (total) add('semana', dur(total) + ' de compromissos nos próximos 7 dias.', freeDays.length ? 'Dias livres: ' + freeDays.map(function (d) { return dayName(d).toLowerCase(); }).join(', ') + '. Bons para projetos longos.' : 'Nenhum dia totalmente livre — escolha um bloco fixo para descanso.');
+    if (best && best.m >= 180) add('semana', (best.d.getTime() === today.getTime() ? 'Hoje' : dayName(best.d)) + ' é o dia mais cheio da semana.', dur(best.m) + ' em compromissos. ' + (best.d > today ? V('bd1', ['Vale adiantar o que puder antes.', 'Prepare na véspera o que der para preparar.', 'Durma cedo na noite anterior.']) : V('bd0', ['Proteja intervalos curtos entre um e outro.', 'Hidrate-se e coma bem entre os compromissos.', 'Priorize o essencial e deixe o resto para amanhã.'])));
+    if (total) add('semana', dur(total) + ' de compromissos nos próximos 7 dias.', freeDays.length ? 'Dias livres: ' + freeDays.map(function (d) { return dayName(d).toLowerCase(); }).join(', ') + '. ' + V('fd1', ['Bons para projetos longos.', 'Reserve um deles para descansar de verdade.', 'Ótimos para estudar com calma.']) : V('fd0', ['Nenhum dia totalmente livre — escolha um bloco fixo para descanso.', 'Semana cheia: defina hoje as 3 prioridades dela.', 'Sem folga na semana — cuide do sono para manter o ritmo.']));
     var wkTests = S.events.filter(function (e) { return e.start > now && e.start < addDays(today, 7) && isTest(e); });
     if (wkTests.length) add('semana', wkTests.length + (wkTests.length === 1 ? ' avaliação ou entrega' : ' avaliações ou entregas') + ' nesta semana.', wkTests.slice(0, 3).map(function (e) { return e.title + ' (' + DC[e.start.getDay()] + ')'; }).join(' · '));
     // ---- MÊS
@@ -429,25 +485,43 @@
   function quoteItem(q) { return { type: 'quote', kind: 'Para pensar', title: '“' + q.text + '”', body: '— ' + q.author }; }
   function insightItem(i) { return { type: 'insight', scope: i.scope || 'hoje', kind: 'Insight · ' + (i.scope || 'hoje'), title: i.title, body: i.body }; }
   function cardItems() {
-    var b = S.brief || {}, items = [];
-    localInsights().forEach(function (i) { items.push(insightItem(i)); });
-    if (S.weekCard) items.splice(1, 0, S.weekCard);
-    (b.insights || []).forEach(function (i) { items.push(insightItem({ scope: 'hoje', title: i.title, body: i.body })); });
-    (b.words || []).forEach(function (w) { items.push(wordItem(w)); });
-    (b.news || []).forEach(function (n) { items.push({ type: 'news', kind: 'Notícia · ' + n.source, title: n.title, body: n.summary || '' }); });
-    if (b.quote) items.push(quoteItem(b.quote));
+    var b = S.brief || {}, ins = [], other = [];
+    localInsights().forEach(function (i) { ins.push(insightItem(i)); });
+    (b.insights || []).forEach(function (i) { ins.push(insightItem({ scope: 'hoje', title: i.title, body: i.body })); });
+    if (S.weekCard) other.push(S.weekCard);
+    (b.words || []).forEach(function (w) { other.push(wordItem(w)); });
+    (b.news || []).forEach(function (n) { other.push({ type: 'news', kind: 'Notícia · ' + n.source, title: n.title, body: n.summary || '' }); });
+    // espaços que sorteiam um item novo do banco a cada vez que aparecem
+    var dyn = [{ type: 'word-pt', dyn: true }, { type: 'quote', dyn: true }, { type: 'word-en', dyn: true }, { type: 'word-pt', dyn: true }, { type: 'quote', dyn: true }, { type: 'word-en', dyn: true }];
+    other = other.concat(dyn);
+    var items = [], i = 0, j = 0;
+    while (i < ins.length || j < other.length) { if (i < ins.length) items.push(ins[i++]); if (j < other.length) items.push(other[j++]); if (j < other.length) items.push(other[j++]); }
     return items;
+  }
+  function resolveDyn(it) {
+    if (!it || !it.dyn) return it;
+    if (it.type === 'quote') { var q = randQuote(); return q ? quoteItem(q) : null; }
+    var w = randWord(it.type.slice(5)); return w ? wordItem(w) : null;
+  }
+  function advance(step) {
+    var items = cardItems(); if (!items.length) return;
+    S.override = null; S.card += step;
+    for (var t = 0; t < items.length; t++) { // pula espaços que não conseguem gerar item
+      var it = resolveDyn(items[((S.card % items.length) + items.length) % items.length]);
+      if (it) { S.current = it; break; }
+      S.card += step || 1;
+    }
+    renderCard();
   }
   // OK no controle: pede um novo cartão do mesmo tipo
   function newCard() {
     var items = cardItems(); if (!items.length) return;
-    var cur = S.override || items[((S.card % items.length) + items.length) % items.length];
+    var cur = S.override || S.current || items[0];
     var bank = S.bank || { words: [], quotes: [] }, next = null, seenT = S.seen || (S.seen = []);
     if (cur.type === 'word-pt' || cur.type === 'word-en') {
-      var lang = cur.type.slice(5), pool = bank.words.filter(function (w) { return w.lang === lang && seenT.indexOf(w.word) < 0 && cur.title.indexOf(w.word) !== 0; });
-      var w = pickRandom(pool, []); if (w) { seenT.push(w.word); next = wordItem(w); }
+      var w = newWord(cur.type.slice(5)); if (w) next = wordItem(w);
     } else if (cur.type === 'quote') {
-      var q = pickRandom(bank.quotes.filter(function (q) { return cur.title.indexOf(q.text) < 0; }), []); if (q) next = quoteItem(q);
+      var q = newQuote(); if (q) next = quoteItem(q);
     } else if (cur.type === 'news') {
       var ns = items.filter(function (x) { return x.type === 'news' && x.title !== cur.title; }); next = pickRandom(ns, []);
     } else { // insight ou semana: alterna hoje → semana → mês
@@ -456,14 +530,16 @@
       for (var k = 1; k <= 3 && !next; k++) { var want = order[(order.indexOf(sc) + k) % 3]; next = pickRandom(ins.filter(function (x) { return x.scope === want; }), []); }
       if (!next) next = pickRandom(ins, []);
     }
-    if (!next) { S.card++; S.override = null; } else S.override = next;
-    restartRotation(); renderCard();
+    if (!next) { restartRotation(); advance(1); return; }
+    S.override = next; restartRotation(); renderCard();
   }
   function renderCard() {
     var items = cardItems();
     if (!items.length && !S.override) { $('md-card').style.visibility = 'hidden'; return; }
     $('md-card').style.visibility = 'visible';
-    var i = items.length ? ((S.card % items.length) + items.length) % items.length : 0, it = S.override || items[i];
+    if (!S.current) { var first = resolveDyn(items[0]); S.current = first; }
+    var i = items.length ? ((S.card % items.length) + items.length) % items.length : 0, it = S.override || S.current;
+    if (!it) return;
     setText('md-card-kind', it.kind); setText('md-card-title', it.title);
     var body = $('md-card-body'); body.style.fontSize = '';
     if (it.html) { body.className = 'muted md-card-body chart'; body.innerHTML = it.html; } else { body.className = 'muted md-card-body'; body.textContent = it.body; }
@@ -624,7 +700,7 @@
   setInterval(tick, 5000);
   setInterval(renderAll, 60000);
   var rotT, revT;
-  function restartRotation() { clearInterval(rotT); rotT = setInterval(function () { S.override = null; S.card++; renderCard(); }, (CONFIG.cardSeconds || 20) * 1000); }
+  function restartRotation() { clearInterval(rotT); rotT = setInterval(function () { advance(1); }, (CONFIG.cardSeconds || 20) * 1000); }
   function restartReveal() { clearInterval(revT); revT = setInterval(function () { S.reveal = !S.reveal; try { renderNoite(); } catch (e) {} }, 15000); }
   restartRotation(); restartReveal();
   setInterval(keepAwake, 5 * 60000);
