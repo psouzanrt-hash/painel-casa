@@ -290,17 +290,26 @@
     if (m.regularMarketChangePercent != null) return m.regularMarketChangePercent;
     var prev = m.chartPreviousClose || m.previousClose; return prev ? (m.regularMarketPrice / prev - 1) * 100 : null;
   }
+  function setSpark(k, c) {
+    c = (c || []).filter(function (v) { return v != null && !isNaN(v); });
+    if (c.length < 2) throw new Error('sem dados');
+    var step = Math.max(1, Math.floor(c.length / 40)), out = [];
+    for (var i = 0; i < c.length; i += step) out.push(c[i]);
+    out.push(c[c.length - 1]);
+    S.spark[k] = out; renderAll();
+  }
+  function yahooSpark(sym) { return yahoo(sym, '5d', '60m').then(function (r) { return r.indicators.quote[0].close; }); }
   function loadSparks() {
     if (DEMO) return;
     Object.keys(SYMS).forEach(function (k) {
-      yahoo(SYMS[k], '5d', '60m').then(function (r) {
-        var c = (r.indicators.quote[0].close || []).filter(function (v) { return v != null; });
-        var step = Math.max(1, Math.floor(c.length / 40)), out = [];
-        for (var i = 0; i < c.length; i += step) out.push(c[i]);
-        if (c.length) out.push(c[c.length - 1]);
-        S.spark[k] = out; renderAll();
-      }).catch(function () {});
+      if (k === 'BTC') return;
+      yahooSpark(SYMS[k]).then(function (c) { setSpark(k, c); }).catch(function () {});
     });
+    // Bitcoin: o Yahoo deixou de ter BTC-BRL; CoinGecko (em reais) e, se falhar, BTC-USD do Yahoo
+    fetchText('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=brl&days=5')
+      .then(function (t) { setSpark('BTC', JSON.parse(t).prices.map(function (p) { return p[1]; })); })
+      .catch(function () { return yahooSpark('BTC-USD').then(function (c) { setSpark('BTC', c); }); })
+      .catch(function () {});
   }
   function spark(vals, w, h, color) {
     if (!vals || vals.length < 2) return '<svg width="' + w + '" height="' + h + '"></svg>';
