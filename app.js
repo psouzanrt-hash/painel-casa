@@ -125,10 +125,10 @@
   }
 
   // ---------- Rede ----------
-  function fetchText(url) {
+  function fetchText(url, noBust) {
     return new Promise(function (resolve, reject) {
       var x = new XMLHttpRequest();
-      x.open('GET', url + (url.indexOf('?') < 0 ? '?' : '&') + '_=' + Date.now());
+      x.open('GET', noBust ? url : url + (url.indexOf('?') < 0 ? '?' : '&') + '_=' + Date.now());
       x.timeout = 30000;
       x.onload = function () { x.status >= 200 && x.status < 300 ? resolve(x.responseText) : reject(new Error('HTTP ' + x.status)); };
       x.onerror = function () { reject(new Error('sem conexão')); };
@@ -305,11 +305,20 @@
       if (k === 'BTC') return;
       yahooSpark(SYMS[k]).then(function (c) { setSpark(k, c); }).catch(function () {});
     });
-    // Bitcoin: o Yahoo deixou de ter BTC-BRL; CoinGecko (em reais) e, se falhar, BTC-USD do Yahoo
-    fetchText('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=brl&days=5')
-      .then(function (t) { setSpark('BTC', JSON.parse(t).prices.map(function (p) { return p[1]; })); })
-      .catch(function () { return yahooSpark('BTC-USD').then(function (c) { setSpark('BTC', c); }); })
-      .catch(function () {});
+    loadBtcSpark();
+  }
+  // Bitcoin: o Yahoo deixou de ter BTC-BRL. Tenta várias fontes em sequência.
+  function loadBtcSpark() {
+    var srcs = [
+      function () { return fetchText('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=brl&days=5').then(function (t) { return JSON.parse(t).prices.map(function (p) { return p[1]; }); }); },
+      function () { return fetchText('https://api.binance.com/api/v3/klines?symbol=BTCBRL&interval=1h&limit=120', true).then(function (t) { return JSON.parse(t).map(function (k) { return +k[4]; }); }); },
+      function () { return fetchText('https://economia.awesomeapi.com.br/json/daily/BTC-BRL/7').then(function (t) { return JSON.parse(t).map(function (d) { return +d.bid; }).reverse(); }); },
+      function () { return yahooSpark('BTC-USD'); }
+    ];
+    (function next(i) {
+      if (i >= srcs.length) { setTimeout(loadBtcSpark, 2 * 60000); return; } // nenhuma respondeu: tenta de novo em 2 min
+      srcs[i]().then(function (c) { setSpark('BTC', c); }).catch(function () { next(i + 1); });
+    })(0);
   }
   function spark(vals, w, h, color) {
     if (!vals || vals.length < 2) return '<svg width="' + w + '" height="' + h + '"></svg>';
