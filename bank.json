@@ -3773,6 +3773,76 @@
    "class": "s.m.",
    "meaning": "obstáculo, impedimento",
    "example": "Não há óbice legal à contratação."
+  },
+  {
+   "lang": "pt",
+   "word": "claudicante",
+   "class": "adj.",
+   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
+   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+  },
+  {
+   "lang": "en",
+   "word": "retrenchment",
+   "class": "s.",
+   "meaning": "contenção ou corte de gastos; retração, redução de atividade",
+   "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
+  },
+  {
+   "lang": "pt",
+   "word": "estiolar",
+   "class": "v.",
+   "meaning": "enfraquecer, definhar; perder o vigor aos poucos",
+   "example": "Sem crédito acessível, muitos pequenos negócios acabam por estiolar antes de ganhar escala."
+  },
+  {
+   "lang": "pt",
+   "word": "locupletar",
+   "class": "v.",
+   "meaning": "enriquecer; (locupletar-se) enriquecer à custa alheia, em geral de modo ilícito",
+   "example": "A investigação apura se dirigentes se locupletaram com recursos desviados do fundo."
+  },
+  {
+   "lang": "pt",
+   "word": "coonestar",
+   "class": "v.",
+   "meaning": "dar aparência de honestidade ou legitimidade a algo que não a tem",
+   "example": "O parecer foi criticado por coonestar uma decisão tomada sem nenhuma base técnica."
+  },
+  {
+   "lang": "pt",
+   "word": "nefelibata",
+   "class": "adj. e s.2g.",
+   "meaning": "que vive nas nuvens; sonhador, alheio à realidade prática",
+   "example": "Tachado de nefelibata, o economista insistia em reformas que pareciam impossíveis à época."
+  },
+  {
+   "lang": "en",
+   "word": "parlous",
+   "class": "adj.",
+   "meaning": "precário, perigoso; em situação muito ruim",
+   "example": "After years of deficits, the country's public finances were in a parlous state."
+  },
+  {
+   "lang": "en",
+   "word": "brinkmanship",
+   "class": "s.",
+   "meaning": "tática de levar uma disputa à beira do confronto para arrancar vantagem",
+   "example": "The budget standoff turned into a game of brinkmanship, with neither side willing to blink."
+  },
+  {
+   "lang": "en",
+   "word": "ineluctable",
+   "class": "adj.",
+   "meaning": "inevitável, inescapável",
+   "example": "Some analysts saw a rate cut as ineluctable once growth began to contract."
+  },
+  {
+   "lang": "en",
+   "word": "tendentious",
+   "class": "adj.",
+   "meaning": "tendencioso; que defende um ponto de vista de forma parcial",
+   "example": "Critics dismissed the report as tendentious, arguing that it cherry-picked the data."
   }
  ],
  "quotes": [
@@ -4135,6 +4205,18 @@
   {
    "text": "O começo é a parte mais importante do trabalho.",
    "author": "Platão, A República"
+  },
+  {
+   "text": "Os fatos são coisas teimosas; e quaisquer que sejam nossos desejos, inclinações ou paixões, eles não podem alterar o estado dos fatos e das provas.",
+   "author": "John Adams, defesa no julgamento do Massacre de Boston (1770)"
+  },
+  {
+   "text": "Melhor é experimentá-lo que julgá-lo; mas julgue-o quem não pode experimentá-lo.",
+   "author": "Luís de Camões, Os Lusíadas (Canto IX)"
+  },
+  {
+   "text": "Todas as famílias felizes se parecem; cada família infeliz é infeliz à sua maneira.",
+   "author": "Liev Tolstói, Anna Kariênina"
   }
  ]
 }

@@ -1,76 +1,111 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T05:50:00-03:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:55:00-03:00",
   "news": [
     {
+      "source": "InfoMoney",
+      "title": "PIB recua 0,4% no 3º trimestre, primeira queda desde 2021",
+      "summary": "O tombo veio pior que o previsto pelo mercado, puxado por serviços (-0,4%), consumo das famílias (-0,1%) e investimento (-0,7%). Indústria e agro ainda cresceram."
+    },
+    {
+      "source": "Exame",
+      "title": "Ibovespa cai 1,15% e fecha aos 172,6 mil pontos; dólar fica em R$ 5,59",
+      "summary": "A frustração com o PIB pesou sobre bancos e varejo: Banco do Brasil perdeu 4,8% e Magalu, 11%. Embraer, com alta de 3,5%, liderou os ganhos."
+    },
+    {
       "source": "TV Sim",
-      "title": "Ibovespa cai 2,08% e volta a 174,6 mil pontos; dólar sobe a R$ 5,59",
-      "summary": "No 1º pregão de dezembro, vagas acima do esperado nos EUA reforçaram a aposta em juros altos pelo Fed, e o discurso de Trabuco sem medidas fiscais detalhadas pesou. Itaú caiu 3,3%; Localiza, 9%."
+      "title": "Congresso promulga hoje a PEC da Segurança Pública",
+      "summary": "A sessão das 10h põe na Constituição o Sistema Único de Segurança Pública e autoriza guardas a virarem polícias municipais. A emenda abre caminho para a MP que cria o ministério a ser chefiado por Alckmin."
     },
     {
       "source": "InfoMoney",
-      "title": "IBGE divulga hoje o PIB do 3º trimestre; mercado prevê a 1ª queda desde 2021",
-      "summary": "Projeções de bancos e consultorias vão de -0,07% a -0,3% ante o 2º trimestre, após altas de 1,1% e 0,5% no ano. Juros altos e famílias endividadas são apontados como causa da perda de fôlego."
+      "title": "Queda do PIB reacende o fantasma da recessão técnica",
+      "summary": "Basta outro trimestre negativo para configurá-la; as projeções para o 4º trimestre vão de 0% a 0,3%. Ainda assim, bancos veem a Selic parada em 13,75% até meados de 2027."
     },
     {
-      "source": "Gazeta",
-      "title": "Lula confirma Alckmin no comando do futuro Ministério da Segurança Pública",
-      "summary": "O anúncio saiu na noite de segunda (30), por nota do Planalto. A pasta depende da PEC da Segurança, ainda não promulgada; Lula fala em criá-la por MP. Data da posse segue sem definição."
+      "source": "Reuters",
+      "title": "Petróleo sobe após minas atingirem três petroleiros em Ormuz",
+      "summary": "O Brent passou de US$ 95 depois de saltar mais de US$ 4 na terça. Trump disse que os EUA não buscam acordo com o Irã, que promete reagir ao bloqueio naval."
     },
     {
-      "source": "Bus. Wire",
-      "title": "Morre Warren Buffett, aos 96 anos; Berkshire Hathaway anuncia a morte",
-      "summary": "A empresa comunicou na terça (1º) a morte de seu presidente emérito. A sucessão já estava em curso: Greg Abel é o CEO, e Howard Buffett, filho do investidor, preside o conselho desde setembro."
+      "source": "NYT",
+      "title": "Oposição em Israel fecha coalizão para tirar Netanyahu do poder",
+      "summary": "Gadi Eisenkot, apontado como próximo premiê, diz ter selado acordos com os principais aliados. A posse pode ocorrer em poucos dias."
     },
     {
-      "source": "10 Things",
-      "title": "Rússia lança 40 mísseis e quase 100 drones contra a Ucrânia; seis mortos",
-      "summary": "Segundo Zelensky, o ataque de terça deixou nove regiões sem energia. Destroços atingiram a residência do embaixador britânico em Kiev, sem feridos, e Londres convocou o representante russo."
+      "source": "Just Security",
+      "title": "Ataque russo a rodoviária de Kharkiv mata seis pessoas",
+      "summary": "O bombardeio de quarta deixou ainda 12 feridos. Em reunião da Otan em Bruxelas, o secretário de Estado Marco Rubio alertou para o risco de a guerra se alastrar."
+    },
+    {
+      "source": "BBC",
+      "title": "Kim Jong Un faz visita de Estado a Pequim e se reúne com Xi",
+      "summary": "Xi prometeu apoio firme à liderança norte-coreana e mais cooperação econômica e na fronteira. Kim chamou a relação com a China de tarefa estratégica prioritária."
     }
   ],
   "insights": [
     {
-      "title": "PIB do 3º trimestre sai hoje.",
-      "body": "As projeções vão de -0,07% a -0,3% ante o trimestre anterior. Um resultado negativo seria o primeiro desde 2021 e pode reforçar o debate sobre cortes da Selic, hoje em 13,75%."
+      "title": "Produção industrial de outubro sai às 9h.",
+      "body": "Em setembro, a indústria caiu 0,8% no mês. Depois do PIB fraco, um novo recuo reforçaria a leitura de que a desaceleração se espalhou."
     },
     {
-      "title": "Juros longos dos EUA voltaram a passar de 5%.",
-      "body": "O título de 10 anos foi a 5,05% após dado forte de vagas. Juros mais altos lá fora tendem a pressionar o dólar e a Bolsa aqui, como se viu ontem."
+      "title": "PMIs de serviços no Brasil e nos EUA.",
+      "body": "Às 10h sai o PMI brasileiro, que em outubro marcou 44,5 pontos (abaixo de 50 indica contração). Ao meio-dia vem o ISM de serviços americano, que estava em 54,5."
+    },
+    {
+      "title": "PIB fraco, mas juros devem ficar parados.",
+      "body": "Em tese, a economia encolhendo abre espaço para cortar a Selic de 13,75%. Inflação ainda resistente e petróleo acima de US$ 95 fazem a maior parte do mercado esperar estabilidade por meses."
+    },
+    {
+      "title": "Orçamento de 2027 pode andar hoje.",
+      "body": "A Comissão Mista de Orçamento pode votar o relatório preliminar, termômetro de quanto espaço fiscal o governo terá no próximo ano."
     }
   ],
   "words": [
     {
       "lang": "pt",
+      "word": "claudicante",
+      "class": "adj.",
+      "meaning": "que manca; vacilante, hesitante, que avança com falhas",
+      "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+    },
+    {
+      "lang": "en",
+      "word": "retrenchment",
+      "class": "s.",
+      "meaning": "contenção ou corte de gastos; retração, redução de atividade",
+      "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
+    }
+  ],
+  "review": [
+    {
+      "lang": "pt",
       "word": "tergiversar",
-      "class": "v.",
       "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
       "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
     },
     {
       "lang": "en",
       "word": "doyen",
-      "class": "s.",
       "meaning": "decano; o membro mais antigo e respeitado de um grupo ou área",
       "example": "Warren Buffett, the doyen of value investing, died on Tuesday at 96."
-    }
-  ],
-  "review": [
+    },
     {
       "lang": "pt",
-      "word": "exíguo",
-      "meaning": "muito pequeno, escasso, insuficiente",
-      "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
+      "word": "açodamento",
+      "meaning": "pressa excessiva; precipitação ao agir ou concluir",
+      "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
     },
     {
       "lang": "en",
-      "word": "sanguine",
-      "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
-      "example": "Investors grew more sanguine after the finance minister was named."
+      "word": "inchoate",
+      "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
+      "example": "The new cabinet remains inchoate, with only one minister officially named."
     }
   ],
-  "vocabDay": 4,
+  "vocabDay": 5,
   "quote": {
-    "text": "Não são as coisas que perturbam os homens, mas as opiniões que eles têm sobre as coisas.",
-    "author": "Epicteto, Manual (Encheirídion), 5"
+    "text": "Os fatos são coisas teimosas; e quaisquer que sejam nossos desejos, inclinações ou paixões, eles não podem alterar o estado dos fatos e das provas.",
+    "author": "John Adams, defesa no julgamento do Massacre de Boston (1770)"
   }
 }

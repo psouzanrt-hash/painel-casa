@@ -64,6 +64,22 @@
       "class": "s.",
       "meaning": "decano; o membro mais antigo e respeitado de um grupo ou área",
       "example": "Warren Buffett, the doyen of value investing, died on Tuesday at 96."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "pt",
+      "word": "claudicante",
+      "class": "adj.",
+      "meaning": "que manca; vacilante, hesitante, que avança com falhas",
+      "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "word": "retrenchment",
+      "class": "s.",
+      "meaning": "contenção ou corte de gastos; retração, redução de atividade",
+      "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
     }
   ]
 }
