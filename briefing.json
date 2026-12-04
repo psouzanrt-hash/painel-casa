@@ -1,111 +1,111 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:55:00-03:00",
-  "news": [
-    {
-      "source": "InfoMoney",
-      "title": "PIB recua 0,4% no 3º trimestre, primeira queda desde 2021",
-      "summary": "O tombo veio pior que o previsto pelo mercado, puxado por serviços (-0,4%), consumo das famílias (-0,1%) e investimento (-0,7%). Indústria e agro ainda cresceram."
-    },
-    {
-      "source": "Exame",
-      "title": "Ibovespa cai 1,15% e fecha aos 172,6 mil pontos; dólar fica em R$ 5,59",
-      "summary": "A frustração com o PIB pesou sobre bancos e varejo: Banco do Brasil perdeu 4,8% e Magalu, 11%. Embraer, com alta de 3,5%, liderou os ganhos."
-    },
-    {
-      "source": "TV Sim",
-      "title": "Congresso promulga hoje a PEC da Segurança Pública",
-      "summary": "A sessão das 10h põe na Constituição o Sistema Único de Segurança Pública e autoriza guardas a virarem polícias municipais. A emenda abre caminho para a MP que cria o ministério a ser chefiado por Alckmin."
-    },
-    {
-      "source": "InfoMoney",
-      "title": "Queda do PIB reacende o fantasma da recessão técnica",
-      "summary": "Basta outro trimestre negativo para configurá-la; as projeções para o 4º trimestre vão de 0% a 0,3%. Ainda assim, bancos veem a Selic parada em 13,75% até meados de 2027."
-    },
-    {
-      "source": "Reuters",
-      "title": "Petróleo sobe após minas atingirem três petroleiros em Ormuz",
-      "summary": "O Brent passou de US$ 95 depois de saltar mais de US$ 4 na terça. Trump disse que os EUA não buscam acordo com o Irã, que promete reagir ao bloqueio naval."
-    },
-    {
-      "source": "NYT",
-      "title": "Oposição em Israel fecha coalizão para tirar Netanyahu do poder",
-      "summary": "Gadi Eisenkot, apontado como próximo premiê, diz ter selado acordos com os principais aliados. A posse pode ocorrer em poucos dias."
-    },
-    {
-      "source": "Just Security",
-      "title": "Ataque russo a rodoviária de Kharkiv mata seis pessoas",
-      "summary": "O bombardeio de quarta deixou ainda 12 feridos. Em reunião da Otan em Bruxelas, o secretário de Estado Marco Rubio alertou para o risco de a guerra se alastrar."
-    },
-    {
-      "source": "BBC",
-      "title": "Kim Jong Un faz visita de Estado a Pequim e se reúne com Xi",
-      "summary": "Xi prometeu apoio firme à liderança norte-coreana e mais cooperação econômica e na fronteira. Kim chamou a relação com a China de tarefa estratégica prioritária."
-    }
-  ],
-  "insights": [
-    {
-      "title": "Produção industrial de outubro sai às 9h.",
-      "body": "Em setembro, a indústria caiu 0,8% no mês. Depois do PIB fraco, um novo recuo reforçaria a leitura de que a desaceleração se espalhou."
-    },
-    {
-      "title": "PMIs de serviços no Brasil e nos EUA.",
-      "body": "Às 10h sai o PMI brasileiro, que em outubro marcou 44,5 pontos (abaixo de 50 indica contração). Ao meio-dia vem o ISM de serviços americano, que estava em 54,5."
-    },
-    {
-      "title": "PIB fraco, mas juros devem ficar parados.",
-      "body": "Em tese, a economia encolhendo abre espaço para cortar a Selic de 13,75%. Inflação ainda resistente e petróleo acima de US$ 95 fazem a maior parte do mercado esperar estabilidade por meses."
-    },
-    {
-      "title": "Orçamento de 2027 pode andar hoje.",
-      "body": "A Comissão Mista de Orçamento pode votar o relatório preliminar, termômetro de quanto espaço fiscal o governo terá no próximo ano."
-    }
-  ],
-  "words": [
-    {
-      "lang": "pt",
-      "word": "claudicante",
-      "class": "adj.",
-      "meaning": "que manca; vacilante, hesitante, que avança com falhas",
-      "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
-    },
-    {
-      "lang": "en",
-      "word": "retrenchment",
-      "class": "s.",
-      "meaning": "contenção ou corte de gastos; retração, redução de atividade",
-      "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
-    }
-  ],
-  "review": [
-    {
-      "lang": "pt",
-      "word": "tergiversar",
-      "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
-      "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
-    },
-    {
-      "lang": "en",
-      "word": "doyen",
-      "meaning": "decano; o membro mais antigo e respeitado de um grupo ou área",
-      "example": "Warren Buffett, the doyen of value investing, died on Tuesday at 96."
-    },
-    {
-      "lang": "pt",
-      "word": "açodamento",
-      "meaning": "pressa excessiva; precipitação ao agir ou concluir",
-      "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
-    },
-    {
-      "lang": "en",
-      "word": "inchoate",
-      "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
-      "example": "The new cabinet remains inchoate, with only one minister officially named."
-    }
-  ],
-  "vocabDay": 5,
-  "quote": {
-    "text": "Os fatos são coisas teimosas; e quaisquer que sejam nossos desejos, inclinações ou paixões, eles não podem alterar o estado dos fatos e das provas.",
-    "author": "John Adams, defesa no julgamento do Massacre de Boston (1770)"
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T06:05:00-03:00",
+ "news": [
+  {
+   "source": "Exame",
+   "title": "Ibovespa cai 1,11% e dólar sobe a R$ 5,69 com tensão fiscal",
+   "summary": "A bolsa fechou aos 170,7 mil pontos, no segundo dia seguido de perdas, e o dólar subiu 1,8%. Bancos e varejo voltaram a liderar as quedas, com Magazine Luiza e Azzas recuando mais de 7%."
+  },
+  {
+   "source": "Estadão",
+   "title": "Lula barra limite para gastos com saúde e educação",
+   "summary": "A Fazenda propunha travar o crescimento dessas despesas em 2,5% ao ano, mas o presidente rejeitou a ideia por temer desgaste político. A equipe econômica ainda busca um meio-termo antes de fechar o pacote."
+  },
+  {
+   "source": "Valor",
+   "title": "PEC fiscal pode cortar até 30% das emendas parlamentares",
+   "summary": "O rascunho também cria gatilhos para conter Previdência e BPC caso a dívida, hoje em 83,7% do PIB, continue subindo. O governo quer enviar o texto ao Senado na próxima semana e votá-lo antes de 17 de dezembro."
+  },
+  {
+   "source": "IBGE",
+   "title": "Indústria recua 0,2% em outubro, quarta queda seguida",
+   "summary": "O resultado veio abaixo da previsão de alta e leva a perda acumulada desde maio a cerca de 4,5%. Metalurgia, veículos e bens duráveis puxaram a baixa; juros altos e crédito caro são apontados como causa."
+  },
+  {
+   "source": "O Tempo",
+   "title": "Trabuco começa transição na Fazenda; ministério de Lula 4 avança devagar",
+   "summary": "Além do presidente do conselho do Bradesco, só Alckmin, na nova pasta da Segurança Pública, foi confirmado. Casa Civil, Secom e outras pastas seguem em negociação com os partidos."
+  },
+  {
+   "source": "Reuters",
+   "title": "Brent recua para perto de US$ 93, mas Ormuz segue fechado",
+   "summary": "O petróleo caiu cerca de 2,5% na quinta, mesmo com o Irã relatando novos petroleiros atingidos por minas. Rússia e China vetaram na ONU uma resolução para reabrir o estreito."
+  },
+  {
+   "source": "BBC",
+   "title": "Ataque russo atinge shopping em Kiev e danifica embaixada alemã",
+   "summary": "Ao menos quatro pessoas morreram no bairro de Obolon. A Alemanha convocou o embaixador russo e falou em risco de escalada."
+  },
+  {
+   "source": "Reuters",
+   "title": "Aliados de Bennett rompem com ele e negociam com Eisenkot",
+   "summary": "Os seis parceiros de Naftali Bennett passaram a tratar diretamente com Gadi Eisenkot, o que recoloca nos trilhos a coalizão para tirar Netanyahu do poder."
   }
+ ],
+ "insights": [
+  {
+   "title": "Payroll americano sai às 10h30.",
+   "body": "O consenso é de cerca de 90 mil vagas em novembro e desemprego estável em 4,1%. Um número forte reforça a aposta de alta de juros pelo Fed na reunião de 9 de dezembro."
+  },
+  {
+   "title": "Fed caminha para subir juros, não cortar.",
+   "body": "Com a taxa entre 3,75% e 4% e o núcleo do PCE em 3,3%, o mercado precifica quase certeza de alta de 0,25 ponto. Juros mais altos lá fora pressionam o dólar e a bolsa aqui."
+  },
+  {
+   "title": "Dólar acumula quatro altas seguidas.",
+   "body": "Depois de PIB e indústria fracos, a falta de clareza sobre o pacote fiscal virou o principal motor do câmbio. O texto final da PEC é o próximo gatilho."
+  },
+  {
+   "title": "Indústria reforça leitura de economia em desaceleração.",
+   "body": "Com quatro quedas mensais seguidas e bens de capital em baixa, cresce o risco de um quarto trimestre fraco, o que fecharia a recessão técnica."
+  }
+ ],
+ "words": [
+  {
+   "lang": "pt",
+   "word": "periclitante",
+   "class": "adj.",
+   "meaning": "que está em perigo; instável, ameaçado de ruir",
+   "example": "Com a dívida em 83,7% do PIB e o dólar acima de R$ 5,68, o mercado vê a situação fiscal como periclitante."
+  },
+  {
+   "lang": "en",
+   "word": "sclerotic",
+   "class": "adj.",
+   "meaning": "esclerosado; rígido, lento e incapaz de se adaptar ou reagir",
+   "example": "A fourth straight monthly drop in output has revived talk of Brazil's sclerotic manufacturing sector."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
+   "word": "claudicante",
+   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
+   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+  },
+  {
+   "lang": "en",
+   "word": "retrenchment",
+   "meaning": "contenção ou corte de gastos; retração, redução de atividade",
+   "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
+  },
+  {
+   "lang": "pt",
+   "word": "exíguo",
+   "meaning": "muito pequeno, escasso, insuficiente",
+   "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
+  },
+  {
+   "lang": "en",
+   "word": "inauspicious",
+   "meaning": "que não promete sucesso; de mau presságio, desfavorável",
+   "example": "October's jobs report was an inauspicious start to the year-end hiring season."
+  }
+ ],
+ "vocabDay": 6,
+ "quote": {
+  "text": "Renda anual de vinte libras, despesa anual de dezenove libras, dezenove xelins e seis pence: resultado, felicidade. Renda anual de vinte libras, despesa anual de vinte libras e seis pence: resultado, miséria.",
+  "author": "Charles Dickens, David Copperfield"
+ }
 }

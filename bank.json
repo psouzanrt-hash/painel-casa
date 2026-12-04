@@ -3843,6 +3843,76 @@
    "class": "adj.",
    "meaning": "tendencioso; que defende um ponto de vista de forma parcial",
    "example": "Critics dismissed the report as tendentious, arguing that it cherry-picked the data."
+  },
+  {
+   "lang": "pt",
+   "word": "periclitante",
+   "class": "adj.",
+   "meaning": "que está em perigo; instável, ameaçado de ruir",
+   "example": "Com a dívida em 83,7% do PIB e o dólar acima de R$ 5,68, o mercado vê a situação fiscal como periclitante."
+  },
+  {
+   "lang": "en",
+   "word": "sclerotic",
+   "class": "adj.",
+   "meaning": "esclerosado; rígido, lento e incapaz de se adaptar ou reagir",
+   "example": "A fourth straight monthly drop in output has revived talk of Brazil's sclerotic manufacturing sector."
+  },
+  {
+   "lang": "pt",
+   "word": "anuência",
+   "class": "s.",
+   "meaning": "consentimento, aprovação, concordância formal",
+   "example": "O texto da proposta fiscal ainda depende da anuência do presidente antes de seguir ao Congresso."
+  },
+  {
+   "lang": "pt",
+   "word": "obnubilar",
+   "class": "v.",
+   "meaning": "obscurecer, turvar (a mente, o juízo ou a visão)",
+   "example": "A euforia com os ganhos rápidos acabou por obnubilar a percepção de risco dos investidores."
+  },
+  {
+   "lang": "pt",
+   "word": "insidioso",
+   "class": "adj.",
+   "meaning": "que age de modo sorrateiro e enganoso; que avança sem ser percebido",
+   "example": "A inflação é um mal insidioso: corrói o poder de compra aos poucos, quase sem que se note."
+  },
+  {
+   "lang": "pt",
+   "word": "lenitivo",
+   "class": "s.",
+   "meaning": "aquilo que suaviza ou alivia uma dor ou um sofrimento; consolo, paliativo",
+   "example": "O corte de impostos serviu apenas de lenitivo, sem atacar a causa do problema."
+  },
+  {
+   "lang": "en",
+   "word": "fractious",
+   "class": "adj.",
+   "meaning": "briguento, rebelde; propenso a conflitos e difícil de controlar",
+   "example": "The governing coalition has grown increasingly fractious ahead of the budget vote."
+  },
+  {
+   "lang": "en",
+   "word": "hidebound",
+   "class": "adj.",
+   "meaning": "aferrado à tradição; conservador e avesso a novas ideias",
+   "example": "Critics described the agency as hidebound, still relying on rules written decades ago."
+  },
+  {
+   "lang": "en",
+   "word": "moribund",
+   "class": "adj.",
+   "meaning": "moribundo; em declínio terminal, sem vitalidade",
+   "example": "Years of underinvestment left the once-thriving port town economically moribund."
+  },
+  {
+   "lang": "en",
+   "word": "pusillanimous",
+   "class": "adj.",
+   "meaning": "pusilânime; covarde, sem coragem ou firmeza para decidir",
+   "example": "Lawmakers were accused of a pusillanimous refusal to confront the deficit."
   }
  ],
  "quotes": [
@@ -4217,6 +4287,18 @@
   {
    "text": "Todas as famílias felizes se parecem; cada família infeliz é infeliz à sua maneira.",
    "author": "Liev Tolstói, Anna Kariênina"
+  },
+  {
+   "text": "Renda anual de vinte libras, despesa anual de dezenove libras, dezenove xelins e seis pence: resultado, felicidade. Renda anual de vinte libras, despesa anual de vinte libras e seis pence: resultado, miséria.",
+   "author": "Charles Dickens, David Copperfield"
+  },
+  {
+   "text": "Todos os animais são iguais, mas alguns animais são mais iguais do que outros.",
+   "author": "George Orwell, A Revolução dos Bichos"
+  },
+  {
+   "text": "É preciso imaginar Sísifo feliz.",
+   "author": "Albert Camus, O Mito de Sísifo"
   }
  ]
 }
