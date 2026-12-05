@@ -3913,6 +3913,76 @@
    "class": "adj.",
    "meaning": "pusilânime; covarde, sem coragem ou firmeza para decidir",
    "example": "Lawmakers were accused of a pusillanimous refusal to confront the deficit."
+  },
+  {
+   "lang": "pt",
+   "word": "dilação",
+   "class": "s.f.",
+   "meaning": "adiamento, prorrogação de prazo; demora em fazer o que estava previsto",
+   "example": "A dilação do pacote fiscal para segunda-feira ampliou a desconfiança do mercado e levou o dólar acima de R$ 5,70."
+  },
+  {
+   "lang": "en",
+   "word": "anemic",
+   "class": "adj.",
+   "meaning": "anêmico; fraco, sem vigor, abaixo do esperado",
+   "example": "An anemic November payroll, with 6,000 jobs lost, reinforced fears that the U.S. labor market is stalling."
+  },
+  {
+   "lang": "pt",
+   "word": "marasmo",
+   "class": "s.m.",
+   "meaning": "estagnação, paralisia; estado de apatia e falta de atividade",
+   "example": "Depois de quatro quedas seguidas na produção, a indústria parece mergulhada num marasmo difícil de romper."
+  },
+  {
+   "lang": "pt",
+   "word": "recrudescimento",
+   "class": "s.m.",
+   "meaning": "agravamento, intensificação de algo que parecia ter abrandado",
+   "example": "O recrudescimento da inflação de serviços adiou os planos de cortar os juros."
+  },
+  {
+   "lang": "pt",
+   "word": "lânguido",
+   "class": "adj.",
+   "meaning": "sem forças, abatido; lento, mole, sem energia",
+   "example": "O mercado passou a tarde num ritmo lânguido, à espera de alguma notícia de Brasília."
+  },
+  {
+   "lang": "pt",
+   "word": "exangue",
+   "class": "adj.",
+   "meaning": "sem sangue; exausto, enfraquecido, sem recursos",
+   "example": "Após anos de déficits, o caixa da prefeitura ficou exangue e incapaz de pagar fornecedores."
+  },
+  {
+   "lang": "en",
+   "word": "lackluster",
+   "class": "adj.",
+   "meaning": "sem brilho; medíocre, pouco inspirador",
+   "example": "Investors shrugged off the company's lackluster earnings and focused on its guidance for next year."
+  },
+  {
+   "lang": "en",
+   "word": "temporize",
+   "class": "v.",
+   "meaning": "contemporizar; protelar uma decisão para ganhar tempo",
+   "example": "Rather than commit to spending cuts, the minister chose to temporize until after the holidays."
+  },
+  {
+   "lang": "en",
+   "word": "prevaricate",
+   "class": "v.",
+   "meaning": "tergiversar; fugir da verdade com evasivas, falar de modo ambíguo",
+   "example": "When pressed about the deficit, the spokesman began to prevaricate and changed the subject."
+  },
+  {
+   "lang": "en",
+   "word": "lassitude",
+   "class": "s.",
+   "meaning": "lassidão; cansaço físico ou mental, falta de ânimo",
+   "example": "A sense of lassitude settled over the trading floor as volumes thinned before the holidays."
   }
  ],
  "quotes": [
@@ -4299,6 +4369,18 @@
   {
    "text": "É preciso imaginar Sísifo feliz.",
    "author": "Albert Camus, O Mito de Sísifo"
+  },
+  {
+   "text": "Conheça o verdadeiro valor do tempo; agarre, aproveite e desfrute cada momento. Nada de ócio, nada de preguiça, nada de procrastinação: nunca deixe para amanhã o que você pode fazer hoje.",
+   "author": "Lord Chesterfield, Cartas ao Filho"
+  },
+  {
+   "text": "Há uma maré nos assuntos dos homens que, tomada na cheia, conduz à fortuna; omitida, toda a viagem de sua vida se perde em baixios e misérias.",
+   "author": "William Shakespeare, Júlio César"
+  },
+  {
+   "text": "Deixai toda esperança, vós que entrais.",
+   "author": "Dante Alighieri, A Divina Comédia (Inferno)"
   }
  ]
 }

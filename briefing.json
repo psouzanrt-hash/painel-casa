@@ -1,111 +1,111 @@
 {
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T06:05:00-03:00",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T06:10:00-03:00",
  "news": [
   {
-   "source": "Exame",
-   "title": "Ibovespa cai 1,11% e dólar sobe a R$ 5,69 com tensão fiscal",
-   "summary": "A bolsa fechou aos 170,7 mil pontos, no segundo dia seguido de perdas, e o dólar subiu 1,8%. Bancos e varejo voltaram a liderar as quedas, com Magazine Luiza e Azzas recuando mais de 7%."
+   "source": "InfoMoney",
+   "title": "Ibovespa cai pelo quarto pregão e perde 3,6% na semana",
+   "summary": "A bolsa recuou 0,23% na sexta, aos 170,3 mil pontos, e o dólar subiu 0,4%, a R$ 5,71. Na semana, a moeda americana avançou cerca de 3,5%, devolvendo boa parte do alívio que veio com a escolha de Trabuco para a Fazenda."
   },
   {
-   "source": "Estadão",
-   "title": "Lula barra limite para gastos com saúde e educação",
-   "summary": "A Fazenda propunha travar o crescimento dessas despesas em 2,5% ao ano, mas o presidente rejeitou a ideia por temer desgaste político. A equipe econômica ainda busca um meio-termo antes de fechar o pacote."
+   "source": "Poder360",
+   "title": "Pacote fiscal fica para segunda-feira",
+   "summary": "A apresentação das medidas, prevista para sexta, foi adiada para o dia 7. A decisão de preservar os pisos constitucionais de saúde e educação aumentou as dúvidas sobre a capacidade de conter gastos."
   },
   {
-   "source": "Valor",
-   "title": "PEC fiscal pode cortar até 30% das emendas parlamentares",
-   "summary": "O rascunho também cria gatilhos para conter Previdência e BPC caso a dívida, hoje em 83,7% do PIB, continue subindo. O governo quer enviar o texto ao Senado na próxima semana e votá-lo antes de 17 de dezembro."
-  },
-  {
-   "source": "IBGE",
-   "title": "Indústria recua 0,2% em outubro, quarta queda seguida",
-   "summary": "O resultado veio abaixo da previsão de alta e leva a perda acumulada desde maio a cerca de 4,5%. Metalurgia, veículos e bens duráveis puxaram a baixa; juros altos e crédito caro são apontados como causa."
-  },
-  {
-   "source": "O Tempo",
-   "title": "Trabuco começa transição na Fazenda; ministério de Lula 4 avança devagar",
-   "summary": "Além do presidente do conselho do Bradesco, só Alckmin, na nova pasta da Segurança Pública, foi confirmado. Casa Civil, Secom e outras pastas seguem em negociação com os partidos."
+   "source": "InvestNews",
+   "title": "Ajuste pode render até R$ 80 bilhões por ano",
+   "summary": "O pacote deve combinar uma PEC e um projeto de lei, com corte de até R$ 15 bilhões em emendas, revisão de benefícios tributários e freios para Previdência e BPC. A meta é votar antes do recesso do Congresso."
   },
   {
    "source": "Reuters",
-   "title": "Brent recua para perto de US$ 93, mas Ormuz segue fechado",
-   "summary": "O petróleo caiu cerca de 2,5% na quinta, mesmo com o Irã relatando novos petroleiros atingidos por minas. Rússia e China vetaram na ONU uma resolução para reabrir o estreito."
-  },
-  {
-   "source": "BBC",
-   "title": "Ataque russo atinge shopping em Kiev e danifica embaixada alemã",
-   "summary": "Ao menos quatro pessoas morreram no bairro de Obolon. A Alemanha convocou o embaixador russo e falou em risco de escalada."
+   "title": "EUA fecham 6 mil vagas em novembro",
+   "summary": "O mercado esperava criação de 90 mil postos, e as revisões de setembro e outubro tiraram mais 78 mil vagas. O desemprego caiu para 4%, mas em parte porque menos pessoas procuraram trabalho."
   },
   {
    "source": "Reuters",
-   "title": "Aliados de Bennett rompem com ele e negociam com Eisenkot",
-   "summary": "Os seis parceiros de Naftali Bennett passaram a tratar diretamente com Gadi Eisenkot, o que recoloca nos trilhos a coalizão para tirar Netanyahu do poder."
+   "title": "Brent cai 1,4% e fecha a US$ 91,63",
+   "summary": "O petróleo acumulou queda de cerca de 4% na semana, apesar de novos petroleiros atingidos por minas em Ormuz. Os fluxos do Golfo já passam de 80% do nível anterior à guerra, o que reduz o peso das tensões nos preços."
+  },
+  {
+   "source": "WSJ",
+   "title": "Dúvida sobre receita da OpenAI pesa na Nasdaq",
+   "summary": "Reportagem indicando que a empresa pode não atingir suas metas de faturamento no quarto trimestre derrubou os futuros de tecnologia na sexta. O episódio reacende o debate sobre o retorno dos gastos bilionários em IA."
+  },
+  {
+   "source": "WSJ",
+   "title": "Rubio diz à Otan que Rússia não leva paz a sério",
+   "summary": "A avaliação contrasta com o tom mais otimista que o governo americano havia passado ao Congresso. A Polônia, por sua vez, alertou a aliança de que sua defesa antiaérea é insuficiente após a passagem de mísseis russos."
+  },
+  {
+   "source": "MercoPress",
+   "title": "Edmundo González planeja voltar hoje à Venezuela",
+   "summary": "Exilado na Espanha desde 2024, o opositor anunciou o retorno para a romaria da Virgem de Coromoto, em Guanare. Ele condiciona uma transição formal à libertação de todos os presos políticos."
   }
  ],
  "insights": [
   {
-   "title": "Payroll americano sai às 10h30.",
-   "body": "O consenso é de cerca de 90 mil vagas em novembro e desemprego estável em 4,1%. Um número forte reforça a aposta de alta de juros pelo Fed na reunião de 9 de dezembro."
+   "title": "Superquarta na próxima quarta (9).",
+   "body": "Copom e Fed decidem juros no mesmo dia. Aqui, a Selic de 13,75% deve ficar parada; lá, a aposta é de alta de 0,25 ponto, para 4% a 4,25%."
   },
   {
-   "title": "Fed caminha para subir juros, não cortar.",
-   "body": "Com a taxa entre 3,75% e 4% e o núcleo do PCE em 3,3%, o mercado precifica quase certeza de alta de 0,25 ponto. Juros mais altos lá fora pressionam o dólar e a bolsa aqui."
+   "title": "Payroll fraco tira força da alta maior do Fed.",
+   "body": "Com perda de vagas e salários subindo 3% ao ano contra inflação perto de 3,8%, perdeu fôlego a ideia de uma alta de 0,5 ponto. Parte do mercado já vê dezembro como a última elevação do ciclo."
   },
   {
-   "title": "Dólar acumula quatro altas seguidas.",
-   "body": "Depois de PIB e indústria fracos, a falta de clareza sobre o pacote fiscal virou o principal motor do câmbio. O texto final da PEC é o próximo gatilho."
+   "title": "Segunda-feira é o teste do câmbio.",
+   "body": "O dólar subiu cerca de 3,5% na semana à espera do pacote. Medidas críveis de corte de gastos podem aliviar a moeda; um texto diluído tende a manter a pressão."
   },
   {
-   "title": "Indústria reforça leitura de economia em desaceleração.",
-   "body": "Com quatro quedas mensais seguidas e bens de capital em baixa, cresce o risco de um quarto trimestre fraco, o que fecharia a recessão técnica."
+   "title": "Petróleo mais barato ajuda a inflação.",
+   "body": "Com o Brent abaixo de US$ 92, a pressão sobre combustíveis diminui, o que dá algum alívio às expectativas de inflação mesmo com o real mais fraco."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "periclitante",
+   "word": "dilação",
+   "class": "s.f.",
+   "meaning": "adiamento, prorrogação de prazo; demora em fazer o que estava previsto",
+   "example": "A dilação do pacote fiscal para segunda-feira ampliou a desconfiança do mercado e levou o dólar acima de R$ 5,70."
+  },
+  {
+   "lang": "en",
+   "word": "anemic",
    "class": "adj.",
+   "meaning": "anêmico; fraco, sem vigor, abaixo do esperado",
+   "example": "An anemic November payroll, with 6,000 jobs lost, reinforced fears that the U.S. labor market is stalling."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
+   "word": "periclitante",
    "meaning": "que está em perigo; instável, ameaçado de ruir",
    "example": "Com a dívida em 83,7% do PIB e o dólar acima de R$ 5,68, o mercado vê a situação fiscal como periclitante."
   },
   {
    "lang": "en",
    "word": "sclerotic",
-   "class": "adj.",
    "meaning": "esclerosado; rígido, lento e incapaz de se adaptar ou reagir",
    "example": "A fourth straight monthly drop in output has revived talk of Brazil's sclerotic manufacturing sector."
-  }
- ],
- "review": [
-  {
-   "lang": "pt",
-   "word": "claudicante",
-   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
-   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
-  },
-  {
-   "lang": "en",
-   "word": "retrenchment",
-   "meaning": "contenção ou corte de gastos; retração, redução de atividade",
-   "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
   },
   {
    "lang": "pt",
-   "word": "exíguo",
-   "meaning": "muito pequeno, escasso, insuficiente",
-   "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
+   "word": "tergiversar",
+   "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
+   "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
   },
   {
    "lang": "en",
-   "word": "inauspicious",
-   "meaning": "que não promete sucesso; de mau presságio, desfavorável",
-   "example": "October's jobs report was an inauspicious start to the year-end hiring season."
+   "word": "doyen",
+   "meaning": "decano; o membro mais antigo e respeitado de um grupo ou área",
+   "example": "Warren Buffett, the doyen of value investing, died on Tuesday at 96."
   }
  ],
- "vocabDay": 6,
+ "vocabDay": 7,
  "quote": {
-  "text": "Renda anual de vinte libras, despesa anual de dezenove libras, dezenove xelins e seis pence: resultado, felicidade. Renda anual de vinte libras, despesa anual de vinte libras e seis pence: resultado, miséria.",
-  "author": "Charles Dickens, David Copperfield"
+  "text": "Conheça o verdadeiro valor do tempo; agarre, aproveite e desfrute cada momento. Nada de ócio, nada de preguiça, nada de procrastinação: nunca deixe para amanhã o que você pode fazer hoje.",
+  "author": "Lord Chesterfield, Cartas ao Filho"
  }
 }
