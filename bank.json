@@ -3983,6 +3983,76 @@
    "class": "s.",
    "meaning": "lassidão; cansaço físico ou mental, falta de ânimo",
    "example": "A sense of lassitude settled over the trading floor as volumes thinned before the holidays."
+  },
+  {
+   "lang": "pt",
+   "word": "dissensão",
+   "class": "s.f.",
+   "meaning": "divergência de opiniões ou interesses; desavença, discórdia dentro de um grupo",
+   "example": "A dissensão sobre acordos individuais marcou a cúpula do Mercosul em Montevidéu, encerrada sem consenso."
+  },
+  {
+   "lang": "en",
+   "word": "fissiparous",
+   "class": "adj.",
+   "meaning": "propenso a se dividir em facções; que tende à fragmentação",
+   "example": "Mercosur looked more fissiparous than ever as Argentina and Uruguay pushed to sign trade deals on their own."
+  },
+  {
+   "lang": "pt",
+   "word": "sicofanta",
+   "class": "s.m.",
+   "meaning": "delator, caluniador; por extensão, bajulador interesseiro",
+   "example": "O ministro cercou-se de sicofantas e acabou sem ninguém que lhe apontasse os erros."
+  },
+  {
+   "lang": "pt",
+   "word": "lídimo",
+   "class": "adj.",
+   "meaning": "legítimo, autêntico, genuíno",
+   "example": "Para os aliados, ele seria o lídimo representante da vontade expressa nas urnas."
+  },
+  {
+   "lang": "pt",
+   "word": "ingente",
+   "class": "adj.",
+   "meaning": "enorme, descomunal; muito grande em tamanho ou intensidade",
+   "example": "Reequilibrar as contas públicas exigirá um esforço ingente do governo e do Congresso."
+  },
+  {
+   "lang": "pt",
+   "word": "elidir",
+   "class": "v.",
+   "meaning": "suprimir, eliminar; afastar ou neutralizar (um efeito, uma obrigação)",
+   "example": "A nova prova não basta para elidir a responsabilidade da empresa pelo dano."
+  },
+  {
+   "lang": "en",
+   "word": "nugatory",
+   "class": "adj.",
+   "meaning": "sem valor ou efeito prático; inútil, irrelevante",
+   "example": "Without enforcement, the new spending cap would prove nugatory."
+  },
+  {
+   "lang": "en",
+   "word": "contumacious",
+   "class": "adj.",
+   "meaning": "contumaz; obstinadamente desobediente a uma autoridade ou ordem judicial",
+   "example": "The judge fined the contumacious witness for repeatedly ignoring the subpoena."
+  },
+  {
+   "lang": "en",
+   "word": "insouciant",
+   "class": "adj.",
+   "meaning": "despreocupado, indiferente; tranquilo diante do que deveria preocupar",
+   "example": "Investors seemed oddly insouciant about the mounting fiscal risks."
+  },
+  {
+   "lang": "en",
+   "word": "internecine",
+   "class": "adj.",
+   "meaning": "fratricida; conflito interno destrutivo para todos os lados de um mesmo grupo",
+   "example": "Internecine feuds within the coalition stalled the reform for months."
   }
  ],
  "quotes": [
@@ -4381,6 +4451,18 @@
   {
    "text": "Deixai toda esperança, vós que entrais.",
    "author": "Dante Alighieri, A Divina Comédia (Inferno)"
+  },
+  {
+   "text": "Uma casa dividida contra si mesma não subsistirá.",
+   "author": "Abraham Lincoln, discurso \"Casa Dividida\" (1858)"
+  },
+  {
+   "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+   "author": "Sêneca, Cartas a Lucílio"
+  },
+  {
+   "text": "Matamos o tempo; o tempo nos enterra.",
+   "author": "Machado de Assis, Memórias Póstumas de Brás Cubas"
   }
  ]
 }
