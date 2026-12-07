@@ -4053,6 +4053,76 @@
    "class": "adj.",
    "meaning": "fratricida; conflito interno destrutivo para todos os lados de um mesmo grupo",
    "example": "Internecine feuds within the coalition stalled the reform for months."
+  },
+  {
+   "lang": "pt",
+   "word": "exação",
+   "class": "s.f.",
+   "meaning": "cobrança de impostos ou tributos, sobretudo quando rigorosa ou excessiva; também exatidão, cuidado minucioso",
+   "example": "Bancos e grandes produtores rurais reagiram ao que chamam de nova exação: a CSLL das instituições financeiras subiria de 20% para 25%."
+  },
+  {
+   "lang": "en",
+   "word": "profligacy",
+   "class": "n.",
+   "meaning": "prodigalidade; gasto descontrolado e perdulário de dinheiro ou recursos",
+   "example": "Critics argue that years of fiscal profligacy pushed Brazil's gross debt to 83.7% of GDP, the highest level since 2021."
+  },
+  {
+   "lang": "pt",
+   "word": "escamotear",
+   "class": "v.t.d.",
+   "meaning": "ocultar ou fazer desaparecer com astúcia; encobrir, disfarçar um fato",
+   "example": "O relatório tentou escamotear o rombo nas contas com receitas que dificilmente se confirmariam."
+  },
+  {
+   "lang": "pt",
+   "word": "incúria",
+   "class": "s.f.",
+   "meaning": "falta de cuidado; negligência, desleixo com aquilo que se deveria zelar",
+   "example": "A incúria com a manutenção deixou centenas de obras públicas paradas por anos."
+  },
+  {
+   "lang": "pt",
+   "word": "malversação",
+   "class": "s.f.",
+   "meaning": "má administração ou desvio de recursos, especialmente dinheiro público",
+   "example": "O tribunal de contas apontou indícios de malversação na execução do convênio."
+  },
+  {
+   "lang": "pt",
+   "word": "lhaneza",
+   "class": "s.f.",
+   "meaning": "franqueza e afabilidade no trato; sinceridade gentil, sem afetação",
+   "example": "Negociou com todos os partidos com uma lhaneza que desarmou até os adversários."
+  },
+  {
+   "lang": "en",
+   "word": "largesse",
+   "class": "n.",
+   "meaning": "generosidade na distribuição de dinheiro ou favores, muitas vezes com fins políticos",
+   "example": "Election-year largesse left the next government with little room to cut taxes."
+  },
+  {
+   "lang": "en",
+   "word": "pyrrhic",
+   "class": "adj.",
+   "meaning": "pírrico; diz-se da vitória obtida a um custo tão alto que equivale a uma derrota",
+   "example": "Passing the bill proved a pyrrhic victory: the concessions gutted most of its savings."
+  },
+  {
+   "lang": "en",
+   "word": "imprimatur",
+   "class": "n.",
+   "meaning": "aval ou aprovação oficial; chancela de uma autoridade reconhecida",
+   "example": "The reform finally received the central bank's imprimatur after months of debate."
+  },
+  {
+   "lang": "en",
+   "word": "bellwether",
+   "class": "n.",
+   "meaning": "indicador que antecipa tendências; termômetro de um setor ou mercado",
+   "example": "Analysts treat chipmakers' earnings as a bellwether for the entire tech sector."
   }
  ],
  "quotes": [
@@ -4463,6 +4533,18 @@
   {
    "text": "Matamos o tempo; o tempo nos enterra.",
    "author": "Machado de Assis, Memórias Póstumas de Brás Cubas"
+  },
+  {
+   "text": "O poder de tributar envolve o poder de destruir.",
+   "author": "John Marshall, McCulloch v. Maryland (1819)"
+  },
+  {
+   "text": "O homem é, por natureza, um animal político.",
+   "author": "Aristóteles, Política"
+  },
+  {
+   "text": "O inferno são os outros.",
+   "author": "Jean-Paul Sartre, Entre Quatro Paredes"
   }
  ]
 }
