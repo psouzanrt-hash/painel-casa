@@ -4123,6 +4123,76 @@
    "class": "n.",
    "meaning": "indicador que antecipa tendências; termômetro de um setor ou mercado",
    "example": "Analysts treat chipmakers' earnings as a bellwether for the entire tech sector."
+  },
+  {
+   "lang": "pt",
+   "word": "pujança",
+   "class": "s.f.",
+   "meaning": "força, vigor, robustez; grande vitalidade ou capacidade de crescer e prosperar",
+   "example": "Lula promete fazer deste o seu melhor mandato e devolver pujança à economia, mas o Focus já projeta crescimento de só 0,71% em 2027."
+  },
+  {
+   "lang": "en",
+   "word": "exigency",
+   "class": "n.",
+   "meaning": "exigência premente; necessidade urgente imposta pelas circunstâncias",
+   "example": "Bowing to the exigencies of a rising debt ratio, Brazil's government unveiled a package meant to save R$100 billion in 2027."
+  },
+  {
+   "lang": "pt",
+   "word": "premência",
+   "class": "s.f.",
+   "meaning": "qualidade do que é premente; urgência, necessidade que não admite adiamento",
+   "example": "A premência do recesso levou os líderes a tentar votar o ajuste ainda nesta semana."
+  },
+  {
+   "lang": "pt",
+   "word": "refratário",
+   "class": "adj.",
+   "meaning": "que resiste ou se opõe a algo; avesso, insubmisso; também, que suporta altas temperaturas",
+   "example": "Parte do Congresso mostrou-se refratária ao corte das emendas parlamentares."
+  },
+  {
+   "lang": "pt",
+   "word": "preterir",
+   "class": "v.t.d.",
+   "meaning": "deixar de lado em favor de outro; desconsiderar, passar por cima de quem tinha direito ou preferência",
+   "example": "O servidor recorreu ao sentir-se preterido na promoção por um colega mais novo."
+  },
+  {
+   "lang": "pt",
+   "word": "acicate",
+   "class": "s.m.",
+   "meaning": "estímulo, incentivo forte; originalmente, espora de ponta única",
+   "example": "A alta dos juros serviu de acicate para que as empresas cortassem custos."
+  },
+  {
+   "lang": "en",
+   "word": "fraught",
+   "class": "adj.",
+   "meaning": "carregado de (algo negativo); tenso, aflitivo, cheio de riscos ou ansiedade",
+   "example": "The coalition talks were fraught with last-minute defections and mutual suspicion."
+  },
+  {
+   "lang": "en",
+   "word": "mercurial",
+   "class": "adj.",
+   "meaning": "volúvel, de humor ou comportamento imprevisível e sujeito a mudanças bruscas",
+   "example": "Investors struggled to price assets under a mercurial leader whose policies shifted weekly."
+  },
+  {
+   "lang": "en",
+   "word": "pellucid",
+   "class": "adj.",
+   "meaning": "translúcido, límpido; (estilo) de clareza exemplar, fácil de entender",
+   "example": "Her pellucid prose made even monetary policy accessible to lay readers."
+  },
+  {
+   "lang": "en",
+   "word": "recondite",
+   "class": "adj.",
+   "meaning": "recôndito; pouco conhecido, abstruso, acessível só a especialistas",
+   "example": "The paper dwelt on recondite details of bond-market plumbing that few outside the trade understand."
   }
  ],
  "quotes": [
@@ -4545,6 +4615,18 @@
   {
    "text": "O inferno são os outros.",
    "author": "Jean-Paul Sartre, Entre Quatro Paredes"
+  },
+  {
+   "text": "Para que não se possa abusar do poder, é preciso que, pela disposição das coisas, o poder freie o poder.",
+   "author": "Montesquieu, O Espírito das Leis"
+  },
+  {
+   "text": "Os fortes fazem o que podem, e os fracos sofrem o que devem.",
+   "author": "Tucídides, História da Guerra do Peloponeso"
+  },
+  {
+   "text": "Para ser grande, sê inteiro: nada teu exagera ou exclui.",
+   "author": "Fernando Pessoa (Ricardo Reis), Odes"
   }
  ]
 }

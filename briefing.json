@@ -1,111 +1,111 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T06:10:00-03:00",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T06:15:00-03:00",
  "news": [
   {
-   "source": "CNN Brasil",
-   "title": "PEC do ajuste fiscal chega ao Congresso hoje",
-   "summary": "Lula aprovou no fim de semana o desenho final da segunda rodada, que corta emendas e limita despesas obrigatórias conforme o nível da dívida. Saúde, educação e benefícios sociais ficam de fora, e o texto começa pelo Senado, com Camilo Santana na relatoria."
+   "source": "SBT News",
+   "title": "Pacote fiscal promete R$ 100 bi em 2027",
+   "summary": "O governo detalhou a segunda fase do ajuste: R$ 78,4 bilhões em cortes de gastos e R$ 22 bilhões em receitas no ano que vem, somando quase R$ 391 bilhões até 2030. Se a dívida subir, o gasto real fica limitado a 1,8% ao ano."
   },
   {
    "source": "O Globo",
-   "title": "Pacote mira bancos e grandes produtores rurais",
-   "summary": "A estimativa preliminar é de R$ 70 a 80 bilhões: a CSLL dos bancos subiria de 20% para 25% e haveria IR mínimo de 10% para produtores com renda acima de R$ 600 mil por ano. Do lado do gasto, a despesa real cresceria no máximo 2% quando a dívida subir."
+   "title": "Congresso quer votar ajuste antes do recesso",
+   "summary": "Motta e Alcolumbre tentam aprovar parte do pacote ainda nesta semana, mas o corte de 30% nas emendas parlamentares enfrenta resistência. A PEC exige três quintos dos votos nas duas Casas, em dois turnos, e o recesso começa dia 21."
+  },
+  {
+   "source": "SBT News",
+   "title": "Bancos e big techs pagam a conta da receita",
+   "summary": "Do lado da arrecadação, a CSLL dos bancos sobe de 20% para 25%, produtores rurais de alta renda passam a ter IR mínimo e as grandes plataformas digitais ganham uma contribuição própria. Pisos de saúde e educação foram preservados."
+  },
+  {
+   "source": "Rio Times",
+   "title": "Ibovespa cai pela quinta sessão seguida",
+   "summary": "O índice fechou em queda de 0,83%, aos 168.867 pontos, acumulando perda de 5,3% em cinco pregões e ficando 19% abaixo do pico de outubro. O dólar recuou 0,3%, para cerca de R$ 5,69."
+  },
+  {
+   "source": "Gazeta Mercantil",
+   "title": "Focus eleva inflação de 2027 pela 8ª semana",
+   "summary": "A mediana do IPCA de 2027 subiu de 5,19% para 5,32%, e a de 2026 foi a 5,18%, acima do teto da meta. A projeção de crescimento do PIB no ano que vem caiu de 0,90% para 0,71%."
   },
   {
    "source": "Agência Brasil",
-   "title": "Lula começa a anunciar ministros nesta semana",
-   "summary": "Com Trabuco na Fazenda e Alckmin na Segurança Pública já confirmados, o presidente disse que vai completar a equipe antes da posse de 5 de janeiro. Ele também cobrou da Fazenda recursos para tirar do papel o novo ministério."
+   "title": "Lula promete o \"melhor mandato\" com foco na economia",
+   "summary": "Em transmissão ao vivo no domingo, o presidente disse que anuncia novos ministros nesta semana e que a equipe estará completa até a posse, em 5 de janeiro. Ele também defendeu criar um ministério voltado aos idosos."
   },
   {
-   "source": "Agência Brasil",
-   "title": "Lula rebate Macron sobre a carne brasileira",
-   "summary": "O presidente chamou de absurda a declaração do francês de que a carne do Brasil seria \"dopada\", feita depois que a UE suspendeu a importação de produtos de origem animal do país. Lula defendeu ainda que o Mercosul negocie em bloco."
+   "source": "Times of Israel",
+   "title": "Eisenkot diz a Herzog que formou governo",
+   "summary": "Horas antes do fim do prazo, o ex-chefe do Exército comunicou ter montado a coalizão que deve tirar Netanyahu do poder, mas admitiu que a aprovação ainda não é certa. A votação no Parlamento não deve ocorrer antes de quinta-feira."
   },
   {
-   "source": "Frances News",
-   "title": "Congresso corre contra o recesso",
-   "summary": "Líderes querem fechar as votações até o dia 18, incluindo o Orçamento de 2027 e a redução da maioridade penal. O Senado precisa fixar até 15 de dezembro a alíquota de referência da CBS; sem isso, vale a de 11,3% calculada pelo TCU."
-  },
-  {
-   "source": "Reuters",
-   "title": "Fed deve subir juros na quarta",
-   "summary": "Todos os 93 economistas ouvidos esperam alta de 0,25 ponto, para 4% a 4,25%, com a inflação PCE em 3,8%, a maior em três anos. A maioria vê ao menos mais uma alta até março."
-  },
-  {
-   "source": "Al-Monitor",
-   "title": "Eisenkot perto de formar governo em Israel",
-   "summary": "O ex-chefe do Exército negocia com ultraortodoxos e com o grupo de Bennett para tirar Netanyahu do poder. O prazo dado pelo presidente Herzog terminou no domingo, mas pode ser estendido por 14 dias."
-  },
-  {
-   "source": "The Guardian",
-   "title": "Bolsas americanas passam a operar 23 horas por dia",
-   "summary": "A negociação de ações nos EUA agora vai das 21h de domingo às 20h de sexta, horário de Nova York, com apenas uma hora de pausa diária. A mudança aproxima Wall Street do ritmo dos mercados de cripto e de futuros."
+   "source": "Euronews",
+   "title": "Hezbollah mantém bloqueios em Beirute",
+   "summary": "Apoiadores do grupo fecharam vias da capital libanesa pelo sexto dia seguido, em meio à escalada da tensão com o governo. O primeiro-ministro já havia criticado duramente os protestos."
   }
  ],
  "insights": [
   {
-   "title": "Focus logo cedo.",
-   "body": "O boletim desta manhã mostra se o mercado segue elevando a inflação de 2026, já acima de 5%, e cortando o PIB de 2027, que vem caindo há semanas."
+   "title": "Varejo de outubro às 9h.",
+   "body": "O consenso é de vendas estáveis no mês e alta de 1,5% em 12 meses, ritmo mais fraco que o anterior. Um número abaixo disso reforça a leitura de economia perdendo fôlego."
   },
   {
-   "title": "O pacote será lido pela qualidade.",
-   "body": "Alta de CSLL e IR mínimo no agro são receita; corte de emendas e trava de gastos são despesa. O mercado tende a premiar mais a segunda parte do que a primeira."
+   "title": "Copom começa hoje.",
+   "body": "A decisão sai amanhã à noite, com manutenção da Selic em 13,75% praticamente dada como certa. Antes, às 16h, o Fed deve subir os juros americanos em 0,25 ponto."
   },
   {
-   "title": "Dívida em 83,7% do PIB.",
-   "body": "É o maior nível desde 2021 e explica a pressa do governo. Sem medidas novas, o relator do Orçamento não vê base para prever superávit em 2027."
+   "title": "Petrobras fica ex-dividendos.",
+   "body": "Quem comprar a ação a partir de hoje não leva os R$ 1,21 por papel, que serão pagos em 23 de dezembro. Isso costuma pesar na cotação na abertura."
   },
   {
-   "title": "Semana carregada lá fora.",
-   "body": "Fed e Copom decidem na quarta, o CPI americano de novembro sai na quinta e o financiamento provisório do governo dos EUA vence na sexta. Volatilidade deve seguir alta."
+   "title": "O ajuste corre contra o relógio.",
+   "body": "Com o Orçamento de 2027 previsto para votação em 17 de dezembro e o recesso no dia 21, qualquer atraso na PEC empurra o pacote para depois das férias do Congresso e mantém o prêmio de risco elevado."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "exação",
+   "word": "pujança",
    "class": "s.f.",
+   "meaning": "força, vigor, robustez; grande vitalidade ou capacidade de crescer e prosperar",
+   "example": "Lula promete fazer deste o seu melhor mandato e devolver pujança à economia, mas o Focus já projeta crescimento de só 0,71% em 2027."
+  },
+  {
+   "lang": "en",
+   "word": "exigency",
+   "class": "n.",
+   "meaning": "exigência premente; necessidade urgente imposta pelas circunstâncias",
+   "example": "Bowing to the exigencies of a rising debt ratio, Brazil's government unveiled a package meant to save R$100 billion in 2027."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
+   "word": "exação",
    "meaning": "cobrança de impostos ou tributos, sobretudo quando rigorosa ou excessiva; também exatidão, cuidado minucioso",
    "example": "Bancos e grandes produtores rurais reagiram ao que chamam de nova exação: a CSLL das instituições financeiras subiria de 20% para 25%."
   },
   {
    "lang": "en",
    "word": "profligacy",
-   "class": "n.",
    "meaning": "prodigalidade; gasto descontrolado e perdulário de dinheiro ou recursos",
    "example": "Critics argue that years of fiscal profligacy pushed Brazil's gross debt to 83.7% of GDP, the highest level since 2021."
-  }
- ],
- "review": [
-  {
-   "lang": "pt",
-   "word": "dissensão",
-   "meaning": "divergência de opiniões ou interesses; desavença, discórdia dentro de um grupo",
-   "example": "A dissensão sobre acordos individuais marcou a cúpula do Mercosul em Montevidéu, encerrada sem consenso."
-  },
-  {
-   "lang": "en",
-   "word": "fissiparous",
-   "meaning": "propenso a se dividir em facções; que tende à fragmentação",
-   "example": "Mercosur looked more fissiparous than ever as Argentina and Uruguay pushed to sign trade deals on their own."
-  },
-  {
-   "lang": "en",
-   "word": "sclerotic",
-   "meaning": "esclerosado; rígido, lento e incapaz de se adaptar ou reagir",
-   "example": "A fourth straight monthly drop in output has revived talk of Brazil's sclerotic manufacturing sector."
   },
   {
    "lang": "pt",
-   "word": "açodamento",
-   "meaning": "pressa excessiva; precipitação ao agir ou concluir",
-   "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
+   "word": "dilação",
+   "meaning": "adiamento, prorrogação de prazo; demora em fazer o que estava previsto",
+   "example": "A dilação do pacote fiscal para segunda-feira ampliou a desconfiança do mercado e levou o dólar acima de R$ 5,70."
+  },
+  {
+   "lang": "en",
+   "word": "inauspicious",
+   "meaning": "que não promete sucesso; de mau presságio, desfavorável",
+   "example": "October's jobs report was an inauspicious start to the year-end hiring season."
   }
  ],
- "vocabDay": 9,
+ "vocabDay": 10,
  "quote": {
-  "text": "O poder de tributar envolve o poder de destruir.",
-  "author": "John Marshall, McCulloch v. Maryland (1819)"
+  "text": "Para que não se possa abusar do poder, é preciso que, pela disposição das coisas, o poder freie o poder.",
+  "author": "Montesquieu, O Espírito das Leis"
  }
 }
