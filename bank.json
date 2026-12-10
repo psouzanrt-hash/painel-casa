@@ -4193,6 +4193,76 @@
    "class": "adj.",
    "meaning": "recôndito; pouco conhecido, abstruso, acessível só a especialistas",
    "example": "The paper dwelt on recondite details of bond-market plumbing that few outside the trade understand."
+  },
+  {
+   "lang": "pt",
+   "word": "comedimento",
+   "class": "s.m.",
+   "meaning": "moderação, contenção; qualidade de quem age ou fala com prudência e sem exageros",
+   "example": "Num comunicado marcado pelo comedimento, o Copom manteve a Selic em 13,75% e evitou sinalizar quando os cortes devem voltar."
+  },
+  {
+   "lang": "en",
+   "word": "abeyance",
+   "class": "n.",
+   "meaning": "suspensão temporária; estado de algo adiado ou interrompido até segunda ordem (sobretudo em \"in abeyance\")",
+   "example": "With the Copom holding the Selic at 13.75% for a second straight meeting, hopes of an early rate cut remain in abeyance."
+  },
+  {
+   "lang": "pt",
+   "word": "soez",
+   "class": "adj.",
+   "meaning": "vil, baixo, desprezível; que revela grosseria ou falta de dignidade",
+   "example": "O debate degenerou em ataques soezes, e a pauta econômica ficou esquecida."
+  },
+  {
+   "lang": "pt",
+   "word": "ínclito",
+   "class": "adj.",
+   "meaning": "ilustre, célebre, notável por méritos ou feitos",
+   "example": "A sessão solene homenageou um ínclito jurista que dedicou a vida à Constituição."
+  },
+  {
+   "lang": "pt",
+   "word": "edulcorar",
+   "class": "v.t.d.",
+   "meaning": "adoçar; por extensão, suavizar ou disfarçar algo desagradável para torná-lo mais aceitável",
+   "example": "O relatório tentou edulcorar os números ruins com termos técnicos e gráficos otimistas."
+  },
+  {
+   "lang": "pt",
+   "word": "chicana",
+   "class": "s.f.",
+   "meaning": "manobra ardilosa em processo judicial para protelar ou confundir; por extensão, tramoia, artifício enganoso",
+   "example": "A defesa recorreu a toda sorte de chicanas para adiar o julgamento por mais um ano."
+  },
+  {
+   "lang": "en",
+   "word": "obstreperous",
+   "class": "adj.",
+   "meaning": "barulhento e indisciplinado; que resiste ou protesta de forma ruidosa e difícil de controlar",
+   "example": "The chairman struggled to restore order as obstreperous backbenchers shouted down the finance minister."
+  },
+  {
+   "lang": "en",
+   "word": "peremptory",
+   "class": "adj.",
+   "meaning": "peremptório; que não admite contestação nem recusa, decisivo e muitas vezes autoritário",
+   "example": "She dismissed the proposal with a peremptory wave of the hand before anyone could defend it."
+  },
+  {
+   "lang": "en",
+   "word": "jejune",
+   "class": "adj.",
+   "meaning": "simplista e ingênuo, imaturo; também árido, sem substância ou interesse",
+   "example": "Critics called the white paper a jejune analysis that ignored decades of research on the subject."
+  },
+  {
+   "lang": "en",
+   "word": "quiescent",
+   "class": "adj.",
+   "meaning": "quiescente; em repouso, inativo ou adormecido por um tempo, mas capaz de voltar a agir",
+   "example": "Inflation had been quiescent for years before the supply shock jolted prices upward."
   }
  ],
  "quotes": [
@@ -4627,6 +4697,18 @@
   {
    "text": "Para ser grande, sê inteiro: nada teu exagera ou exclui.",
    "author": "Fernando Pessoa (Ricardo Reis), Odes"
+  },
+  {
+   "text": "A inflação é sempre e em toda parte um fenômeno monetário.",
+   "author": "Milton Friedman, A Contrarrevolução na Teoria Monetária"
+  },
+  {
+   "text": "A regra da igualdade não consiste senão em quinhoar desigualmente aos desiguais, na medida em que se desigualam.",
+   "author": "Rui Barbosa, Oração aos Moços"
+  },
+  {
+   "text": "As palavras sem obras são tiro sem bala: atroam, mas não ferem.",
+   "author": "Padre Antônio Vieira, Sermão da Sexagésima"
   }
  ]
 }
