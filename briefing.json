@@ -1,83 +1,89 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T06:10:00-03:00",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T06:05:00-03:00",
  "news": [
   {
-   "source": "O Tempo",
-   "title": "Copom mantém Selic em 13,75% pela segunda vez",
-   "summary": "Na última reunião do ano, o comitê decidiu por unanimidade não mexer nos juros, citando o cenário externo adverso e uma atividade que perde fôlego. O BC descreveu a política como substancialmente contracionista e não indicou quando os cortes podem voltar."
+   "source": "Poder News",
+   "title": "Senado aprova a PEC do ajuste fiscal com recuos",
+   "summary": "O texto passou por 68 a 7 no primeiro turno e 66 a 8 no segundo, mas o corte nas emendas parlamentares caiu de 30% para 10% e o uso do Fundeb para merenda e transporte saiu da proposta. Mantida a trava que limita o gasto real quando a dívida cresce, a PEC volta agora à Câmara."
   },
   {
-   "source": "InfoMoney",
-   "title": "Fed sobe juros americanos para 4%–4,25%",
-   "summary": "O banco central dos EUA elevou a taxa em 0,25 ponto, por unanimidade, contrariando a pressão de Trump por cortes. As projeções dos dirigentes indicam até duas novas altas em 2027."
+   "source": "SBT News",
+   "title": "Projeto que taxa big techs e bancos também passa no Senado",
+   "summary": "O texto-base foi aprovado por 47 a 25 e eleva a CSLL dos bancos de 20% para 25%, além de tributar serviços digitais e rendimentos de LCI, LCA, CRI e CRA a partir de 2027. Como houve mudanças de mérito, ele retorna à Câmara."
   },
   {
-   "source": "Exame",
-   "title": "Ibovespa quebra sequência de seis quedas",
-   "summary": "A bolsa subiu 0,23%, aos 168.112 pontos, e o dólar caiu 0,66%, para cerca de R$ 5,69, em um dia dominado pelas decisões de juros no Brasil e nos EUA. Cosan recuou após vender fatia de 10% da Rumo."
+   "source": "O Reporter",
+   "title": "Ibovespa cai 1,5% e dólar sobe a R$ 5,78",
+   "summary": "A bolsa perdeu mais de 2.500 pontos e fechou aos 165.566, enquanto o dólar avançou 1,69%. Pesaram a desidratação do pacote fiscal, a alta de juros nos EUA e sinais de economia mais fraca."
   },
   {
-   "source": "Exame",
-   "title": "Câmara aprova primeiro projeto do pacote fiscal",
-   "summary": "O texto-base passou por 361 a 122 e segue para o Senado. Ele cria uma contribuição de 5% sobre receitas de publicidade e dados das big techs e eleva a CSLL dos bancos de 20% para 25% a partir de abril de 2027."
+   "source": "IBGE",
+   "title": "Volume de serviços recua 0,3% em outubro",
+   "summary": "Na comparação com outubro de 2025, a queda foi de 1,3%, a maior desde fevereiro de 2021, e o acumulado em 12 meses desacelerou para 1,5%. Transporte de cargas e passageiros aéreos puxaram o resultado anual para baixo."
   },
   {
-   "source": "LocalMT",
-   "title": "Senado retoma hoje a votação da PEC do ajuste",
-   "summary": "A análise foi suspensa de madrugada e volta às 10h, com o texto principal e dois destaques. Para avançar, o corte nas emendas parlamentares foi suavizado, enquanto segue a trava que limita o gasto real quando a dívida sobe."
+   "source": "IstoÉ",
+   "title": "Lula promete projeto contra supersalários",
+   "summary": "Na diplomação no TSE, o presidente disse que vai enviar ao Congresso, antes do recesso, uma proposta para conter remunerações acima do teto de R$ 46,4 mil. Ainda não há texto detalhado nem lista das carreiras afetadas."
   },
   {
-   "source": "Diário Carioca",
-   "title": "Lula deve anunciar até dez ministros no sábado",
-   "summary": "O presidente pretende apresentar os nomes em transmissão ao vivo, com a maioria dos postos para o PT. MDB, PSD, PP, Republicanos e União Brasil negociam espaço na nova Esplanada."
+   "source": "TV Sim",
+   "title": "Governo pede R$ 26,7 bi a mais no Orçamento de 2027",
+   "summary": "A maior parte, R$ 16,7 bilhões, vai para o Bolsa Família, cujo piso sobe de R$ 600 para R$ 691. O restante cobre Desenrola 3.0, Pé-de-Meia Universitário e Pix-MEI; a votação do Orçamento está prevista até 17 de dezembro."
+  },
+  {
+   "source": "AP",
+   "title": "Wall Street despenca quase 3% com inflação e IA",
+   "summary": "O S&P 500 caiu 2,9% e o Dow Jones perdeu cerca de 1.590 pontos depois de a inflação americana ficar em 3,7% em 12 meses. Dúvidas sobre gastos com inteligência artificial e a queda de 5,5% da Nvidia ampliaram as perdas."
   },
   {
    "source": "Al Jazeera",
-   "title": "Knesset vota hoje o governo de Eisenkot",
-   "summary": "O Parlamento israelense decide se aprova a coalizão do ex-chefe do Exército, que tiraria Netanyahu do cargo. Sem os 61 votos garantidos, o resultado pode depender de um único deputado."
-  },
-  {
-   "source": "Democracy Now",
-   "title": "Ultradireita assume governo estadual na Alemanha",
-   "summary": "Um deputado da AfD foi eleito governador da Saxônia-Anhalt, a primeira vez que a extrema direita comanda um estado alemão desde a Segunda Guerra. A escolha provocou protestos."
+   "title": "Eisenkot assume e tira Netanyahu do poder em Israel",
+   "summary": "O Knesset aprovou o novo governo por 58 a 50, graças ao apoio do Ra'am e à abstenção da Lista Conjunta. Netanyahu passa à oposição e promete voltar."
   }
  ],
  "insights": [
   {
-   "title": "Inflação americana às 10h30.",
-   "body": "O consenso é de CPI estável em novembro, depois de alta de 0,4% em outubro, com 3,7% em 12 meses. Um número acima disso reforça as altas de juros que o Fed já sinalizou para 2027."
+   "title": "IPCA de novembro sai às 9h.",
+   "body": "A prévia subiu 0,22%, e a inflação em 12 meses está em 4,63%, acima do teto de 4,5% da meta. O Focus projeta 5,18% para 2026, o que deixa pouco espaço para cortes da Selic no começo do ano."
   },
   {
-   "title": "Serviços de outubro às 9h.",
-   "body": "O IBGE divulga o volume de serviços, que caiu 0,1% em setembro. Mais um dado fraco confirmaria a desaceleração citada pelo próprio Copom no comunicado."
+   "title": "O pacote fiscal encolheu no Senado.",
+   "body": "Só a redução do corte nas emendas derrubou o efeito em 2027 de R$ 17,2 bilhões para R$ 5,7 bilhões. A economia total estimada fica em torno de R$ 78 bilhões por ano, e o mercado reagiu vendendo real."
   },
   {
-   "title": "O diferencial de juros encolheu.",
-   "body": "Com a Selic parada e o Fed subindo, a vantagem de aplicar no Brasil diminui, o que tende a pressionar o câmbio. O andamento do ajuste fiscal no Congresso vira o principal contrapeso."
+   "title": "Juros americanos perto de 5%.",
+   "body": "O título de 10 anos do Tesouro dos EUA chegou a 4,99% após o CPI, com o Fed sinalizando novas altas em 2027. Juros longos altos lá fora encarecem o crédito e pressionam moedas emergentes como o real."
   },
   {
-   "title": "IPCA de novembro sai amanhã.",
-   "body": "A prévia de novembro subiu 0,22%, com 4,64% em 12 meses, acima da meta de 3% mas dentro do teto de 4,5%. O dado ajuda a calibrar as apostas sobre quando os cortes da Selic serão retomados."
+   "title": "Câmara corre contra o recesso.",
+   "body": "A PEC precisa de 308 votos em dois turnos, e o esforço concentrado vai até 17 de dezembro, mesmo prazo do Orçamento de 2027. Novos atrasos podem empurrar a votação para sessões extraordinárias em janeiro."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "comedimento",
-   "class": "s.m.",
-   "meaning": "moderação, contenção; qualidade de quem age ou fala com prudência e sem exageros",
-   "example": "Num comunicado marcado pelo comedimento, o Copom manteve a Selic em 13,75% e evitou sinalizar quando os cortes devem voltar."
+   "word": "contemporizar",
+   "class": "v.",
+   "meaning": "transigir, acomodar-se às circunstâncias ou às exigências alheias para evitar conflito ou ganhar tempo",
+   "example": "Para garantir os votos no Senado, o relator preferiu contemporizar e reduziu de 30% para 10% o corte nas emendas parlamentares."
   },
   {
    "lang": "en",
-   "word": "abeyance",
-   "class": "n.",
-   "meaning": "suspensão temporária; estado de algo adiado ou interrompido até segunda ordem (sobretudo em \"in abeyance\")",
-   "example": "With the Copom holding the Selic at 13.75% for a second straight meeting, hopes of an early rate cut remain in abeyance."
+   "word": "emasculate",
+   "class": "v.",
+   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
+   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
   }
  ],
  "review": [
+  {
+   "lang": "en",
+   "word": "abeyance",
+   "meaning": "suspensão temporária; estado de algo adiado ou interrompido até segunda ordem (sobretudo em \"in abeyance\")",
+   "example": "With the Copom holding the Selic at 13.75% for a second straight meeting, hopes of an early rate cut remain in abeyance."
+  },
   {
    "lang": "pt",
    "word": "pujança",
@@ -85,27 +91,21 @@
    "example": "Lula promete fazer deste o seu melhor mandato e devolver pujança à economia, mas o Focus já projeta crescimento de só 0,71% em 2027."
   },
   {
-   "lang": "en",
-   "word": "profligacy",
-   "meaning": "prodigalidade; gasto descontrolado e perdulário de dinheiro ou recursos",
-   "example": "Critics argue that years of fiscal profligacy pushed Brazil's gross debt to 83.7% of GDP, the highest level since 2021."
-  },
-  {
    "lang": "pt",
-   "word": "claudicante",
-   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
-   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+   "word": "periclitante",
+   "meaning": "que está em perigo; instável, ameaçado de ruir",
+   "example": "Com a dívida em 83,7% do PIB e o dólar acima de R$ 5,68, o mercado vê a situação fiscal como periclitante."
   },
   {
    "lang": "en",
-   "word": "retrenchment",
-   "meaning": "contenção ou corte de gastos; retração, redução de atividade",
-   "example": "Household retrenchment and weaker investment pulled Brazil's GDP down 0.4% in the third quarter."
+   "word": "sclerotic",
+   "meaning": "esclerosado; rígido, lento e incapaz de se adaptar ou reagir",
+   "example": "A fourth straight monthly drop in output has revived talk of Brazil's sclerotic manufacturing sector."
   }
  ],
- "vocabDay": 11,
+ "vocabDay": 12,
  "quote": {
-  "text": "A inflação é sempre e em toda parte um fenômeno monetário.",
-  "author": "Milton Friedman, A Contrarrevolução na Teoria Monetária"
+  "text": "Os impostos são o que pagamos por uma sociedade civilizada.",
+  "author": "Oliver Wendell Holmes Jr., voto em Compañía General de Tabacos de Filipinas v. Collector of Internal Revenue"
  }
 }

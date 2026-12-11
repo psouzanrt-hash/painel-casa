@@ -4263,6 +4263,76 @@
    "class": "adj.",
    "meaning": "quiescente; em repouso, inativo ou adormecido por um tempo, mas capaz de voltar a agir",
    "example": "Inflation had been quiescent for years before the supply shock jolted prices upward."
+  },
+  {
+   "lang": "pt",
+   "word": "contemporizar",
+   "class": "v.",
+   "meaning": "transigir, acomodar-se às circunstâncias ou às exigências alheias para evitar conflito ou ganhar tempo",
+   "example": "Para garantir os votos no Senado, o relator preferiu contemporizar e reduziu de 30% para 10% o corte nas emendas parlamentares."
+  },
+  {
+   "lang": "en",
+   "word": "emasculate",
+   "class": "v.",
+   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
+   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
+  },
+  {
+   "lang": "pt",
+   "word": "pervicácia",
+   "class": "s.f.",
+   "meaning": "obstinação, teimosia persistente; apego inflexível a uma opinião ou conduta",
+   "example": "A pervicácia do negociador em não ceder um milímetro acabou por inviabilizar o acordo."
+  },
+  {
+   "lang": "pt",
+   "word": "pródromo",
+   "class": "s.m.",
+   "meaning": "sinal precursor, prenúncio; aquilo que antecede e anuncia um acontecimento (em medicina, sintoma inicial de uma doença)",
+   "example": "A queda seguida do volume de serviços pode ser o pródromo de uma desaceleração mais ampla da economia."
+  },
+  {
+   "lang": "pt",
+   "word": "arrostar",
+   "class": "v.",
+   "meaning": "enfrentar com coragem ou ousadia; encarar de frente um perigo, uma dificuldade ou uma pessoa",
+   "example": "O novo governo terá de arrostar uma oposição barulhenta logo nas primeiras semanas."
+  },
+  {
+   "lang": "pt",
+   "word": "debelar",
+   "class": "v.",
+   "meaning": "vencer, dominar, extinguir; pôr fim a um mal, uma crise, uma revolta ou uma epidemia",
+   "example": "Os bancos centrais costumam subir os juros na tentativa de debelar uma inflação persistente."
+  },
+  {
+   "lang": "en",
+   "word": "recrudescence",
+   "class": "n.",
+   "meaning": "recrudescimento; reaparecimento ou agravamento de algo indesejável depois de um período de calma",
+   "example": "Economists warned of a recrudescence of inflation if energy prices rebounded over the winter."
+  },
+  {
+   "lang": "en",
+   "word": "sedulous",
+   "class": "adj.",
+   "meaning": "diligente, aplicado; que age com cuidado, constância e atenção minuciosa",
+   "example": "Her sedulous attention to detail made her the most trusted auditor in the firm."
+  },
+  {
+   "lang": "en",
+   "word": "vituperative",
+   "class": "adj.",
+   "meaning": "injurioso, ofensivo; marcado por críticas ásperas e linguagem agressiva",
+   "example": "The debate quickly descended into a vituperative exchange of personal attacks."
+  },
+  {
+   "lang": "en",
+   "word": "vitiate",
+   "class": "v.",
+   "meaning": "viciar, invalidar; prejudicar a qualidade ou a validade de algo, tornando-o defeituoso ou sem efeito",
+   "example": "A single undisclosed conflict of interest was enough to vitiate the entire contract."
   }
  ],
  "quotes": [
@@ -4709,6 +4779,18 @@
   {
    "text": "As palavras sem obras são tiro sem bala: atroam, mas não ferem.",
    "author": "Padre Antônio Vieira, Sermão da Sexagésima"
+  },
+  {
+   "text": "Os impostos são o que pagamos por uma sociedade civilizada.",
+   "author": "Oliver Wendell Holmes Jr., voto em Compañía General de Tabacos de Filipinas v. Collector of Internal Revenue"
+  },
+  {
+   "text": "O poder tende a corromper, e o poder absoluto corrompe absolutamente.",
+   "author": "Lord Acton, Carta ao bispo Mandell Creighton"
+  },
+  {
+   "text": "O Estado é a grande ficção através da qual todos se esforçam para viver à custa de todos.",
+   "author": "Frédéric Bastiat, O Estado"
   }
  ]
 }
