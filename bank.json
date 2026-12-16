@@ -4333,6 +4333,76 @@
    "class": "v.",
    "meaning": "viciar, invalidar; prejudicar a qualidade ou a validade de algo, tornando-o defeituoso ou sem efeito",
    "example": "A single undisclosed conflict of interest was enough to vitiate the entire contract."
+  },
+  {
+   "lang": "pt",
+   "word": "impostergável",
+   "class": "adj.",
+   "meaning": "que não se pode adiar; inadiável, que exige solução ou cumprimento imediato",
+   "example": "Por 8 votos a 2, o Supremo tratou como impostergável a data de início da jornada de 42 horas."
+  },
+  {
+   "lang": "en",
+   "word": "forestall",
+   "class": "v.",
+   "meaning": "impedir ou evitar algo agindo com antecedência; antecipar-se a",
+   "example": "Business lobbies failed to forestall Brazil's shorter working week, which took effect after an 8-2 Supreme Court ruling."
+  },
+  {
+   "lang": "pt",
+   "word": "consentâneo",
+   "class": "adj.",
+   "meaning": "adequado, coerente; que está em conformidade com algo",
+   "example": "A decisão é consentânea com os princípios que a empresa sempre defendeu."
+  },
+  {
+   "lang": "pt",
+   "word": "soçobrar",
+   "class": "v.",
+   "meaning": "naufragar, afundar; figuradamente, fracassar ou arruinar-se",
+   "example": "O projeto soçobrou por falta de recursos e de apoio político."
+  },
+  {
+   "lang": "pt",
+   "word": "desídia",
+   "class": "s.f.",
+   "meaning": "negligência, desleixo no cumprimento de um dever ou de uma tarefa",
+   "example": "A desídia na manutenção da ponte custou caro ao município."
+  },
+  {
+   "lang": "pt",
+   "word": "imiscuir-se",
+   "class": "v.",
+   "meaning": "intrometer-se, envolver-se em assunto alheio",
+   "example": "O embaixador evitou imiscuir-se na política interna do país."
+  },
+  {
+   "lang": "en",
+   "word": "obviate",
+   "class": "v.",
+   "meaning": "tornar desnecessário; eliminar de antemão uma necessidade ou dificuldade",
+   "example": "A clear contract obviates the need for lengthy negotiations later."
+  },
+  {
+   "lang": "en",
+   "word": "ossify",
+   "class": "v.",
+   "meaning": "enrijecer, tornar-se inflexível e incapaz de mudar (literalmente, ossificar)",
+   "example": "Without fresh talent, even innovative companies tend to ossify."
+  },
+  {
+   "lang": "en",
+   "word": "abrogate",
+   "class": "v.",
+   "meaning": "revogar, anular formalmente (uma lei, um tratado, um acordo)",
+   "example": "The new government threatened to abrogate the trade treaty."
+  },
+  {
+   "lang": "en",
+   "word": "inure",
+   "class": "v.",
+   "meaning": "habituar alguém a algo desagradável, tornando-o menos sensível (sobretudo em \"be inured to\")",
+   "example": "Years of crises had inured investors to bad news."
   }
  ],
  "quotes": [
@@ -4791,6 +4861,18 @@
   {
    "text": "O Estado é a grande ficção através da qual todos se esforçam para viver à custa de todos.",
    "author": "Frédéric Bastiat, O Estado"
+  },
+  {
+   "text": "Os homens não compreendem quão grande fonte de renda é a parcimônia.",
+   "author": "Cícero, Paradoxos dos Estoicos"
+  },
+  {
+   "text": "Um Estado sem meios de mudar alguma coisa é um Estado sem meios de se conservar.",
+   "author": "Edmund Burke, Reflexões sobre a Revolução na França"
+  },
+  {
+   "text": "A ocasião faz o furto; o ladrão nasce feito.",
+   "author": "Machado de Assis, Esaú e Jacó"
   }
  ]
 }
