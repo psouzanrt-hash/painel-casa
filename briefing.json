@@ -1,111 +1,111 @@
 {
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T05:49:16-03:00",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T05:47:54-03:00",
  "news": [
   {
-   "source": "O Tempo",
-   "title": "STF rejeita adiamento e escala 5x2 começa hoje",
-   "summary": "Por 8 a 2, o Supremo manteve o calendário do fim da escala 6x1. O teto semanal cai de 44 para 42 horas, com dois dias de descanso pagos e sem corte de salário; as 40 horas ficam para dezembro de 2027."
+   "source": "Congresso em Foco",
+   "title": "Senado aprova texto-base do PL das Big Techs",
+   "summary": "Por 39 a 34, os senadores ampliaram os poderes do Cade sobre grandes plataformas digitais. Os pisos de faturamento são de R$ 50 bilhões no mundo e R$ 5 bilhões no Brasil; ainda faltam os destaques."
   },
   {
-   "source": "O Especialista",
-   "title": "Ata do Copom reforça juros altos por mais tempo",
-   "summary": "O Banco Central manteve a Selic em 13,75% e não deu data para novos cortes. A projeção oficial para a inflação é de 5,5% em 2026 e 5,1% em 2027, ambas acima do teto de 4,5% da meta."
+   "source": "Congresso em Foco",
+   "title": "Ajuste fiscal é sancionado sem vetos",
+   "summary": "A lei cria a Cide-Digital de 5% sobre grandes plataformas e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril. LCI, LCA, CRI e CRA passam a pagar 5% de imposto de renda já em janeiro."
   },
   {
-   "source": "O Reporter",
-   "title": "Ibovespa recua 0,66% e dólar fica em R$ 5,77",
-   "summary": "A bolsa fechou aos 162.465 pontos, em dia de ata do Copom e dados de inflação nos EUA. O dólar passou de R$ 5,80 durante o pregão, mas perdeu força e terminou quase estável, a R$ 5,771."
+   "source": "Congresso em Foco",
+   "title": "Maioridade penal fica para 2027",
+   "summary": "Sem acordo entre os líderes, a Câmara não votará neste ano a redução da idade penal para 16 anos nem o projeto que criminaliza a misoginia. Os dois temas passam para a nova legislatura, em fevereiro."
   },
   {
-   "source": "Metrópoles",
-   "title": "Comissão deve votar hoje o Orçamento de 2027",
-   "summary": "O relatório de Eduardo Braga está previsto para esta quarta na Comissão Mista. Os parlamentares estimam ganho de R$ 15,1 bilhões com o pacote fiscal, R$ 6,9 bilhões abaixo da conta da Fazenda."
+   "source": "Agência Brasil",
+   "title": "TSE julga hoje registro de Deltan Dallagnol",
+   "summary": "O tribunal analisa às 10h o recurso contra a candidatura do senador eleito pelo Paraná. Na quarta, Luiz Fux derrubou a decisão de Flávio Dino que suspendia a diplomação, marcada para esta tarde."
   },
   {
-   "source": "Agência Senado",
-   "title": "Senado veta recusa de conta a pessoas expostas politicamente",
-   "summary": "Por 42 a 30, os senadores proibiram bancos de negar conta ou crédito só porque o cliente ocupa cargo público ou tem ligação com quem ocupa. A pena de prisão saiu do texto, que volta à Câmara."
+   "source": "SpaceMoney",
+   "title": "Ibovespa sobe 0,70% e interrompe quedas",
+   "summary": "A bolsa fechou aos 163.610 pontos após quatro pregões negativos, com destaque para construtoras e siderúrgicas. O dólar à vista recuou 0,21%, para R$ 5,768."
   },
   {
-   "source": "O Tempo",
-   "title": "Maioridade penal segue sem data no plenário",
-   "summary": "Hugo Motta disse que vai ouvir os líderes, um a um, antes de pautar a PEC que reduz a idade penal de 18 para 16 anos. A proposta precisa de 308 votos em dois turnos e o recesso se aproxima."
+   "source": "CartaCapital",
+   "title": "Imposto sobre exportação de petróleo é prorrogado",
+   "summary": "O governo manteve por até 60 dias a alíquota de 12%, que acabaria em 31 de dezembro. A decisão cita a tensão no Oriente Médio; o barril do Brent subiu 3,62% na quarta, a US$ 86,18."
+  },
+  {
+   "source": "Gazeta do Povo",
+   "title": "União Europeia e Índia assinam livre comércio",
+   "summary": "O acordo firmado em Bruxelas reúne cerca de 2 bilhões de pessoas e um quarto do PIB mundial. A tarifa indiana sobre carros europeus cairá de até 110% para 10%, dentro de cota; falta o aval do Parlamento Europeu."
   },
   {
    "source": "AFP",
-   "title": "Rússia e Ucrânia iniciam grande troca de prisioneiros",
-   "summary": "Cada lado libertou 500 militares em Belarus, na primeira etapa de um acordo que prevê 1.702 pessoas de cada país. A operação foi mediada pelos EUA e antecede uma trégua de fim de ano."
-  },
-  {
-   "source": "Anadolu",
-   "title": "Petroleiros pegam fogo no Estreito de Ormuz",
-   "summary": "A Marinha da Guarda Revolucionária do Irã afirma que oito navios foram imobilizados após atingir minas. O Catar também relatou que um navio de gás foi atingido por objeto não identificado, sem feridos."
+   "title": "Rússia e Ucrânia trocam mais mil prisioneiros",
+   "summary": "Cada lado libertou 502 militares no segundo dia da maior troca da guerra, em Belarus, com enviados dos EUA presentes. Segundo Washington, o total deve passar de 3.400 até o fim do mês."
   }
  ],
  "insights": [
   {
-   "title": "O que muda com a jornada de 42 horas.",
-   "body": "Sem acordo coletivo, a empresa pode distribuir a semana em cinco dias de até 8h24, sem hora extra por esses 24 minutos. As folgas não precisam ser seguidas, e o governo calcula 36,5 milhões de trabalhadores alcançados."
+   "title": "Banco Central abre as contas às 8h.",
+   "body": "O Relatório de Política Monetária traz as projeções detalhadas de inflação e atividade. Com a Selic em 13,75%, o mercado procura pistas de quando os cortes podem voltar; às 9h há reunião do Conselho Monetário."
   },
   {
-   "title": "Varejo americano sai às 10h30.",
-   "body": "A expectativa é de estabilidade em novembro, após alta de 0,2%. Com o Fed tendo subido os juros para 4% a 4,25% na semana passada, um dado forte tende a fortalecer o dólar."
+   "title": "Europa deve subir os juros hoje.",
+   "body": "O Banco da Inglaterra decide às 9h, com alta esperada de 4% para 4,25%. Às 10h15 é a vez do Banco Central Europeu, cuja taxa de depósito deve ir de 2,50% para 2,75%."
   },
   {
-   "title": "Amanhã o Banco Central detalha suas projeções.",
-   "body": "O Relatório de Política Monetária sai às 8h de quinta e deve explicar melhor o caminho da inflação até 2028. No mesmo dia decidem juros o Banco da Inglaterra e o Banco Central Europeu, com altas esperadas."
+   "title": "Orçamento chega ao dia decisivo.",
+   "body": "O Congresso marcou sessão para o meio-dia com LDO, Orçamento de 2027 e vetos na pauta. O valor final do salário mínimo depende desse desfecho: circulam R$ 1.741 e R$ 1.743."
   },
   {
-   "title": "LDO e Orçamento se acumulam na quinta.",
-   "body": "A sessão do Congresso que votaria a LDO na terça passou para o dia 17, junto com vetos e o Orçamento. A meta de 2027 é um superávit de R$ 73,2 bilhões, com tolerância para entregar metade disso."
+   "title": "Varejo americano: estável só na superfície.",
+   "body": "As vendas ficaram em 0% em novembro por causa da gasolina mais barata. O núcleo, que exclui itens voláteis, subiu 0,7%, sinal de consumo firme que dá menos motivo para o Fed aliviar os juros."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "impostergável",
-   "class": "adj.",
-   "meaning": "que não se pode adiar; inadiável, que exige solução ou cumprimento imediato",
-   "example": "Por 8 votos a 2, o Supremo tratou como impostergável a data de início da jornada de 42 horas."
+   "word": "sobrestar",
+   "class": "v.",
+   "meaning": "suspender ou interromper o andamento de algo; sustar, deixar de prosseguir",
+   "example": "Sem acordo entre os líderes, a Câmara decidiu sobrestar a votação da maioridade penal até a próxima legislatura."
   },
   {
    "lang": "en",
-   "word": "forestall",
+   "word": "stymie",
    "class": "v.",
-   "meaning": "impedir ou evitar algo agindo com antecedência; antecipar-se a",
-   "example": "Business lobbies failed to forestall Brazil's shorter working week, which took effect after an 8-2 Supreme Court ruling."
+   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
+   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
   }
  ],
  "review": [
   {
    "lang": "pt",
-   "word": "contemporizar",
-   "meaning": "transigir, acomodar-se às circunstâncias ou às exigências alheias para evitar conflito ou ganhar tempo",
-   "example": "Para garantir os votos no Senado, o relator preferiu contemporizar e reduziu de 30% para 10% o corte nas emendas parlamentares."
+   "word": "impostergável",
+   "meaning": "que não se pode adiar; inadiável, que exige solução ou cumprimento imediato",
+   "example": "Por 8 votos a 2, o Supremo tratou como impostergável a data de início da jornada de 42 horas."
+  },
+  {
+   "lang": "en",
+   "word": "emasculate",
+   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
+   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
+  },
+  {
+   "lang": "en",
+   "word": "abeyance",
+   "meaning": "suspensão temporária; estado de algo adiado ou interrompido até segunda ordem (sobretudo em \"in abeyance\")",
+   "example": "With the Copom holding the Selic at 13.75% for a second straight meeting, hopes of an early rate cut remain in abeyance."
   },
   {
    "lang": "pt",
-   "word": "comedimento",
-   "meaning": "moderação, contenção; qualidade de quem age ou fala com prudência e sem exageros",
-   "example": "Num comunicado marcado pelo comedimento, o Copom manteve a Selic em 13,75% e evitou sinalizar quando os cortes devem voltar."
-  },
-  {
-   "lang": "en",
-   "word": "exigency",
-   "meaning": "exigência premente; necessidade urgente imposta pelas circunstâncias",
-   "example": "Bowing to the exigencies of a rising debt ratio, Brazil's government unveiled a package meant to save R$100 billion in 2027."
-  },
-  {
-   "lang": "en",
-   "word": "sanguine",
-   "meaning": "otimista e confiante, sobretudo diante de uma situação difícil",
-   "example": "Investors grew more sanguine after the finance minister was named."
+   "word": "parcimônia",
+   "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo",
+   "example": "O novo ministro promete conduzir as contas públicas com parcimônia."
   }
  ],
- "vocabDay": 13,
+ "vocabDay": 14,
  "quote": {
-  "text": "Os homens não compreendem quão grande fonte de renda é a parcimônia.",
-  "author": "Cícero, Paradoxos dos Estoicos"
+  "text": "Se os homens fossem anjos, nenhum governo seria necessário.",
+  "author": "James Madison, O Federalista nº 51"
  }
 }

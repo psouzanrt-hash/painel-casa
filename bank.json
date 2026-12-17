@@ -4403,6 +4403,76 @@
    "class": "v.",
    "meaning": "habituar alguém a algo desagradável, tornando-o menos sensível (sobretudo em \"be inured to\")",
    "example": "Years of crises had inured investors to bad news."
+  },
+  {
+   "lang": "pt",
+   "word": "sobrestar",
+   "class": "v.",
+   "meaning": "suspender ou interromper o andamento de algo; sustar, deixar de prosseguir",
+   "example": "Sem acordo entre os líderes, a Câmara decidiu sobrestar a votação da maioridade penal até a próxima legislatura."
+  },
+  {
+   "lang": "en",
+   "word": "stymie",
+   "class": "v.",
+   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
+   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
+  },
+  {
+   "lang": "pt",
+   "word": "sopesar",
+   "class": "v.",
+   "meaning": "avaliar com cuidado, pesando vantagens e desvantagens; ponderar",
+   "example": "Antes de assinar o contrato, convém sopesar os riscos e os ganhos de cada cláusula."
+  },
+  {
+   "lang": "pt",
+   "word": "infenso",
+   "class": "adj.",
+   "meaning": "contrário, hostil ou avesso a algo",
+   "example": "Infenso a modismos, o gestor manteve a mesma estratégia por vinte anos."
+  },
+  {
+   "lang": "pt",
+   "word": "propugnar",
+   "class": "v.",
+   "meaning": "defender ou lutar com empenho por uma causa ou ideia",
+   "example": "A entidade propugna por regras mais simples para os pequenos negócios."
+  },
+  {
+   "lang": "pt",
+   "word": "cominar",
+   "class": "v.",
+   "meaning": "ameaçar com pena em caso de infração; prescrever punição (diz-se sobretudo de lei ou contrato)",
+   "example": "A lei comina multa diária a quem descumprir o prazo."
+  },
+  {
+   "lang": "en",
+   "word": "excoriate",
+   "class": "v.",
+   "meaning": "criticar com extrema severidade, sobretudo em público",
+   "example": "The report excoriated the board for ignoring repeated warnings."
+  },
+  {
+   "lang": "en",
+   "word": "approbation",
+   "class": "n.",
+   "meaning": "aprovação ou elogio, em geral de caráter formal",
+   "example": "The reform won the approbation of economists across the spectrum."
+  },
+  {
+   "lang": "en",
+   "word": "dissemble",
+   "class": "v.",
+   "meaning": "dissimular; esconder sentimentos, intenções ou fatos sob falsa aparência",
+   "example": "Pressed about the losses, the executive dissembled rather than admit the mistake."
+  },
+  {
+   "lang": "en",
+   "word": "inveigle",
+   "class": "v.",
+   "meaning": "convencer ou conseguir algo com lábia, astúcia ou adulação",
+   "example": "He inveigled his way into the meeting by posing as an adviser."
   }
  ],
  "quotes": [
@@ -4873,6 +4943,18 @@
   {
    "text": "A ocasião faz o furto; o ladrão nasce feito.",
    "author": "Machado de Assis, Esaú e Jacó"
+  },
+  {
+   "text": "Se os homens fossem anjos, nenhum governo seria necessário.",
+   "author": "James Madison, O Federalista nº 51"
+  },
+  {
+   "text": "A hipocrisia é uma homenagem que o vício presta à virtude.",
+   "author": "François de La Rochefoucauld, Máximas"
+  },
+  {
+   "text": "Se queremos que tudo continue como está, é preciso que tudo mude.",
+   "author": "Giuseppe Tomasi di Lampedusa, O Leopardo"
   }
  ]
 }
