@@ -1,111 +1,111 @@
 {
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T05:47:54-03:00",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T06:05:00-03:00",
  "news": [
   {
-   "source": "Congresso em Foco",
-   "title": "Senado aprova texto-base do PL das Big Techs",
-   "summary": "Por 39 a 34, os senadores ampliaram os poderes do Cade sobre grandes plataformas digitais. Os pisos de faturamento são de R$ 50 bilhões no mundo e R$ 5 bilhões no Brasil; ainda faltam os destaques."
+   "source": "Agência Senado",
+   "title": "Congresso aprova Orçamento de 2027",
+   "summary": "A peça prevê R$ 7,5 trilhões em despesas e um superávit primário projetado de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões fixada na LDO. O texto vai à sanção; o salário mínimo final, entre R$ 1.741 e R$ 1.743, sai por decreto."
   },
   {
-   "source": "Congresso em Foco",
-   "title": "Ajuste fiscal é sancionado sem vetos",
-   "summary": "A lei cria a Cide-Digital de 5% sobre grandes plataformas e eleva a CSLL dos bancos de 20% para 25%, ambas a partir de abril. LCI, LCA, CRI e CRA passam a pagar 5% de imposto de renda já em janeiro."
-  },
-  {
-   "source": "Congresso em Foco",
-   "title": "Maioridade penal fica para 2027",
-   "summary": "Sem acordo entre os líderes, a Câmara não votará neste ano a redução da idade penal para 16 anos nem o projeto que criminaliza a misoginia. Os dois temas passam para a nova legislatura, em fevereiro."
+   "source": "O Tempo",
+   "title": "Emendas batem recorde desde 2014",
+   "summary": "Somadas as verbas incorporadas aos ministérios, as emendas parlamentares chegam a R$ 68,7 bilhões em 2027. O corte de 10% foi empurrado para o ano que vem, e o Congresso derrubou total ou parcialmente 19 vetos do presidente, mantendo outros 23."
   },
   {
    "source": "Agência Brasil",
-   "title": "TSE julga hoje registro de Deltan Dallagnol",
-   "summary": "O tribunal analisa às 10h o recurso contra a candidatura do senador eleito pelo Paraná. Na quarta, Luiz Fux derrubou a decisão de Flávio Dino que suspendia a diplomação, marcada para esta tarde."
+   "title": "TSE tem maioria contra registro de Dallagnol",
+   "summary": "Quatro dos sete ministros votaram por negar a candidatura do senador eleito pelo Paraná, mas André Mendonça pediu vista e o julgamento ficou suspenso. À noite, Luiz Fux mandou restabelecer a validade da diplomação."
   },
   {
    "source": "SpaceMoney",
-   "title": "Ibovespa sobe 0,70% e interrompe quedas",
-   "summary": "A bolsa fechou aos 163.610 pontos após quatro pregões negativos, com destaque para construtoras e siderúrgicas. O dólar à vista recuou 0,21%, para R$ 5,768."
+   "title": "Ibovespa volta aos 165 mil pontos",
+   "summary": "A bolsa subiu 0,87%, para 165.026 pontos, puxada por construtoras do Minha Casa Minha Vida e pela Petrobras. O dólar caiu 1,59%, a R$ 5,670, num dia em que a Nasdaq saltou 4,14% com a disparada da Nvidia."
   },
   {
-   "source": "CartaCapital",
-   "title": "Imposto sobre exportação de petróleo é prorrogado",
-   "summary": "O governo manteve por até 60 dias a alíquota de 12%, que acabaria em 31 de dezembro. A decisão cita a tensão no Oriente Médio; o barril do Brent subiu 3,62% na quarta, a US$ 86,18."
+   "source": "g1",
+   "title": "BC reduz projeção de crescimento para 2026",
+   "summary": "O novo Relatório de Política Monetária baixou a estimativa do PIB deste ano de 1,8% para 1,7%. Galípolo disse que equilibrar as contas públicas é muito difícil, mas viu melhora na percepção do mercado após os pacotes fiscais."
   },
   {
-   "source": "Gazeta do Povo",
-   "title": "União Europeia e Índia assinam livre comércio",
-   "summary": "O acordo firmado em Bruxelas reúne cerca de 2 bilhões de pessoas e um quarto do PIB mundial. A tarifa indiana sobre carros europeus cairá de até 110% para 10%, dentro de cota; falta o aval do Parlamento Europeu."
+   "source": "EFE",
+   "title": "BCE sobe juros pela terceira vez no ano",
+   "summary": "A taxa de depósito foi de 2,50% para 2,75%, com efeito a partir de 23 de dezembro. O banco elevou a projeção de inflação de 2027 de 2,5% para 3,1%."
   },
   {
-   "source": "AFP",
-   "title": "Rússia e Ucrânia trocam mais mil prisioneiros",
-   "summary": "Cada lado libertou 502 militares no segundo dia da maior troca da guerra, em Belarus, com enviados dos EUA presentes. Segundo Washington, o total deve passar de 3.400 até o fim do mês."
+   "source": "EFE",
+   "title": "Banco da Inglaterra segura juros por um voto",
+   "summary": "O comitê manteve a taxa em 4% por 5 votos a 4, com o presidente Andrew Bailey entre os que preferiram esperar. O banco avisou que uma alta é possível já em fevereiro."
+  },
+  {
+   "source": "g1",
+   "title": "Petróleo sobe com estoques e ataques no Golfo",
+   "summary": "O Brent avançou cerca de 3,7%, para perto de US$ 89,35, depois de uma queda inesperada dos estoques americanos e de novos ataques a petroleiros no Golfo Pérsico. O WTI subiu quase 2,9%."
   }
  ],
  "insights": [
   {
-   "title": "Banco Central abre as contas às 8h.",
-   "body": "O Relatório de Política Monetária traz as projeções detalhadas de inflação e atividade. Com a Selic em 13,75%, o mercado procura pistas de quando os cortes podem voltar; às 9h há reunião do Conselho Monetário."
+   "title": "Orçamento entra na fase de sanção.",
+   "body": "O presidente tem 15 dias úteis para sancionar ou vetar a lei. O valor exato do salário mínimo de 2027 será fixado por decreto, com base na inflação final do ano."
   },
   {
-   "title": "Europa deve subir os juros hoje.",
-   "body": "O Banco da Inglaterra decide às 9h, com alta esperada de 4% para 4,25%. Às 10h15 é a vez do Banco Central Europeu, cuja taxa de depósito deve ir de 2,50% para 2,75%."
+   "title": "Europa segue caminhos opostos.",
+   "body": "O BCE apertou e a Inglaterra parou, mas por um voto e com alta sinalizada para fevereiro. Juros mais altos lá fora tendem a encarecer o crédito global e a disputar capital com emergentes."
   },
   {
-   "title": "Orçamento chega ao dia decisivo.",
-   "body": "O Congresso marcou sessão para o meio-dia com LDO, Orçamento de 2027 e vetos na pauta. O valor final do salário mínimo depende desse desfecho: circulam R$ 1.741 e R$ 1.743."
+   "title": "Dólar e bolsa fecham a semana hoje.",
+   "body": "Até quinta, o dólar acumulava alta de 0,46% na semana e o Ibovespa, queda de 0,95%. No ano, a bolsa sobe só 1,54%, enquanto o dólar avança 5,24%."
   },
   {
-   "title": "Varejo americano: estável só na superfície.",
-   "body": "As vendas ficaram em 0% em novembro por causa da gasolina mais barata. O núcleo, que exclui itens voláteis, subiu 0,7%, sinal de consumo firme que dá menos motivo para o Fed aliviar os juros."
+   "title": "Petróleo caro é faca de dois gumes.",
+   "body": "Com o Brent perto de US$ 89, ações de petroleiras ganham, mas o combustível pressiona a inflação. O imposto de 12% sobre a exportação de óleo cru foi prorrogado por até 60 dias."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "sobrestar",
+   "word": "prodigalidade",
+   "class": "s.f.",
+   "meaning": "gasto excessivo e desregrado; liberalidade exagerada com dinheiro ou recursos, esbanjamento",
+   "example": "Para os críticos, o Orçamento de 2027 pecou pela prodigalidade ao reservar às emendas parlamentares o maior volume desde 2014."
+  },
+  {
+   "lang": "en",
+   "word": "retrench",
    "class": "v.",
+   "meaning": "reduzir despesas, cortar gastos; enxugar-se diante de dificuldades financeiras",
+   "example": "Rather than retrench, Brazilian lawmakers pushed earmarks to a record and put off a 10% cut until 2027."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
+   "word": "sobrestar",
    "meaning": "suspender ou interromper o andamento de algo; sustar, deixar de prosseguir",
    "example": "Sem acordo entre os líderes, a Câmara decidiu sobrestar a votação da maioridade penal até a próxima legislatura."
   },
   {
    "lang": "en",
    "word": "stymie",
-   "class": "v.",
    "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
    "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
-  }
- ],
- "review": [
+  },
   {
    "lang": "pt",
-   "word": "impostergável",
-   "meaning": "que não se pode adiar; inadiável, que exige solução ou cumprimento imediato",
-   "example": "Por 8 votos a 2, o Supremo tratou como impostergável a data de início da jornada de 42 horas."
+   "word": "contemporizar",
+   "meaning": "transigir, acomodar-se às circunstâncias ou às exigências alheias para evitar conflito ou ganhar tempo",
+   "example": "Para garantir os votos no Senado, o relator preferiu contemporizar e reduziu de 30% para 10% o corte nas emendas parlamentares."
   },
   {
    "lang": "en",
    "word": "emasculate",
    "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
    "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
-  },
-  {
-   "lang": "en",
-   "word": "abeyance",
-   "meaning": "suspensão temporária; estado de algo adiado ou interrompido até segunda ordem (sobretudo em \"in abeyance\")",
-   "example": "With the Copom holding the Selic at 13.75% for a second straight meeting, hopes of an early rate cut remain in abeyance."
-  },
-  {
-   "lang": "pt",
-   "word": "parcimônia",
-   "meaning": "moderação, comedimento — sobretudo no gasto ou no uso de algo",
-   "example": "O novo ministro promete conduzir as contas públicas com parcimônia."
   }
  ],
- "vocabDay": 14,
+ "vocabDay": 15,
  "quote": {
-  "text": "Se os homens fossem anjos, nenhum governo seria necessário.",
-  "author": "James Madison, O Federalista nº 51"
+  "text": "Uma dívida nacional, se não for excessiva, será para nós uma bênção nacional.",
+  "author": "Alexander Hamilton, Carta a Robert Morris"
  }
 }

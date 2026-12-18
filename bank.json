@@ -4473,6 +4473,76 @@
    "class": "v.",
    "meaning": "convencer ou conseguir algo com lábia, astúcia ou adulação",
    "example": "He inveigled his way into the meeting by posing as an adviser."
+  },
+  {
+   "lang": "pt",
+   "word": "prodigalidade",
+   "class": "s.f.",
+   "meaning": "gasto excessivo e desregrado; liberalidade exagerada com dinheiro ou recursos, esbanjamento",
+   "example": "Para os críticos, o Orçamento de 2027 pecou pela prodigalidade ao reservar às emendas parlamentares o maior volume desde 2014."
+  },
+  {
+   "lang": "en",
+   "word": "retrench",
+   "class": "v.",
+   "meaning": "reduzir despesas, cortar gastos; enxugar-se diante de dificuldades financeiras",
+   "example": "Rather than retrench, Brazilian lawmakers pushed earmarks to a record and put off a 10% cut until 2027."
+  },
+  {
+   "lang": "pt",
+   "word": "celeuma",
+   "class": "s.f.",
+   "meaning": "discussão acalorada, polêmica ruidosa; alvoroço em torno de um assunto",
+   "example": "A decisão de última hora causou celeuma entre os ministros do tribunal."
+  },
+  {
+   "lang": "pt",
+   "word": "excrescência",
+   "class": "s.f.",
+   "meaning": "aquilo que é supérfluo, que sobra ou destoa do conjunto; em sentido próprio, saliência anormal num tecido",
+   "example": "O relator classificou como excrescência o artigo incluído no projeto sem nenhuma relação com o tema."
+  },
+  {
+   "lang": "pt",
+   "word": "obstar",
+   "class": "v.",
+   "meaning": "impedir, opor obstáculo a; ser contrário a que algo aconteça",
+   "example": "Nada obsta a que o contrato seja revisto no início do próximo ano."
+  },
+  {
+   "lang": "pt",
+   "word": "iníquo",
+   "class": "adj.",
+   "meaning": "contrário à equidade; profundamente injusto ou perverso",
+   "example": "Os economistas consideraram iníquo um sistema tributário que pesa mais sobre quem ganha menos."
+  },
+  {
+   "lang": "en",
+   "word": "gainsay",
+   "class": "v.",
+   "meaning": "negar, contestar ou contradizer (usado sobretudo em frases negativas: \"there is no gainsaying\")",
+   "example": "There is no gainsaying the scale of the fiscal challenge facing the next government."
+  },
+  {
+   "lang": "en",
+   "word": "otiose",
+   "class": "adj.",
+   "meaning": "inútil, supérfluo; que não serve a nenhum propósito prático",
+   "example": "Once the court had ruled, the rest of the committee's debate became otiose."
+  },
+  {
+   "lang": "en",
+   "word": "invidious",
+   "class": "adj.",
+   "meaning": "odioso ou injusto; que provoca ressentimento ou coloca alguém em posição desconfortável",
+   "example": "It would be invidious to single out one member of the team for a failure the whole group shared."
+  },
+  {
+   "lang": "en",
+   "word": "portend",
+   "class": "v.",
+   "meaning": "pressagiar, prenunciar (em geral algo ruim); ser sinal de",
+   "example": "Economists warned that the sudden drop in factory orders could portend a broader slowdown."
   }
  ],
  "quotes": [
@@ -4955,6 +5025,18 @@
   {
    "text": "Se queremos que tudo continue como está, é preciso que tudo mude.",
    "author": "Giuseppe Tomasi di Lampedusa, O Leopardo"
+  },
+  {
+   "text": "Uma dívida nacional, se não for excessiva, será para nós uma bênção nacional.",
+   "author": "Alexander Hamilton, Carta a Robert Morris"
+  },
+  {
+   "text": "As ideias dos economistas e dos filósofos políticos, estejam certas ou erradas, são mais poderosas do que geralmente se pensa. Na verdade, o mundo é governado por pouco mais do que isso.",
+   "author": "John Maynard Keynes, Teoria Geral"
+  },
+  {
+   "text": "Há algo de podre no reino da Dinamarca.",
+   "author": "William Shakespeare, Hamlet"
   }
  ]
 }
