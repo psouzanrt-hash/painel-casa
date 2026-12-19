@@ -1,111 +1,111 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T06:05:00-03:00",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T05:43:29-03:00",
  "news": [
   {
-   "source": "Agência Senado",
-   "title": "Congresso aprova Orçamento de 2027",
-   "summary": "A peça prevê R$ 7,5 trilhões em despesas e um superávit primário projetado de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões fixada na LDO. O texto vai à sanção; o salário mínimo final, entre R$ 1.741 e R$ 1.743, sai por decreto."
-  },
-  {
-   "source": "O Tempo",
-   "title": "Emendas batem recorde desde 2014",
-   "summary": "Somadas as verbas incorporadas aos ministérios, as emendas parlamentares chegam a R$ 68,7 bilhões em 2027. O corte de 10% foi empurrado para o ano que vem, e o Congresso derrubou total ou parcialmente 19 vetos do presidente, mantendo outros 23."
-  },
-  {
    "source": "Agência Brasil",
-   "title": "TSE tem maioria contra registro de Dallagnol",
-   "summary": "Quatro dos sete ministros votaram por negar a candidatura do senador eleito pelo Paraná, mas André Mendonça pediu vista e o julgamento ficou suspenso. À noite, Luiz Fux mandou restabelecer a validade da diplomação."
+   "title": "Fux homologa acordo para salvar o BRB",
+   "summary": "A Caixa emprestará R$ 3 bilhões ao banco do DF, em dez anos, e uma estatal distrital assumirá cerca de R$ 24 bilhões em depósitos judiciais e precatórios. O BRB segue público, mas o plano ainda depende da adesão de cinco tribunais estaduais."
+  },
+  {
+   "source": "g1",
+   "title": "Dólar cai e Ibovespa fica estável",
+   "summary": "A moeda americana recuou 0,32%, a R$ 5,659, e acumulou baixa de 1,59% na semana, mesmo com o dólar forte lá fora. A bolsa subiu 0,02%, a 165.061 pontos, mas cai 7,47% em dezembro."
+  },
+  {
+   "source": "g1",
+   "title": "Rombo externo cresce em novembro",
+   "summary": "As contas externas tiveram déficit de US$ 4,4 bilhões no mês, acima dos US$ 3,4 bilhões de um ano antes, segundo o Banco Central. O investimento direto no país somou US$ 11,3 bilhões e seguiu cobrindo o saldo negativo."
+  },
+  {
+   "source": "Times Brasil",
+   "title": "Caso Dallagnol expõe racha no STF",
+   "summary": "Decisões individuais conflitantes de Flávio Dino e Luiz Fux sobre a diplomação do senador eleito acirraram o clima na Corte. Edson Fachin pediu o fim da disputa de liminares e que o TSE julgue logo o registro da candidatura."
+  },
+  {
+   "source": "O Repórter",
+   "title": "Petróleo sobe 6% na semana e ajuda Petrobras",
+   "summary": "O Brent fechou perto de US$ 90 o barril, ainda sob efeito dos ataques a petroleiros no Golfo. As ações preferenciais da Petrobras subiram cerca de 1,4% na sexta."
   },
   {
    "source": "SpaceMoney",
-   "title": "Ibovespa volta aos 165 mil pontos",
-   "summary": "A bolsa subiu 0,87%, para 165.026 pontos, puxada por construtoras do Minha Casa Minha Vida e pela Petrobras. O dólar caiu 1,59%, a R$ 5,670, num dia em que a Nasdaq saltou 4,14% com a disparada da Nvidia."
+   "title": "Nasdaq sobe quase 2% em dia de vencimento recorde",
+   "summary": "Em Nova York, a Nasdaq avançou 1,92%, o S&P 500, 1,46%, e o Dow Jones, 1,23%, no terceiro pregão seguido de alta. Venceram cerca de US$ 7,6 trilhões em opções; Micron e Nike caíram mais de 6% após balanços."
   },
   {
    "source": "g1",
-   "title": "BC reduz projeção de crescimento para 2026",
-   "summary": "O novo Relatório de Política Monetária baixou a estimativa do PIB deste ano de 1,8% para 1,7%. Galípolo disse que equilibrar as contas públicas é muito difícil, mas viu melhora na percepção do mercado após os pacotes fiscais."
+   "title": "Japão eleva juros ao maior nível em 31 anos",
+   "summary": "O Banco do Japão subiu a taxa básica para 1,5%, como o mercado esperava. Com o BCE subindo e a Inglaterra perto disso, o ciclo de aperto nas economias ricas ganha força."
   },
   {
-   "source": "EFE",
-   "title": "BCE sobe juros pela terceira vez no ano",
-   "summary": "A taxa de depósito foi de 2,50% para 2,75%, com efeito a partir de 23 de dezembro. O banco elevou a projeção de inflação de 2027 de 2,5% para 3,1%."
-  },
-  {
-   "source": "EFE",
-   "title": "Banco da Inglaterra segura juros por um voto",
-   "summary": "O comitê manteve a taxa em 4% por 5 votos a 4, com o presidente Andrew Bailey entre os que preferiram esperar. O banco avisou que uma alta é possível já em fevereiro."
-  },
-  {
-   "source": "g1",
-   "title": "Petróleo sobe com estoques e ataques no Golfo",
-   "summary": "O Brent avançou cerca de 3,7%, para perto de US$ 89,35, depois de uma queda inesperada dos estoques americanos e de novos ataques a petroleiros no Golfo Pérsico. O WTI subiu quase 2,9%."
+   "source": "O Repórter",
+   "title": "Confiança do consumidor americano melhora",
+   "summary": "O índice da Universidade de Michigan subiu de 51,5 para 56,4 em dezembro, acima do previsto. A expectativa de inflação para 12 meses recuou de 3,7% para 3,5%."
   }
  ],
  "insights": [
   {
-   "title": "Orçamento entra na fase de sanção.",
-   "body": "O presidente tem 15 dias úteis para sancionar ou vetar a lei. O valor exato do salário mínimo de 2027 será fixado por decreto, com base na inflação final do ano."
+   "title": "Real forte contra a maré.",
+   "body": "O dólar caiu 1,59% na semana no Brasil enquanto se valorizava contra outras moedas. A votação do Orçamento e da LDO de 2027 esteve no radar dos investidores."
   },
   {
-   "title": "Europa segue caminhos opostos.",
-   "body": "O BCE apertou e a Inglaterra parou, mas por um voto e com alta sinalizada para fevereiro. Juros mais altos lá fora tendem a encarecer o crédito global e a disputar capital com emergentes."
+   "title": "Dezembro pesado para a bolsa.",
+   "body": "Mesmo com o leve ganho de sexta, o Ibovespa acumula queda de 7,47% no mês e sobe só 2,42% no ano. A última quinzena tende a ter giro fraco por causa das festas."
   },
   {
-   "title": "Dólar e bolsa fecham a semana hoje.",
-   "body": "Até quinta, o dólar acumulava alta de 0,46% na semana e o Ibovespa, queda de 0,95%. No ano, a bolsa sobe só 1,54%, enquanto o dólar avança 5,24%."
+   "title": "Juros sobem no mundo rico.",
+   "body": "Japão e zona do euro elevaram as taxas nesta semana e a Inglaterra ficou a um voto disso. Capital mais caro lá fora costuma reduzir o apetite por ativos de emergentes."
   },
   {
-   "title": "Petróleo caro é faca de dois gumes.",
-   "body": "Com o Brent perto de US$ 89, ações de petroleiras ganham, mas o combustível pressiona a inflação. O imposto de 12% sobre a exportação de óleo cru foi prorrogado por até 60 dias."
+   "title": "Semana curta pela frente.",
+   "body": "Com o Natal na quinta, a B3 não terá pregão nos dias 24 e 25. Liquidez menor costuma amplificar oscilações de preços."
   }
  ],
  "words": [
   {
    "lang": "pt",
+   "word": "soerguer",
+   "class": "v.",
+   "meaning": "reerguer, levantar de novo; recuperar algo ou alguém que estava em decadência ou em crise",
+   "example": "Com o empréstimo de R$ 3 bilhões da Caixa, o governo do Distrito Federal tenta soerguer o BRB sem precisar federalizá-lo."
+  },
+  {
+   "lang": "en",
+   "word": "beleaguered",
+   "class": "adj.",
+   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
+   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
    "word": "prodigalidade",
-   "class": "s.f.",
    "meaning": "gasto excessivo e desregrado; liberalidade exagerada com dinheiro ou recursos, esbanjamento",
    "example": "Para os críticos, o Orçamento de 2027 pecou pela prodigalidade ao reservar às emendas parlamentares o maior volume desde 2014."
   },
   {
    "lang": "en",
    "word": "retrench",
-   "class": "v.",
    "meaning": "reduzir despesas, cortar gastos; enxugar-se diante de dificuldades financeiras",
    "example": "Rather than retrench, Brazilian lawmakers pushed earmarks to a record and put off a 10% cut until 2027."
-  }
- ],
- "review": [
-  {
-   "lang": "pt",
-   "word": "sobrestar",
-   "meaning": "suspender ou interromper o andamento de algo; sustar, deixar de prosseguir",
-   "example": "Sem acordo entre os líderes, a Câmara decidiu sobrestar a votação da maioridade penal até a próxima legislatura."
-  },
-  {
-   "lang": "en",
-   "word": "stymie",
-   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
-   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
   },
   {
    "lang": "pt",
-   "word": "contemporizar",
-   "meaning": "transigir, acomodar-se às circunstâncias ou às exigências alheias para evitar conflito ou ganhar tempo",
-   "example": "Para garantir os votos no Senado, o relator preferiu contemporizar e reduziu de 30% para 10% o corte nas emendas parlamentares."
+   "word": "impostergável",
+   "meaning": "que não se pode adiar; inadiável, que exige solução ou cumprimento imediato",
+   "example": "Por 8 votos a 2, o Supremo tratou como impostergável a data de início da jornada de 42 horas."
   },
   {
    "lang": "en",
-   "word": "emasculate",
-   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
-   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
+   "word": "forestall",
+   "meaning": "impedir ou evitar algo agindo com antecedência; antecipar-se a",
+   "example": "Business lobbies failed to forestall Brazil's shorter working week, which took effect after an 8-2 Supreme Court ruling."
   }
  ],
- "vocabDay": 15,
+ "vocabDay": 16,
  "quote": {
-  "text": "Uma dívida nacional, se não for excessiva, será para nós uma bênção nacional.",
-  "author": "Alexander Hamilton, Carta a Robert Morris"
+  "text": "Todo banqueiro sabe que, se precisa provar que merece crédito, por melhores que sejam seus argumentos, na verdade seu crédito já se foi.",
+  "author": "Walter Bagehot, Lombard Street"
  }
 }

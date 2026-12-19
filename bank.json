@@ -4543,6 +4543,76 @@
    "class": "v.",
    "meaning": "pressagiar, prenunciar (em geral algo ruim); ser sinal de",
    "example": "Economists warned that the sudden drop in factory orders could portend a broader slowdown."
+  },
+  {
+   "lang": "pt",
+   "word": "soerguer",
+   "class": "v.",
+   "meaning": "reerguer, levantar de novo; recuperar algo ou alguém que estava em decadência ou em crise",
+   "example": "Com o empréstimo de R$ 3 bilhões da Caixa, o governo do Distrito Federal tenta soerguer o BRB sem precisar federalizá-lo."
+  },
+  {
+   "lang": "en",
+   "word": "beleaguered",
+   "class": "adj.",
+   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
+   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
+  },
+  {
+   "lang": "pt",
+   "word": "conspurcar",
+   "class": "v.",
+   "meaning": "sujar, manchar; corromper moralmente a reputação, a honra ou a pureza de algo",
+   "example": "O escândalo acabou por conspurcar a imagem de uma instituição que levara décadas para construir credibilidade."
+  },
+  {
+   "lang": "pt",
+   "word": "acerbo",
+   "class": "adj.",
+   "meaning": "áspero, amargo; duro e severo no trato ou na crítica",
+   "example": "O relatório fez críticas acerbas à gestão, apontando falhas que vinham sendo ignoradas havia anos."
+  },
+  {
+   "lang": "pt",
+   "word": "proscrever",
+   "class": "v.",
+   "meaning": "proibir formalmente, banir; condenar ao desuso ou ao exílio",
+   "example": "A nova norma veio proscrever práticas contábeis que mascaravam o tamanho real das dívidas."
+  },
+  {
+   "lang": "pt",
+   "word": "invectiva",
+   "class": "s.f.",
+   "meaning": "discurso ou escrito violento e agressivo contra alguém ou algo; ataque verbal",
+   "example": "O discurso do senador foi uma longa invectiva contra a política econômica do governo."
+  },
+  {
+   "lang": "en",
+   "word": "inveigh",
+   "class": "v.",
+   "meaning": "protestar ou criticar com veemência; investir verbalmente contra (usa-se com against)",
+   "example": "For years the columnist would inveigh against tax loopholes that, in his view, only the wealthy could exploit."
+  },
+  {
+   "lang": "en",
+   "word": "obloquy",
+   "class": "s.",
+   "meaning": "censura pública intensa, difamação; o descrédito e a vergonha que dela resultam",
+   "example": "After the fraud came to light, the once-celebrated founder faced years of public obloquy."
+  },
+  {
+   "lang": "en",
+   "word": "vertiginous",
+   "class": "adj.",
+   "meaning": "vertiginoso; extremamente alto, íngreme ou rápido, a ponto de causar vertigem",
+   "example": "The stock's vertiginous rise left even seasoned analysts wondering how long it could last."
+  },
+  {
+   "lang": "en",
+   "word": "redoubtable",
+   "class": "adj.",
+   "meaning": "temível, formidável; digno de respeito por sua força ou competência",
+   "example": "The negotiator had a redoubtable reputation, and few rivals expected to outmaneuver her."
   }
  ],
  "quotes": [
@@ -5037,6 +5107,18 @@
   {
    "text": "Há algo de podre no reino da Dinamarca.",
    "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "Todo banqueiro sabe que, se precisa provar que merece crédito, por melhores que sejam seus argumentos, na verdade seu crédito já se foi.",
+   "author": "Walter Bagehot, Lombard Street"
+  },
+  {
+   "text": "Uma coerência tola é o fantasma das mentes pequenas.",
+   "author": "Ralph Waldo Emerson, Autoconfiança"
+  },
+  {
+   "text": "No meio do caminho tinha uma pedra.",
+   "author": "Carlos Drummond de Andrade, No Meio do Caminho"
   }
  ]
 }
