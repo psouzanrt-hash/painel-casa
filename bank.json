@@ -4613,6 +4613,76 @@
    "class": "adj.",
    "meaning": "temível, formidável; digno de respeito por sua força ou competência",
    "example": "The negotiator had a redoubtable reputation, and few rivals expected to outmaneuver her."
+  },
+  {
+   "lang": "pt",
+   "word": "malbaratar",
+   "class": "v.",
+   "meaning": "desperdiçar, gastar mal; empregar recursos sem critério ou vendê-los por preço muito abaixo do que valem",
+   "example": "Para analistas, o Congresso malbaratou o esforço fiscal ao aprovar renúncias e emendas recordes no apagar das luzes do ano."
+  },
+  {
+   "lang": "en",
+   "word": "eviscerate",
+   "class": "v.",
+   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
+   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
+  },
+  {
+   "lang": "pt",
+   "word": "ignominioso",
+   "class": "adj.",
+   "meaning": "que causa desonra ou vergonha pública; infame, vergonhoso",
+   "example": "O time sofreu uma derrota ignominiosa diante da própria torcida e o técnico deixou o cargo no dia seguinte."
+  },
+  {
+   "lang": "pt",
+   "word": "perfídia",
+   "class": "s.f.",
+   "meaning": "traição deliberada da confiança alheia; deslealdade, falsidade",
+   "example": "O romance narra a perfídia de um sócio que desviou os recursos da empresa enquanto jurava fidelidade ao fundador."
+  },
+  {
+   "lang": "pt",
+   "word": "tibieza",
+   "class": "s.f.",
+   "meaning": "falta de firmeza, de energia ou de entusiasmo; frouxidão, indecisão",
+   "example": "A tibieza do governo diante da crise deu espaço para que a oposição ditasse a agenda do Congresso."
+  },
+  {
+   "lang": "pt",
+   "word": "verberar",
+   "class": "v.",
+   "meaning": "censurar com veemência, repreender duramente; fustigar com palavras",
+   "example": "Em artigo contundente, o jurista verberou a prática de decidir questões de Estado por meio de liminares individuais."
+  },
+  {
+   "lang": "en",
+   "word": "callow",
+   "class": "adj.",
+   "meaning": "inexperiente e imaturo; ingênuo por falta de vivência",
+   "example": "The callow founder learned the hard way that a brilliant product is not the same as a viable business."
+  },
+  {
+   "lang": "en",
+   "word": "sophistry",
+   "class": "n.",
+   "meaning": "sofisma; argumentação aparentemente lógica, mas enganosa, usada para iludir",
+   "example": "The minister dismissed the critique as sophistry, yet offered no numbers of his own."
+  },
+  {
+   "lang": "en",
+   "word": "fulsome",
+   "class": "adj.",
+   "meaning": "exagerado, excessivo (sobretudo elogios), a ponto de soar insincero; também, generoso e abundante",
+   "example": "The CEO's fulsome praise for the regulator struck many analysts as an attempt to curry favour before the ruling."
+  },
+  {
+   "lang": "en",
+   "word": "abstemious",
+   "class": "adj.",
+   "meaning": "comedido, moderado no consumo de comida, bebida ou prazeres; sóbrio",
+   "example": "Known for his abstemious habits, the old banker drank a single glass of wine at the year-end party."
   }
  ],
  "quotes": [
@@ -5119,6 +5189,18 @@
   {
    "text": "No meio do caminho tinha uma pedra.",
    "author": "Carlos Drummond de Andrade, No Meio do Caminho"
+  },
+  {
+   "text": "O que é prudência na conduta de cada família dificilmente será insensatez na de um grande reino.",
+   "author": "Adam Smith, A Riqueza das Nações"
+  },
+  {
+   "text": "O mais importante e bonito, do mundo, é isto: que as pessoas não estão sempre iguais, ainda não foram terminadas, mas que elas vão sempre mudando.",
+   "author": "João Guimarães Rosa, Grande Sertão: Veredas"
+  },
+  {
+   "text": "Liberdade, essa palavra que o sonho humano alimenta, que não há ninguém que explique, e ninguém que não entenda.",
+   "author": "Cecília Meireles, Romanceiro da Inconfidência"
   }
  ]
 }
