@@ -1,111 +1,111 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T05:42:06-03:00",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T05:42:55-03:00",
  "news": [
   {
-   "source": "Folha",
-   "title": "Benesses do Congresso pesam nas contas",
-   "summary": "Renúncias fiscais, emendas parlamentares em nível recorde e reajustes salariais aprovados no fim do ano pioraram as expectativas para as contas públicas. Segundo a IFI, do Senado, o pacote fiscal deve render metade do que o governo calculava."
+   "source": "GP1",
+   "title": "Lula confirma mais quatro ministros",
+   "summary": "Esther Dweck (Planejamento), Luiz Marinho (Trabalho) e Margareth Menezes (Cultura) continuam no governo, e o diplomata Audo Faleiro assume o Itamaraty no lugar de Mauro Vieira. O presidente adiou a definição da Educação e promete fechar a equipe ainda nesta semana."
   },
   {
-   "source": "InfoMoney",
-   "title": "BC vai limitar dinheiro recebido à noite",
-   "summary": "A partir de 1º de março de 2027, pessoas físicas só poderão movimentar até R$ 7 mil do que receberem entre 20h e 6h, em fins de semana e feriados; para empresas, o teto será R$ 30 mil. O excedente fica liberado às 6h do dia útil seguinte, numa medida contra golpes."
+   "source": "Bora Investir",
+   "title": "Arrecadação bate recorde em novembro",
+   "summary": "A Receita Federal arrecadou R$ 253,9 bilhões no mês, alta real de 6,84% sobre novembro de 2025 e o melhor resultado para o período. Com o INPC em 4,89% em 12 meses, o salário mínimo de 2027 é projetado em R$ 1.743."
   },
   {
-   "source": "Metrópoles",
-   "title": "Lula fará live neste domingo",
-   "summary": "O presidente participa às 11h de uma transmissão com o deputado André Janones, e aliados esperam o anúncio de novos ministros para o mandato que começa em janeiro. Até agora, só quatro nomes foram confirmados, entre eles Márcio Elias Rosa na Defesa."
+   "source": "Times Brasil",
+   "title": "Tesouro amplia emissões no exterior",
+   "summary": "O novo Plano Anual de Financiamento alonga a dívida pública e prevê títulos lá fora, inclusive em yuan, o que ajudou a derrubar os juros futuros. O Ibovespa fechou a sexta estável, perto dos 165 mil pontos, e o dólar recuou a R$ 5,65."
   },
   {
-   "source": "Estadão",
-   "title": "Resgate do BRB ainda pode custar ao DF",
-   "summary": "O acordo homologado no STF prevê empréstimo de R$ 3 bilhões da Caixa ao banco distrital, mas o contribuinte do DF pode acabar arcando com as perdas dos negócios com o Banco Master. O Congresso, por sua vez, aprovou 21 medidas que reduzem o alcance do ajuste fiscal."
+   "source": "Serasa Experian",
+   "title": "Inadimplência atinge metade dos adultos",
+   "summary": "São 84,6 milhões de consumidores com contas em atraso, 51,3% da população adulta, devendo R$ 611 bilhões. A taxa de calote no sistema financeiro chegou ao recorde de 5,1% em outubro."
   },
   {
-   "source": "O Globo",
-   "title": "Comércio se adapta à escala 5x2",
-   "summary": "Lojas passaram a fechar um dia na semana, encurtar horários e contratar mais gente para cumprir a nova jornada de trabalho. Na mesma edição, o jornal informa que a Justiça bloqueou bens de Ibaneis Rocha e Antônio Rueda no caso Master."
+   "source": "g1",
+   "title": "Paraná projeta salto da dengue",
+   "summary": "Boletim estadual prevê aumento de 155% nos casos na temporada 2026/2027. Com o El Niño, o número pode chegar a quase o triplo do registrado no ciclo anterior."
   },
   {
-   "source": "BBC",
-   "title": "Drones atingem navios em águas da Romênia",
-   "summary": "Três cargueiros foram atingidos no Mar Negro, e um petroleiro pegou fogo perto do Canal de Sulina. O presidente romeno, Nicușor Dan, culpou a Rússia, que nega atacar navios mercantes; a UE condenou os ataques."
+   "source": "Reuters",
+   "title": "Explosão na Sérvia já soma 16 mortos",
+   "summary": "A série de detonações na fábrica estatal de explosivos de Baric, perto de Belgrado, segue sem causa definida, e as autoridades não descartam sabotagem. Promotores apreenderam imagens de segurança e ouviram o presidente da empresa e o ministro da Defesa."
   },
   {
-   "source": "The Guardian",
-   "title": "Trump ameaça tirar tropas da Coreia do Sul",
-   "summary": "Em encontro com o presidente Lee Jae-myung, Trump disse que retirará soldados americanos se Seul não reduzir o superávit comercial com os EUA e pagar mais pela defesa. Ele também disse esperar encontrar Kim Jong-un no ano que vem."
+   "source": "The Standard",
+   "title": "Ucrânia volta a parar ponte da Crimeia",
+   "summary": "Novos ataques ucranianos interromperam totalmente o tráfego, inclusive o ferroviário, na ponte que liga a península à Rússia. Em Zaporizhzhia, bombardeios russos deixaram 4 mortos e 65 feridos em 24 horas."
   },
   {
-   "source": "France 24",
-   "title": "França aprova Orçamento sob protestos",
-   "summary": "O Orçamento de 2027 passou no Parlamento depois que quatro moções de desconfiança fracassaram, com o governo usando um mecanismo constitucional que dispensa votação. O país mobilizou 70 mil policiais para protestos contra o custo de vida neste sábado."
+   "source": "Morning Star",
+   "title": "Hezbollah desafia plano de desarmamento",
+   "summary": "Cerca de 75 mil pessoas foram a um ato no sul de Beirute contra a decisão do governo libanês de desarmar o grupo. O líder Naim Kassem acusou o governo de seguir a agenda de Israel e dos EUA."
   }
  ],
  "insights": [
   {
-   "title": "Ajuste fiscal desidratado.",
-   "body": "Com 21 medidas do Congresso reduzindo o efeito do pacote e a IFI estimando metade do ganho previsto, o risco fiscal tende a seguir no preço dos juros futuros nesta semana."
+   "title": "IPCA-15 é o dado da semana.",
+   "body": "Sai na quarta, e o consenso aponta alta de 0,67% em dezembro e 5,07% em 12 meses, acima do teto da meta. Um número acima disso reforça a aposta de Selic parada em 13,75% por mais tempo."
   },
   {
-   "title": "Pix noturno vai mudar.",
-   "body": "A regra nova vale para quem recebe e se soma ao limite já existente de R$ 1 mil para envios à noite entre pessoas físicas. Quem costuma receber valores altos em fins de semana pode pedir ao banco um limite maior a partir de janeiro."
+   "title": "Focus de hoje e a inflação.",
+   "body": "Na última edição, a mediana do IPCA de 2026 subiu pela quarta semana seguida, a 5,20%, e a de 2027 foi a 5,32%. Vale ver se a escalada continua no boletim desta segunda."
   },
   {
-   "title": "Semana de Natal, mercado raso.",
-   "body": "Com volume menor nos pregões de fim de ano, oscilações tendem a ser mais bruscas. O Ibovespa chega à reta final de dezembro acumulando queda de mais de 7% no mês."
+   "title": "Semana curta nos mercados.",
+   "body": "A B3 não abre nos dias 24 e 25, e Wall Street fecha mais cedo na véspera de Natal. Com liquidez baixa, PIB e PCE dos EUA na quarta podem provocar movimentos exagerados."
   },
   {
-   "title": "Rotas marítimas sob tensão.",
-   "body": "Ataques a navios no Mar Negro e o fechamento de Ormuz mantêm o prêmio de risco no petróleo e no frete, o que favorece petroleiras e pressiona custos de importação."
+   "title": "Juros apertando dos dois lados.",
+   "body": "Com o Fed já em 4,00%–4,25% e o mercado esperando nova alta em janeiro, o diferencial de juros com o Brasil encolhe, o que limita o espaço para o dólar cair muito abaixo de R$ 5,60."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "malbaratar",
+   "word": "aquinhoar",
    "class": "v.",
-   "meaning": "desperdiçar, gastar mal; empregar recursos sem critério ou vendê-los por preço muito abaixo do que valem",
-   "example": "Para analistas, o Congresso malbaratou o esforço fiscal ao aprovar renúncias e emendas recordes no apagar das luzes do ano."
+   "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
+   "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
   },
   {
    "lang": "en",
-   "word": "eviscerate",
-   "class": "v.",
-   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
-   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
+   "word": "interregnum",
+   "class": "n.",
+   "meaning": "interregno; intervalo entre dois governos ou regimes, período de transição em que o poder ainda não foi plenamente assumido",
+   "example": "During the interregnum before January 1, Lula keeps naming ministers one by one, with Education still left open."
   }
  ],
  "review": [
   {
-   "lang": "pt",
-   "word": "soerguer",
-   "meaning": "reerguer, levantar de novo; recuperar algo ou alguém que estava em decadência ou em crise",
-   "example": "Com o empréstimo de R$ 3 bilhões da Caixa, o governo do Distrito Federal tenta soerguer o BRB sem precisar federalizá-lo."
-  },
-  {
    "lang": "en",
-   "word": "beleaguered",
-   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
-   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
+   "word": "eviscerate",
+   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
+   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
   },
   {
    "lang": "pt",
-   "word": "sobrestar",
-   "meaning": "suspender ou interromper o andamento de algo; sustar, deixar de prosseguir",
-   "example": "Sem acordo entre os líderes, a Câmara decidiu sobrestar a votação da maioridade penal até a próxima legislatura."
+   "word": "prodigalidade",
+   "meaning": "gasto excessivo e desregrado; liberalidade exagerada com dinheiro ou recursos, esbanjamento",
+   "example": "Para os críticos, o Orçamento de 2027 pecou pela prodigalidade ao reservar às emendas parlamentares o maior volume desde 2014."
+  },
+  {
+   "lang": "pt",
+   "word": "açodamento",
+   "meaning": "pressa excessiva; precipitação ao agir ou concluir",
+   "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
   },
   {
    "lang": "en",
-   "word": "stymie",
-   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
-   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
+   "word": "inchoate",
+   "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
+   "example": "The new cabinet remains inchoate, with only one minister officially named."
   }
  ],
- "vocabDay": 17,
+ "vocabDay": 18,
  "quote": {
-  "text": "O que é prudência na conduta de cada família dificilmente será insensatez na de um grande reino.",
-  "author": "Adam Smith, A Riqueza das Nações"
+  "text": "Neste mundo, nada pode ser dado como certo, exceto a morte e os impostos.",
+  "author": "Benjamin Franklin, carta a Jean-Baptiste Le Roy (1789)"
  }
 }

@@ -4683,6 +4683,76 @@
    "class": "adj.",
    "meaning": "comedido, moderado no consumo de comida, bebida ou prazeres; sóbrio",
    "example": "Known for his abstemious habits, the old banker drank a single glass of wine at the year-end party."
+  },
+  {
+   "lang": "pt",
+   "word": "aquinhoar",
+   "class": "v.",
+   "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
+   "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
+  },
+  {
+   "lang": "en",
+   "word": "interregnum",
+   "class": "n.",
+   "meaning": "interregno; intervalo entre dois governos ou regimes, período de transição em que o poder ainda não foi plenamente assumido",
+   "example": "During the interregnum before January 1, Lula keeps naming ministers one by one, with Education still left open."
+  },
+  {
+   "lang": "pt",
+   "word": "alvíssaras",
+   "class": "s.f. pl.",
+   "meaning": "prêmio dado a quem traz uma boa notícia; por extensão, boas-novas, felicitações",
+   "example": "Quando o resultado do exame chegou, a família inteira pediu alvíssaras ao mensageiro."
+  },
+  {
+   "lang": "pt",
+   "word": "aleivosia",
+   "class": "s.f.",
+   "meaning": "traição praticada sob aparência de amizade; deslealdade, perfídia; também, acusação falsa e maliciosa",
+   "example": "O deputado tratou como aleivosia a denúncia feita por um antigo aliado às vésperas da votação."
+  },
+  {
+   "lang": "pt",
+   "word": "lucubração",
+   "class": "s.f.",
+   "meaning": "trabalho intelectual longo e minucioso, sobretudo feito à noite; meditação profunda (forma variante: elucubração)",
+   "example": "O tratado de economia foi fruto de anos de lucubração solitária na biblioteca da faculdade."
+  },
+  {
+   "lang": "pt",
+   "word": "baldado",
+   "class": "adj.",
+   "meaning": "que não teve resultado; vão, frustrado, inútil",
+   "example": "Foram baldados os esforços da oposição para adiar a votação do Orçamento."
+  },
+  {
+   "lang": "en",
+   "word": "importune",
+   "class": "v.",
+   "meaning": "importunar; pedir algo com insistência incômoda e repetida",
+   "example": "Lobbyists continued to importune the senator for a meeting long after he had made his position clear."
+  },
+  {
+   "lang": "en",
+   "word": "animadversion",
+   "class": "n.",
+   "meaning": "crítica severa, censura; comentário de reprovação",
+   "example": "The report's animadversions on the central bank's communication drew a sharp reply from its governor."
+  },
+  {
+   "lang": "en",
+   "word": "munificent",
+   "class": "adj.",
+   "meaning": "munificente; extraordinariamente generoso, sobretudo ao doar dinheiro",
+   "example": "A munificent bequest from an alumna allowed the university to double its scholarship fund."
+  },
+  {
+   "lang": "en",
+   "word": "verisimilitude",
+   "class": "n.",
+   "meaning": "verossimilhança; aparência de verdade ou de realidade",
+   "example": "The novel's verisimilitude owes much to the author's years as a court reporter."
   }
  ],
  "quotes": [
@@ -5201,6 +5271,18 @@
   {
    "text": "Liberdade, essa palavra que o sonho humano alimenta, que não há ninguém que explique, e ninguém que não entenda.",
    "author": "Cecília Meireles, Romanceiro da Inconfidência"
+  },
+  {
+   "text": "Neste mundo, nada pode ser dado como certo, exceto a morte e os impostos.",
+   "author": "Benjamin Franklin, carta a Jean-Baptiste Le Roy (1789)"
+  },
+  {
+   "text": "Mudam-se os tempos, mudam-se as vontades, muda-se o ser, muda-se a confiança; todo o mundo é composto de mudança, tomando sempre novas qualidades.",
+   "author": "Luís de Camões, Sonetos"
+  },
+  {
+   "text": "Há mais coisas no céu e na terra, Horácio, do que sonha a tua filosofia.",
+   "author": "William Shakespeare, Hamlet"
   }
  ]
 }
