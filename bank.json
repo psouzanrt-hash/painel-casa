@@ -4753,6 +4753,76 @@
    "class": "n.",
    "meaning": "verossimilhança; aparência de verdade ou de realidade",
    "example": "The novel's verisimilitude owes much to the author's years as a court reporter."
+  },
+  {
+   "lang": "pt",
+   "word": "dilatório",
+   "class": "adj.",
+   "meaning": "que serve para adiar ou retardar; que tem por fim ganhar tempo, protelatório",
+   "example": "Para parte dos tributaristas, o acordo homologado por Toffoli tem efeito dilatório: dá às empresas dois meses a mais antes de recolher CBS e IBS."
+  },
+  {
+   "lang": "en",
+   "word": "reprieve",
+   "class": "n.",
+   "meaning": "alívio ou adiamento temporário de algo desagradável; originalmente, suspensão da execução de uma pena",
+   "example": "Brazilian companies won a two-month reprieve after Justice Toffoli approved pushing the start of the new consumption taxes to March."
+  },
+  {
+   "lang": "pt",
+   "word": "pervicaz",
+   "class": "adj.",
+   "meaning": "obstinado, teimoso; que persiste no erro ou numa posição apesar de todas as advertências",
+   "example": "Pervicaz, o conselheiro manteve o voto contrário mesmo depois de todos os pareceres técnicos apontarem o equívoco."
+  },
+  {
+   "lang": "pt",
+   "word": "objurgar",
+   "class": "v.",
+   "meaning": "repreender com veemência; censurar asperamente",
+   "example": "O presidente da comissão objurgou os diretores por terem omitido do relatório as perdas do trimestre."
+  },
+  {
+   "lang": "pt",
+   "word": "mendaz",
+   "class": "adj.",
+   "meaning": "mentiroso, enganoso; que falta com a verdade",
+   "example": "A propaganda foi retirada do ar por conter promessas mendazes sobre o rendimento do produto."
+  },
+  {
+   "lang": "pt",
+   "word": "perdulário",
+   "class": "adj./s.m.",
+   "meaning": "que gasta em excesso e sem critério; esbanjador, dissipador",
+   "example": "Herdeiro perdulário, dilapidou em poucos anos a fortuna que a família levara gerações para construir."
+  },
+  {
+   "lang": "en",
+   "word": "apposite",
+   "class": "adj.",
+   "meaning": "apropriado, pertinente; perfeitamente adequado à situação",
+   "example": "Her remark about inflation expectations was apposite, coming just before the central bank's statement."
+  },
+  {
+   "lang": "en",
+   "word": "remonstrate",
+   "class": "v.",
+   "meaning": "protestar, objetar com veemência; argumentar contra algo em tom de censura",
+   "example": "Several shareholders remonstrated with the board over the size of the executive bonuses."
+  },
+  {
+   "lang": "en",
+   "word": "sinecure",
+   "class": "n.",
+   "meaning": "sinecura; cargo bem remunerado que exige pouco ou nenhum trabalho",
+   "example": "Critics described the advisory post as a sinecure created to reward a loyal ally."
+  },
+  {
+   "lang": "en",
+   "word": "adumbrate",
+   "class": "v.",
+   "meaning": "esboçar, delinear em traços gerais; prenunciar, deixar entrever",
+   "example": "The minister merely adumbrated the new fiscal framework, leaving the details for next year."
   }
  ],
  "quotes": [
@@ -5283,6 +5353,18 @@
   {
    "text": "Há mais coisas no céu e na terra, Horácio, do que sonha a tua filosofia.",
    "author": "William Shakespeare, Hamlet"
+  },
+  {
+   "text": "A liberdade é o direito de fazer tudo o que as leis permitem.",
+   "author": "Montesquieu, O Espírito das Leis"
+  },
+  {
+   "text": "Um fraco rei faz fraca a forte gente.",
+   "author": "Luís de Camões, Os Lusíadas"
+  },
+  {
+   "text": "Quem lê muito e anda muito, vê muito e sabe muito.",
+   "author": "Miguel de Cervantes, Dom Quixote"
   }
  ]
 }

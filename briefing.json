@@ -1,111 +1,111 @@
 {
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T05:42:55-03:00",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T05:58:00-03:00",
  "news": [
   {
-   "source": "GP1",
-   "title": "Lula confirma mais quatro ministros",
-   "summary": "Esther Dweck (Planejamento), Luiz Marinho (Trabalho) e Margareth Menezes (Cultura) continuam no governo, e o diplomata Audo Faleiro assume o Itamaraty no lugar de Mauro Vieira. O presidente adiou a definição da Educação e promete fechar a equipe ainda nesta semana."
+   "source": "Agência Brasil",
+   "title": "Toffoli adia reforma tributária para março",
+   "summary": "O ministro homologou o acordo entre governo e confederações empresariais que empurra a cobrança de CBS, IBS e Imposto Seletivo de 1º de janeiro para 1º de março de 2027. Até lá, PIS, Cofins, IPI, ICMS e ISS continuam valendo."
   },
   {
-   "source": "Bora Investir",
-   "title": "Arrecadação bate recorde em novembro",
-   "summary": "A Receita Federal arrecadou R$ 253,9 bilhões no mês, alta real de 6,84% sobre novembro de 2025 e o melhor resultado para o período. Com o INPC em 4,89% em 12 meses, o salário mínimo de 2027 é projetado em R$ 1.743."
+   "source": "Agência Brasil",
+   "title": "Dino leva adiamento ao plenário físico",
+   "summary": "O pedido de destaque de Flávio Dino interrompeu o julgamento virtual da homologação, que agora depende de data a ser marcada por Edson Fachin. A decisão de Toffoli segue em vigor enquanto isso."
   },
   {
-   "source": "Times Brasil",
-   "title": "Tesouro amplia emissões no exterior",
-   "summary": "O novo Plano Anual de Financiamento alonga a dívida pública e prevê títulos lá fora, inclusive em yuan, o que ajudou a derrubar os juros futuros. O Ibovespa fechou a sexta estável, perto dos 165 mil pontos, e o dólar recuou a R$ 5,65."
+   "source": "Exame",
+   "title": "Focus corta PIB de 2027 pela 10ª vez",
+   "summary": "O mercado agora espera crescimento de só 0,60% no ano que vem e inflação de 5,38%, acima da semana anterior. A Selic projetada para o fim de 2027 caiu de 13% para 12,75%, e o dólar de dezembro subiu para R$ 5,68."
   },
   {
-   "source": "Serasa Experian",
-   "title": "Inadimplência atinge metade dos adultos",
-   "summary": "São 84,6 milhões de consumidores com contas em atraso, 51,3% da população adulta, devendo R$ 611 bilhões. A taxa de calote no sistema financeiro chegou ao recorde de 5,1% em outubro."
+   "source": "SpaceMoney",
+   "title": "Ibovespa sobe 1,4% e volta aos 167 mil",
+   "summary": "O índice fechou a segunda em 167.388 pontos, com 67 das 76 ações em alta e a CSN liderando com mais de 10%. O dólar à vista caiu 0,64%, a R$ 5,64."
   },
   {
-   "source": "g1",
-   "title": "Paraná projeta salto da dengue",
-   "summary": "Boletim estadual prevê aumento de 155% nos casos na temporada 2026/2027. Com o El Niño, o número pode chegar a quase o triplo do registrado no ciclo anterior."
+   "source": "Brasil 247",
+   "title": "Lula fecha ministério no sábado",
+   "summary": "O presidente disse que vai anunciar de uma só vez os ministros que faltam na última live do ano, em 26 de dezembro. A posse do novo mandato está marcada para 5 de janeiro."
   },
   {
-   "source": "Reuters",
-   "title": "Explosão na Sérvia já soma 16 mortos",
-   "summary": "A série de detonações na fábrica estatal de explosivos de Baric, perto de Belgrado, segue sem causa definida, e as autoridades não descartam sabotagem. Promotores apreenderam imagens de segurança e ouviram o presidente da empresa e o ministro da Defesa."
+   "source": "Informa Noroeste",
+   "title": "STF julga limites de decisões individuais",
+   "summary": "Uma sessão virtual extraordinária, aberta nesta segunda e com fim em 8 de janeiro, vai definir se um ministro pode suspender sozinho a decisão de outro. O tema surgiu após decisões conflitantes sobre a diplomação de um senador eleito."
   },
   {
-   "source": "The Standard",
-   "title": "Ucrânia volta a parar ponte da Crimeia",
-   "summary": "Novos ataques ucranianos interromperam totalmente o tráfego, inclusive o ferroviário, na ponte que liga a península à Rússia. Em Zaporizhzhia, bombardeios russos deixaram 4 mortos e 65 feridos em 24 horas."
+   "source": "Democracy Now",
+   "title": "Senado dos EUA trava orçamento militar",
+   "summary": "Democratas barraram o projeto de defesa de US$ 1,15 trilhão por exigirem limites à capacidade de Trump de fazer guerra ao Irã; a votação ficou em 56 a 42, abaixo dos 60 necessários. Seria a primeira vez desde 1961 que a lei anual não passa."
   },
   {
-   "source": "Morning Star",
-   "title": "Hezbollah desafia plano de desarmamento",
-   "summary": "Cerca de 75 mil pessoas foram a um ato no sul de Beirute contra a decisão do governo libanês de desarmar o grupo. O líder Naim Kassem acusou o governo de seguir a agenda de Israel e dos EUA."
+   "source": "Democracy Now",
+   "title": "Ebola tem o pior surto da história no Congo",
+   "summary": "A epidemia na República Democrática do Congo já passa de 6.600 mortes e 13.300 infecções. O diretor da OMS pediu tréguas humanitárias e relatou mais de 130 ataques a unidades de saúde desde maio."
   }
  ],
  "insights": [
   {
-   "title": "IPCA-15 é o dado da semana.",
-   "body": "Sai na quarta, e o consenso aponta alta de 0,67% em dezembro e 5,07% em 12 meses, acima do teto da meta. Um número acima disso reforça a aposta de Selic parada em 13,75% por mais tempo."
+   "title": "Dois meses a mais de impostos antigos.",
+   "body": "Com o adiamento, janeiro e fevereiro ainda seguem com PIS e Cofins, e o novo sistema funciona só em teste. A AGU estima custo de R$ 8,8 bi a R$ 11,3 bi aos cofres federais em 2027."
   },
   {
-   "title": "Focus de hoje e a inflação.",
-   "body": "Na última edição, a mediana do IPCA de 2026 subiu pela quarta semana seguida, a 5,20%, e a de 2027 foi a 5,32%. Vale ver se a escalada continua no boletim desta segunda."
+   "title": "Juro real alto e PIB perto de zero.",
+   "body": "O Focus vê Selic de 12,75% no fim de 2027 com inflação de 5,38%, o que mantém juros reais na casa de 7%. É essa combinação que explica os cortes seguidos na projeção de crescimento."
   },
   {
-   "title": "Semana curta nos mercados.",
-   "body": "A B3 não abre nos dias 24 e 25, e Wall Street fecha mais cedo na véspera de Natal. Com liquidez baixa, PIB e PCE dos EUA na quarta podem provocar movimentos exagerados."
+   "title": "Confiança do consumidor hoje.",
+   "body": "A FGV divulga às 8h o índice de dezembro, depois dos 83,5 pontos de novembro; ao meio-dia sai o dado do Conference Board nos EUA. São termômetros do Natal antes do IPCA-15 de amanhã."
   },
   {
-   "title": "Juros apertando dos dois lados.",
-   "body": "Com o Fed já em 4,00%–4,25% e o mercado esperando nova alta em janeiro, o diferencial de juros com o Brasil encolhe, o que limita o espaço para o dólar cair muito abaixo de R$ 5,60."
+   "title": "Semana encurtada pelo Natal.",
+   "body": "A B3 não abre nos dias 24 e 25, então os ajustes de carteira de fim de ano se concentram até quarta. Com volume menor, notícias isoladas tendem a mover mais os preços."
   }
  ],
  "words": [
   {
    "lang": "pt",
+   "word": "dilatório",
+   "class": "adj.",
+   "meaning": "que serve para adiar ou retardar; que tem por fim ganhar tempo, protelatório",
+   "example": "Para parte dos tributaristas, o acordo homologado por Toffoli tem efeito dilatório: dá às empresas dois meses a mais antes de recolher CBS e IBS."
+  },
+  {
+   "lang": "en",
+   "word": "reprieve",
+   "class": "n.",
+   "meaning": "alívio ou adiamento temporário de algo desagradável; originalmente, suspensão da execução de uma pena",
+   "example": "Brazilian companies won a two-month reprieve after Justice Toffoli approved pushing the start of the new consumption taxes to March."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
    "word": "aquinhoar",
-   "class": "v.",
    "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
    "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
   },
   {
    "lang": "en",
-   "word": "interregnum",
-   "class": "n.",
-   "meaning": "interregno; intervalo entre dois governos ou regimes, período de transição em que o poder ainda não foi plenamente assumido",
-   "example": "During the interregnum before January 1, Lula keeps naming ministers one by one, with Education still left open."
-  }
- ],
- "review": [
-  {
-   "lang": "en",
-   "word": "eviscerate",
-   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
-   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
+   "word": "beleaguered",
+   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
+   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
   },
   {
    "lang": "pt",
-   "word": "prodigalidade",
-   "meaning": "gasto excessivo e desregrado; liberalidade exagerada com dinheiro ou recursos, esbanjamento",
-   "example": "Para os críticos, o Orçamento de 2027 pecou pela prodigalidade ao reservar às emendas parlamentares o maior volume desde 2014."
-  },
-  {
-   "lang": "pt",
-   "word": "açodamento",
-   "meaning": "pressa excessiva; precipitação ao agir ou concluir",
-   "example": "Analistas alertam contra o açodamento de ler a queda do dólar em uma semana como tendência."
+   "word": "exíguo",
+   "meaning": "muito pequeno, escasso, insuficiente",
+   "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
   },
   {
    "lang": "en",
-   "word": "inchoate",
-   "meaning": "incipiente; que ainda não ganhou forma definida ou completa",
-   "example": "The new cabinet remains inchoate, with only one minister officially named."
+   "word": "inauspicious",
+   "meaning": "que não promete sucesso; de mau presságio, desfavorável",
+   "example": "October's jobs report was an inauspicious start to the year-end hiring season."
   }
  ],
- "vocabDay": 18,
+ "vocabDay": 19,
  "quote": {
-  "text": "Neste mundo, nada pode ser dado como certo, exceto a morte e os impostos.",
-  "author": "Benjamin Franklin, carta a Jean-Baptiste Le Roy (1789)"
+  "text": "A liberdade é o direito de fazer tudo o que as leis permitem.",
+  "author": "Montesquieu, O Espírito das Leis"
  }
 }
