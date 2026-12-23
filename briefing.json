@@ -1,111 +1,111 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T05:58:00-03:00",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T05:42:00-03:00",
  "news": [
   {
-   "source": "Agência Brasil",
-   "title": "Toffoli adia reforma tributária para março",
-   "summary": "O ministro homologou o acordo entre governo e confederações empresariais que empurra a cobrança de CBS, IBS e Imposto Seletivo de 1º de janeiro para 1º de março de 2027. Até lá, PIS, Cofins, IPI, ICMS e ISS continuam valendo."
+   "source": "InfoMoney",
+   "title": "Ibovespa cai 0,86% e interrompe série de altas",
+   "summary": "O índice fechou a terça em 165.944 pontos, depois de quatro pregões seguidos de ganho, pressionado por Vale e bancos num dia de pouca liquidez. O dólar ficou praticamente estável, a R$ 5,655."
   },
   {
-   "source": "Agência Brasil",
-   "title": "Dino leva adiamento ao plenário físico",
-   "summary": "O pedido de destaque de Flávio Dino interrompeu o julgamento virtual da homologação, que agora depende de data a ser marcada por Edson Fachin. A decisão de Toffoli segue em vigor enquanto isso."
+   "source": "InfoMoney",
+   "title": "Prévia da inflação deve passar de 5% em 12 meses",
+   "summary": "O IPCA-15 de dezembro sai nesta quarta, e bancos projetam alta entre 0,66% e 0,72% no mês, contra 0,22% em novembro. Se confirmado, o acumulado supera 5% pela primeira vez desde setembro de 2025."
   },
   {
-   "source": "Exame",
-   "title": "Focus corta PIB de 2027 pela 10ª vez",
-   "summary": "O mercado agora espera crescimento de só 0,60% no ano que vem e inflação de 5,38%, acima da semana anterior. A Selic projetada para o fim de 2027 caiu de 13% para 12,75%, e o dólar de dezembro subiu para R$ 5,68."
+   "source": "Gazeta Mercantil",
+   "title": "Confiança do consumidor sobe pouco em dezembro",
+   "summary": "O índice da FGV avançou 0,5 ponto, para 84, puxado pelas expectativas, enquanto a avaliação da situação atual piorou. A percepção sobre as finanças da família caiu ao menor nível desde janeiro de 2024."
   },
   {
-   "source": "SpaceMoney",
-   "title": "Ibovespa sobe 1,4% e volta aos 167 mil",
-   "summary": "O índice fechou a segunda em 167.388 pontos, com 67 das 76 ações em alta e a CSN liderando com mais de 10%. O dólar à vista caiu 0,64%, a R$ 5,64."
+   "source": "A Crítica",
+   "title": "Câmara aprova direito ao reparo de eletrônicos",
+   "summary": "O projeto torna a obsolescência programada prática abusiva e obriga fabricantes a oferecer peças, ferramentas e manuais por pelo menos cinco anos. O consumidor poderá escolher onde consertar sem perder a garantia; o texto segue para sanção."
   },
   {
-   "source": "Brasil 247",
-   "title": "Lula fecha ministério no sábado",
-   "summary": "O presidente disse que vai anunciar de uma só vez os ministros que faltam na última live do ano, em 26 de dezembro. A posse do novo mandato está marcada para 5 de janeiro."
+   "source": "CNN Brasil",
+   "title": "Congresso cria 48 vagas de desembargador federal",
+   "summary": "O Senado aprovou na segunda o projeto que amplia os cinco tribunais regionais federais de 199 para 247 desembargadores, com 21 vagas para o TRF-1. As vagas serão abertas aos poucos, conforme o orçamento, e o texto vai à sanção."
   },
   {
-   "source": "Informa Noroeste",
-   "title": "STF julga limites de decisões individuais",
-   "summary": "Uma sessão virtual extraordinária, aberta nesta segunda e com fim em 8 de janeiro, vai definir se um ministro pode suspender sozinho a decisão de outro. O tema surgiu após decisões conflitantes sobre a diplomação de um senador eleito."
-  },
-  {
-   "source": "Democracy Now",
-   "title": "Senado dos EUA trava orçamento militar",
-   "summary": "Democratas barraram o projeto de defesa de US$ 1,15 trilhão por exigirem limites à capacidade de Trump de fazer guerra ao Irã; a votação ficou em 56 a 42, abaixo dos 60 necessários. Seria a primeira vez desde 1961 que a lei anual não passa."
+   "source": "O Tempo",
+   "title": "Lula estuda mais dois ministérios",
+   "summary": "O presidente avalia criar pastas para a pessoa idosa e para governo digital, o que levaria a Esplanada a 41 ministérios. A estrutura de ambas ainda está indefinida, e uma das opções é transformá-las em secretarias."
   },
   {
    "source": "Democracy Now",
-   "title": "Ebola tem o pior surto da história no Congo",
-   "summary": "A epidemia na República Democrática do Congo já passa de 6.600 mortes e 13.300 infecções. O diretor da OMS pediu tréguas humanitárias e relatou mais de 130 ataques a unidades de saúde desde maio."
+   "title": "EUA aprovam veto a chips de IA para a China",
+   "summary": "A Câmara aprovou por 331 a 0 a lei que bloqueia a venda de tecnologia avançada de IA à China, um dia depois do Senado. O texto, que exige rastreamento de chips, derrubou ações de tecnologia e o Nasdaq caiu 1,08%."
+  },
+  {
+   "source": "Democracy Now",
+   "title": "Ataque no Iraque reacende tensão entre EUA e Irã",
+   "summary": "Um drone matou três iranianos e um iraquiano no sul do Iraque, e Teerã culpou Washington; a Guarda Revolucionária diz ter atacado baterias americanas no Kuwait. Com navios alvejados perto do Irã, o Brent subiu 3,6%, a US$ 93,90."
   }
  ],
  "insights": [
   {
-   "title": "Dois meses a mais de impostos antigos.",
-   "body": "Com o adiamento, janeiro e fevereiro ainda seguem com PIS e Cofins, e o novo sistema funciona só em teste. A AGU estima custo de R$ 8,8 bi a R$ 11,3 bi aos cofres federais em 2027."
+   "title": "Inflação de volta acima de 5%.",
+   "body": "O IPCA-15 desta manhã deve mostrar a virada de energia e gasolina, de queda para alta, além de passagens aéreas e carnes. Um número acima de 0,70% reforça a leitura de juros altos por mais tempo."
   },
   {
-   "title": "Juro real alto e PIB perto de zero.",
-   "body": "O Focus vê Selic de 12,75% no fim de 2027 com inflação de 5,38%, o que mantém juros reais na casa de 7%. É essa combinação que explica os cortes seguidos na projeção de crescimento."
+   "title": "PCE americano no radar.",
+   "body": "Os EUA divulgam hoje o índice de preços preferido do Fed, com Wall Street já pressionada pelas restrições a chips. Um dado acima do esperado tende a fortalecer o dólar também aqui."
   },
   {
-   "title": "Confiança do consumidor hoje.",
-   "body": "A FGV divulga às 8h o índice de dezembro, depois dos 83,5 pontos de novembro; ao meio-dia sai o dado do Conference Board nos EUA. São termômetros do Natal antes do IPCA-15 de amanhã."
+   "title": "Petróleo sobe com o Golfo tenso.",
+   "body": "Com o Brent perto de US$ 94, Petrobras ganha na bolsa, mas cresce o risco de reajuste de combustíveis no início de 2027. O minério abaixo de US$ 85 segue pesando sobre a Vale."
   },
   {
-   "title": "Semana encurtada pelo Natal.",
-   "body": "A B3 não abre nos dias 24 e 25, então os ajustes de carteira de fim de ano se concentram até quarta. Com volume menor, notícias isoladas tendem a mover mais os preços."
+   "title": "Último pregão antes do Natal.",
+   "body": "A B3 não abre nos dias 24 e 25 e volta no dia 28; na véspera de Natal, os bancos atendem só por duas horas. Com liquidez baixa, a sessão de hoje pode ter oscilações maiores."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "dilatório",
-   "class": "adj.",
-   "meaning": "que serve para adiar ou retardar; que tem por fim ganhar tempo, protelatório",
-   "example": "Para parte dos tributaristas, o acordo homologado por Toffoli tem efeito dilatório: dá às empresas dois meses a mais antes de recolher CBS e IBS."
+   "word": "carestia",
+   "class": "s.f.",
+   "meaning": "custo de vida elevado; alta generalizada e persistente dos preços, que encarece os bens de consumo",
+   "example": "Passagens aéreas, energia e carnes mais caras devem dar à prévia da inflação de dezembro um ar de carestia de fim de ano."
   },
   {
    "lang": "en",
-   "word": "reprieve",
-   "class": "n.",
-   "meaning": "alívio ou adiamento temporário de algo desagradável; originalmente, suspensão da execução de uma pena",
-   "example": "Brazilian companies won a two-month reprieve after Justice Toffoli approved pushing the start of the new consumption taxes to March."
+   "word": "bellicose",
+   "class": "adj.",
+   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
+   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
   }
  ],
  "review": [
   {
-   "lang": "pt",
-   "word": "aquinhoar",
-   "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
-   "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
-  },
-  {
    "lang": "en",
-   "word": "beleaguered",
-   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
-   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
+   "word": "reprieve",
+   "meaning": "alívio ou adiamento temporário de algo desagradável; originalmente, suspensão da execução de uma pena",
+   "example": "Brazilian companies won a two-month reprieve after Justice Toffoli approved pushing the start of the new consumption taxes to March."
   },
   {
    "lang": "pt",
-   "word": "exíguo",
-   "meaning": "muito pequeno, escasso, insuficiente",
-   "example": "O saldo exíguo de vagas em outubro reforçou os sinais de desaceleração da economia."
+   "word": "malbaratar",
+   "meaning": "desperdiçar, gastar mal; empregar recursos sem critério ou vendê-los por preço muito abaixo do que valem",
+   "example": "Para analistas, o Congresso malbaratou o esforço fiscal ao aprovar renúncias e emendas recordes no apagar das luzes do ano."
   },
   {
    "lang": "en",
-   "word": "inauspicious",
-   "meaning": "que não promete sucesso; de mau presságio, desfavorável",
-   "example": "October's jobs report was an inauspicious start to the year-end hiring season."
+   "word": "forestall",
+   "meaning": "impedir ou evitar algo agindo com antecedência; antecipar-se a",
+   "example": "Business lobbies failed to forestall Brazil's shorter working week, which took effect after an 8-2 Supreme Court ruling."
+  },
+  {
+   "lang": "pt",
+   "word": "tergiversar",
+   "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
+   "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
   }
  ],
- "vocabDay": 19,
+ "vocabDay": 20,
  "quote": {
-  "text": "A liberdade é o direito de fazer tudo o que as leis permitem.",
-  "author": "Montesquieu, O Espírito das Leis"
+  "text": "Honrarei o Natal em meu coração e procurarei guardá-lo o ano inteiro.",
+  "author": "Charles Dickens, Um Conto de Natal"
  }
 }

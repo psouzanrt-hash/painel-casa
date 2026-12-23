@@ -4823,6 +4823,76 @@
    "class": "v.",
    "meaning": "esboçar, delinear em traços gerais; prenunciar, deixar entrever",
    "example": "The minister merely adumbrated the new fiscal framework, leaving the details for next year."
+  },
+  {
+   "lang": "pt",
+   "word": "carestia",
+   "class": "s.f.",
+   "meaning": "custo de vida elevado; alta generalizada e persistente dos preços, que encarece os bens de consumo",
+   "example": "Passagens aéreas, energia e carnes mais caras devem dar à prévia da inflação de dezembro um ar de carestia de fim de ano."
+  },
+  {
+   "lang": "en",
+   "word": "bellicose",
+   "class": "adj.",
+   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
+   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
+  },
+  {
+   "lang": "pt",
+   "word": "adstrito",
+   "class": "adj.",
+   "meaning": "limitado, restrito ou vinculado a algo; que está sujeito a determinado âmbito",
+   "example": "O parecer ficou adstrito aos aspectos formais do contrato, sem entrar no mérito da cobrança."
+  },
+  {
+   "lang": "pt",
+   "word": "inconcusso",
+   "class": "adj.",
+   "meaning": "firme, inabalável; que não admite dúvida nem contestação",
+   "example": "Para o relator, o direito do consumidor à informação é princípio inconcusso do ordenamento."
+  },
+  {
+   "lang": "pt",
+   "word": "dissídio",
+   "class": "s.m.",
+   "meaning": "divergência, desavença; no direito do trabalho, conflito coletivo levado à Justiça para fixar condições de trabalho",
+   "example": "Sem acordo na mesa de negociação, o sindicato ajuizou dissídio coletivo para definir o reajuste da categoria."
+  },
+  {
+   "lang": "pt",
+   "word": "precatar-se",
+   "class": "v.",
+   "meaning": "acautelar-se, prevenir-se; tomar precauções contra um risco",
+   "example": "O investidor prudente precata-se contra a volatilidade mantendo parte da carteira em ativos de liquidez imediata."
+  },
+  {
+   "lang": "en",
+   "word": "abjure",
+   "class": "v.",
+   "meaning": "renunciar solenemente a uma crença, causa ou direito; abjurar, repudiar publicamente",
+   "example": "The new party leader was expected to abjure the populist promises of his predecessor."
+  },
+  {
+   "lang": "en",
+   "word": "nostrum",
+   "class": "n.",
+   "meaning": "remédio milagroso de eficácia duvidosa; solução simplista vendida como cura para problemas complexos",
+   "example": "Price controls are an old nostrum that rarely survives contact with persistent inflation."
+  },
+  {
+   "lang": "en",
+   "word": "redound",
+   "class": "v.",
+   "meaning": "resultar em, reverter em favor ou prejuízo de alguém (geralmente com 'to')",
+   "example": "A credible fiscal plan would redound to the benefit of the whole economy through lower interest rates."
+  },
+  {
+   "lang": "en",
+   "word": "sangfroid",
+   "class": "n.",
+   "meaning": "sangue-frio; compostura e calma diante do perigo ou da pressão",
+   "example": "The central bank governor faced the currency selloff with remarkable sangfroid."
   }
  ],
  "quotes": [
@@ -5365,6 +5435,18 @@
   {
    "text": "Quem lê muito e anda muito, vê muito e sabe muito.",
    "author": "Miguel de Cervantes, Dom Quixote"
+  },
+  {
+   "text": "Honrarei o Natal em meu coração e procurarei guardá-lo o ano inteiro.",
+   "author": "Charles Dickens, Um Conto de Natal"
+  },
+  {
+   "text": "Estes são tempos que põem à prova a alma dos homens.",
+   "author": "Thomas Paine, A Crise Americana"
+  },
+  {
+   "text": "É uma verdade universalmente reconhecida que um homem solteiro, possuidor de boa fortuna, deve estar necessitado de uma esposa.",
+   "author": "Jane Austen, Orgulho e Preconceito"
   }
  ]
 }
