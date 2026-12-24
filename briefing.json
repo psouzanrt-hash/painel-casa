@@ -1,111 +1,111 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T05:42:00-03:00",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T05:42:15-03:00",
  "news": [
   {
-   "source": "InfoMoney",
-   "title": "Ibovespa cai 0,86% e interrompe série de altas",
-   "summary": "O índice fechou a terça em 165.944 pontos, depois de quatro pregões seguidos de ganho, pressionado por Vale e bancos num dia de pouca liquidez. O dólar ficou praticamente estável, a R$ 5,655."
+   "source": "BPMoney",
+   "title": "Ibovespa sobe 0,63% antes do feriado",
+   "summary": "A bolsa fechou a quarta em 166.987 pontos, com Petrobras, Vale e grandes bancos no azul, e o dólar caiu 0,10%, a R$ 5,648. O mercado brasileiro fica fechado nesta quinta e sexta e volta na segunda, dia 28."
   },
   {
    "source": "InfoMoney",
-   "title": "Prévia da inflação deve passar de 5% em 12 meses",
-   "summary": "O IPCA-15 de dezembro sai nesta quarta, e bancos projetam alta entre 0,66% e 0,72% no mês, contra 0,22% em novembro. Se confirmado, o acumulado supera 5% pela primeira vez desde setembro de 2025."
-  },
-  {
-   "source": "Gazeta Mercantil",
-   "title": "Confiança do consumidor sobe pouco em dezembro",
-   "summary": "O índice da FGV avançou 0,5 ponto, para 84, puxado pelas expectativas, enquanto a avaliação da situação atual piorou. A percepção sobre as finanças da família caiu ao menor nível desde janeiro de 2024."
-  },
-  {
-   "source": "A Crítica",
-   "title": "Câmara aprova direito ao reparo de eletrônicos",
-   "summary": "O projeto torna a obsolescência programada prática abusiva e obriga fabricantes a oferecer peças, ferramentas e manuais por pelo menos cinco anos. O consumidor poderá escolher onde consertar sem perder a garantia; o texto segue para sanção."
+   "title": "Prévia da inflação fecha 2026 em 5,08%",
+   "summary": "O IPCA-15 subiu 0,67% em dezembro, quase em linha com as projeções e bem acima do 0,22% de novembro. Passagens aéreas, alimentos como tomate e cebola e a conta de luz puxaram a alta, que deixa o índice acima do teto da meta."
   },
   {
    "source": "CNN Brasil",
-   "title": "Congresso cria 48 vagas de desembargador federal",
-   "summary": "O Senado aprovou na segunda o projeto que amplia os cinco tribunais regionais federais de 199 para 247 desembargadores, com 21 vagas para o TRF-1. As vagas serão abertas aos poucos, conforme o orçamento, e o texto vai à sanção."
+   "title": "Equipe de Trabuco na Fazenda ganha nomes",
+   "summary": "Felipe Salto deve assumir o Tesouro, George Santoro a secretaria-executiva e Samuel Pessôa a Política Econômica. Os nomes ainda dependem do aval de Lula, e a escolha de Pessôa gerou críticas de economistas ligados ao PT."
   },
   {
-   "source": "O Tempo",
-   "title": "Lula estuda mais dois ministérios",
-   "summary": "O presidente avalia criar pastas para a pessoa idosa e para governo digital, o que levaria a Esplanada a 41 ministérios. A estrutura de ambas ainda está indefinida, e uma das opções é transformá-las em secretarias."
+   "source": "Agência Brasil",
+   "title": "STF tem 2 a 1 para limitar decisões individuais",
+   "summary": "Gilmar Mendes e Cristiano Zanin votaram para impedir que um ministro derrube sozinho a decisão de outro, e Luiz Fux divergiu. Um pedido de vista de André Mendonça suspendeu o julgamento, que no plenário virtual vai até 8 de janeiro."
+  },
+  {
+   "source": "ClicRDC",
+   "title": "BC relata novo vazamento de chaves Pix",
+   "summary": "Dados cadastrais de 471,8 mil chaves ligadas à Neon foram expostos entre agosto e novembro, sem acesso a senhas ou saldos. É o sétimo incidente do tipo em 2026, e a instituição pode ser punida."
+  },
+  {
+   "source": "ClicRDC",
+   "title": "Brasil e EUA destravam impasse diplomático",
+   "summary": "O governo aceitou Daniel Perez como novo embaixador americano, e Washington vai restabelecer o visto diplomático da embaixadora Maria Luiza Viotti. O acordo saiu de uma conversa entre Mauro Vieira e Marco Rubio."
+  },
+  {
+   "source": "BPMoney",
+   "title": "Petróleo despenca e Wall Street sobe",
+   "summary": "O Brent caiu 3,5%, a US$ 90,65, depois que Trump descartou um ataque militar imediato ao Irã. Nos EUA, o Nasdaq subiu 1,14% mesmo com a inflação PCE um pouco acima do esperado e o PIB do terceiro trimestre confirmado forte."
   },
   {
    "source": "Democracy Now",
-   "title": "EUA aprovam veto a chips de IA para a China",
-   "summary": "A Câmara aprovou por 331 a 0 a lei que bloqueia a venda de tecnologia avançada de IA à China, um dia depois do Senado. O texto, que exige rastreamento de chips, derrubou ações de tecnologia e o Nasdaq caiu 1,08%."
-  },
-  {
-   "source": "Democracy Now",
-   "title": "Ataque no Iraque reacende tensão entre EUA e Irã",
-   "summary": "Um drone matou três iranianos e um iraquiano no sul do Iraque, e Teerã culpou Washington; a Guarda Revolucionária diz ter atacado baterias americanas no Kuwait. Com navios alvejados perto do Irã, o Brent subiu 3,6%, a US$ 93,90."
+   "title": "ONU escolhe secretária-geral interina",
+   "summary": "O Conselho de Segurança indicou por unanimidade a guianense Catherine Pollard para comandar a ONU interinamente após o fim do mandato de António Guterres, em 31 de dezembro. A indicação ainda precisa do aval da Assembleia Geral."
   }
  ],
  "insights": [
   {
-   "title": "Inflação de volta acima de 5%.",
-   "body": "O IPCA-15 desta manhã deve mostrar a virada de energia e gasolina, de queda para alta, além de passagens aéreas e carnes. Um número acima de 0,70% reforça a leitura de juros altos por mais tempo."
+   "title": "Bolsa em recesso até segunda.",
+   "body": "Sem pregão na B3 nesta quinta e sexta, o próximo teste dos ativos brasileiros fica para o dia 28, já com liquidez baixa de fim de ano. Movimentos lá fora no feriado podem chegar de uma vez na reabertura."
   },
   {
-   "title": "PCE americano no radar.",
-   "body": "Os EUA divulgam hoje o índice de preços preferido do Fed, com Wall Street já pressionada pelas restrições a chips. Um dado acima do esperado tende a fortalecer o dólar também aqui."
+   "title": "Inflação acima do teto em 2026.",
+   "body": "Com a prévia em 5,08% no ano, o IPCA cheio de dezembro, em janeiro, deve confirmar o estouro do limite de 4,5%. O cenário sustenta a leitura de que o corte de juros, se vier, será lento."
   },
   {
-   "title": "Petróleo sobe com o Golfo tenso.",
-   "body": "Com o Brent perto de US$ 94, Petrobras ganha na bolsa, mas cresce o risco de reajuste de combustíveis no início de 2027. O minério abaixo de US$ 85 segue pesando sobre a Vale."
+   "title": "Alívio no petróleo.",
+   "body": "A queda do Brent para perto de US$ 90 reduz a pressão por reajuste de combustíveis no início de 2027, mas o preço segue sensível a qualquer novo episódio no Golfo."
   },
   {
-   "title": "Último pregão antes do Natal.",
-   "body": "A B3 não abre nos dias 24 e 25 e volta no dia 28; na véspera de Natal, os bancos atendem só por duas horas. Com liquidez baixa, a sessão de hoje pode ter oscilações maiores."
+   "title": "Sinal fiscal do próximo governo.",
+   "body": "O mercado recebeu bem os nomes cotados para a equipe de Trabuco. A confirmação por Lula e as primeiras falas sobre metas fiscais devem pesar nos juros futuros nas próximas semanas."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "carestia",
-   "class": "s.f.",
-   "meaning": "custo de vida elevado; alta generalizada e persistente dos preços, que encarece os bens de consumo",
-   "example": "Passagens aéreas, energia e carnes mais caras devem dar à prévia da inflação de dezembro um ar de carestia de fim de ano."
+   "word": "desanuviar",
+   "class": "v.t.d. e v.pron.",
+   "meaning": "dissipar as nuvens; por extensão, aliviar a tensão ou a preocupação, tornar um ambiente mais leve e sereno",
+   "example": "O recuo do petróleo, depois que Trump descartou um ataque imediato ao Irã, ajudou a desanuviar o último pregão antes do Natal."
   },
   {
    "lang": "en",
-   "word": "bellicose",
-   "class": "adj.",
-   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
-   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
+   "word": "purview",
+   "class": "n.",
+   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
+   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
   }
  ],
  "review": [
   {
    "lang": "en",
-   "word": "reprieve",
-   "meaning": "alívio ou adiamento temporário de algo desagradável; originalmente, suspensão da execução de uma pena",
-   "example": "Brazilian companies won a two-month reprieve after Justice Toffoli approved pushing the start of the new consumption taxes to March."
+   "word": "bellicose",
+   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
+   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
   },
   {
    "lang": "pt",
-   "word": "malbaratar",
-   "meaning": "desperdiçar, gastar mal; empregar recursos sem critério ou vendê-los por preço muito abaixo do que valem",
-   "example": "Para analistas, o Congresso malbaratou o esforço fiscal ao aprovar renúncias e emendas recordes no apagar das luzes do ano."
+   "word": "aquinhoar",
+   "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
+   "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
   },
   {
    "lang": "en",
-   "word": "forestall",
-   "meaning": "impedir ou evitar algo agindo com antecedência; antecipar-se a",
-   "example": "Business lobbies failed to forestall Brazil's shorter working week, which took effect after an 8-2 Supreme Court ruling."
+   "word": "stymie",
+   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
+   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
   },
   {
    "lang": "pt",
-   "word": "tergiversar",
-   "meaning": "usar evasivas; desviar do assunto para não dar resposta direta",
-   "example": "Para parte do mercado, o discurso pareceu tergiversar sobre o ajuste fiscal, sem detalhar medidas."
+   "word": "claudicante",
+   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
+   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
   }
  ],
- "vocabDay": 20,
+ "vocabDay": 21,
  "quote": {
-  "text": "Honrarei o Natal em meu coração e procurarei guardá-lo o ano inteiro.",
-  "author": "Charles Dickens, Um Conto de Natal"
+  "text": "Mudaria o Natal ou mudei eu?",
+  "author": "Machado de Assis, Soneto de Natal"
  }
 }

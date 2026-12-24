@@ -4893,6 +4893,76 @@
    "class": "n.",
    "meaning": "sangue-frio; compostura e calma diante do perigo ou da pressão",
    "example": "The central bank governor faced the currency selloff with remarkable sangfroid."
+  },
+  {
+   "lang": "pt",
+   "word": "desanuviar",
+   "class": "v.t.d. e v.pron.",
+   "meaning": "dissipar as nuvens; por extensão, aliviar a tensão ou a preocupação, tornar um ambiente mais leve e sereno",
+   "example": "O recuo do petróleo, depois que Trump descartou um ataque imediato ao Irã, ajudou a desanuviar o último pregão antes do Natal."
+  },
+  {
+   "lang": "en",
+   "word": "purview",
+   "class": "n.",
+   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
+   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
+  },
+  {
+   "lang": "pt",
+   "word": "beneplácito",
+   "class": "s.m.",
+   "meaning": "consentimento, aprovação ou licença dada por uma autoridade",
+   "example": "A nomeação dos secretários ainda dependia do beneplácito do presidente."
+  },
+  {
+   "lang": "pt",
+   "word": "falaz",
+   "class": "adj.",
+   "meaning": "enganoso, ilusório; que induz ao erro ou promete o que não cumpre",
+   "example": "A calmaria do mercado em véspera de feriado pode ser falaz, já que a liquidez é mínima."
+  },
+  {
+   "lang": "pt",
+   "word": "pundonor",
+   "class": "s.m.",
+   "meaning": "brio, sentimento de honra e de dignidade pessoal; cuidado em não se rebaixar",
+   "example": "Por pundonor, o ministro preferiu deixar o cargo a assinar uma medida com a qual não concordava."
+  },
+  {
+   "lang": "pt",
+   "word": "pachorra",
+   "class": "s.f.",
+   "meaning": "lentidão tranquila, falta de pressa; paciência excessiva diante do que exigiria rapidez",
+   "example": "Com uma pachorra exasperante, a comissão adiou mais uma vez a votação do relatório."
+  },
+  {
+   "lang": "en",
+   "word": "emollient",
+   "class": "adj.",
+   "meaning": "conciliador, apaziguador; que suaviza tensões (originalmente, que amacia a pele)",
+   "example": "The finance minister struck an emollient tone, promising to consult Congress before any tax change."
+  },
+  {
+   "lang": "en",
+   "word": "contretemps",
+   "class": "n.",
+   "meaning": "contratempo; desentendimento ou incidente embaraçoso, geralmente menor",
+   "example": "The visa contretemps between the two governments was resolved after a single phone call."
+  },
+  {
+   "lang": "en",
+   "word": "probity",
+   "class": "n.",
+   "meaning": "probidade; integridade e honestidade rigorosas, sobretudo na vida pública",
+   "example": "Investors value the new central bank governor's reputation for probity as much as his technical skill."
+  },
+  {
+   "lang": "en",
+   "word": "bailiwick",
+   "class": "n.",
+   "meaning": "esfera de competência ou de interesse de alguém; área em que a pessoa tem autoridade ou domínio",
+   "example": "Debt management has long been her bailiwick, so the appointment surprised no one."
   }
  ],
  "quotes": [
@@ -5447,6 +5517,18 @@
   {
    "text": "É uma verdade universalmente reconhecida que um homem solteiro, possuidor de boa fortuna, deve estar necessitado de uma esposa.",
    "author": "Jane Austen, Orgulho e Preconceito"
+  },
+  {
+   "text": "Mudaria o Natal ou mudei eu?",
+   "author": "Machado de Assis, Soneto de Natal"
+  },
+  {
+   "text": "Mundo mundo vasto mundo, se eu me chamasse Raimundo seria uma rima, não seria uma solução.",
+   "author": "Carlos Drummond de Andrade, Poema de Sete Faces"
+  },
+  {
+   "text": "Estamos todos na sarjeta, mas alguns de nós estão olhando para as estrelas.",
+   "author": "Oscar Wilde, O Leque de Lady Windermere"
   }
  ]
 }
