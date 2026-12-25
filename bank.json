@@ -4963,6 +4963,76 @@
    "class": "n.",
    "meaning": "esfera de competência ou de interesse de alguém; área em que a pessoa tem autoridade ou domínio",
    "example": "Debt management has long been her bailiwick, so the appointment surprised no one."
+  },
+  {
+   "lang": "pt",
+   "word": "canícula",
+   "class": "s.f.",
+   "meaning": "período de calor muito intenso; originalmente, a época do ano em que Sírio, estrela da constelação do Cão Maior, nasce junto com o Sol",
+   "example": "Com sensação térmica acima de 44 °C e máximas de 40 °C previstas até sábado, a canícula levou o Rio ao nível 5 de calor pela primeira vez."
+  },
+  {
+   "lang": "en",
+   "word": "flout",
+   "class": "v.",
+   "meaning": "desrespeitar abertamente uma lei, regra ou convenção, com desdém e sem disfarce",
+   "example": "Kyiv accused Moscow of flouting the US-brokered Christmas truce more than a hundred times in its first hours."
+  },
+  {
+   "lang": "pt",
+   "word": "esbulho",
+   "class": "s.m.",
+   "meaning": "ato de privar alguém, por violência ou fraude, da posse de um bem; espoliação, usurpação",
+   "example": "O proprietário recorreu à Justiça para ser reintegrado na posse após o esbulho do terreno."
+  },
+  {
+   "lang": "pt",
+   "word": "refrega",
+   "class": "s.f.",
+   "meaning": "combate, luta renhida; por extensão, disputa acalorada ou embate de ideias",
+   "example": "A votação do orçamento virou uma refrega entre governo e oposição que só terminou de madrugada."
+  },
+  {
+   "lang": "pt",
+   "word": "cabedal",
+   "class": "s.m.",
+   "meaning": "conjunto de bens ou recursos; por extensão, acervo de conhecimentos, experiências ou méritos de alguém",
+   "example": "O novo secretário chega ao cargo com um cabedal técnico raro em finanças públicas."
+  },
+  {
+   "lang": "pt",
+   "word": "imarcescível",
+   "class": "adj.",
+   "meaning": "que não murcha nem fenece; por extensão, que não se desgasta com o tempo, imperecível",
+   "example": "A obra deixou ao escritor uma glória imarcescível, que atravessou gerações de leitores."
+  },
+  {
+   "lang": "en",
+   "word": "apocryphal",
+   "class": "adj.",
+   "meaning": "de autenticidade duvidosa; diz-se de história ou citação amplamente repetida, mas provavelmente falsa",
+   "example": "The story that the CEO sketched the business plan on a napkin is almost certainly apocryphal."
+  },
+  {
+   "lang": "en",
+   "word": "feckless",
+   "class": "adj.",
+   "meaning": "ineficaz e irresponsável; sem iniciativa, competência ou senso de dever",
+   "example": "Critics dismissed the coalition as feckless, unable to pass even a routine budget."
+  },
+  {
+   "lang": "en",
+   "word": "palliative",
+   "class": "adj. e n.",
+   "meaning": "paliativo; que alivia os sintomas ou os efeitos de um problema sem resolver sua causa",
+   "example": "Temporary tax cuts are a palliative that does little to fix the underlying fiscal imbalance."
+  },
+  {
+   "lang": "en",
+   "word": "inveterate",
+   "class": "adj.",
+   "meaning": "inveterado; arraigado pelo longo hábito, que dificilmente muda (diz-se de pessoa, costume ou vício)",
+   "example": "An inveterate optimist, the fund manager kept buying through every downturn."
   }
  ],
  "quotes": [
@@ -5529,6 +5599,18 @@
   {
    "text": "Estamos todos na sarjeta, mas alguns de nós estão olhando para as estrelas.",
    "author": "Oscar Wilde, O Leque de Lady Windermere"
+  },
+  {
+   "text": "Glória a Deus nas alturas, e paz na terra aos homens de boa vontade.",
+   "author": "Lucas, Evangelho segundo São Lucas (2,14)"
+  },
+  {
+   "text": "Tudo no mundo começou com um sim.",
+   "author": "Clarice Lispector, A Hora da Estrela"
+  },
+  {
+   "text": "A vida é apenas uma sombra que passa, um pobre ator que se pavoneia e se agita por uma hora no palco, e depois não é mais ouvido.",
+   "author": "William Shakespeare, Macbeth"
   }
  ]
 }

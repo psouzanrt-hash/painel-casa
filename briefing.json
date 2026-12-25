@@ -1,111 +1,111 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T05:42:15-03:00",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T05:44:01-03:00",
  "news": [
   {
-   "source": "BPMoney",
-   "title": "Ibovespa sobe 0,63% antes do feriado",
-   "summary": "A bolsa fechou a quarta em 166.987 pontos, com Petrobras, Vale e grandes bancos no azul, e o dólar caiu 0,10%, a R$ 5,648. O mercado brasileiro fica fechado nesta quinta e sexta e volta na segunda, dia 28."
+   "source": "DGABC",
+   "title": "Lula promete comida mais barata e tarifa zero",
+   "summary": "No pronunciamento de Natal, véspera do quarto mandato, o presidente admitiu que o custo de vida segue alto. Prometeu para 2027 o fim do imposto sobre a cesta básica e transporte público gratuito nos fins de semana, metrô incluído."
+  },
+  {
+   "source": "Piranot",
+   "title": "Tarifa zero ainda sem fonte de recursos",
+   "summary": "O governo não detalhou como bancará a gratuidade, que um estudo do Ipea com o Ministério das Cidades estima em R$ 13,5 bilhões a R$ 15,4 bilhões por ano. A ideia de usar emendas parlamentares obrigatórias enfrenta resistência dos prefeitos."
+  },
+  {
+   "source": "ICL Notícias",
+   "title": "Mandato deve ter menor inflação desde o Real",
+   "summary": "O IPCA acumulou 19,46% entre janeiro de 2023 e novembro de 2026; se o ano fechar perto de 5,2%, o quadriênio ficará em cerca de 20,3%, abaixo dos 22,21% de 2007 a 2010. Em 12 meses, porém, a inflação está em 4,82%, acima do teto da meta."
   },
   {
    "source": "InfoMoney",
-   "title": "Prévia da inflação fecha 2026 em 5,08%",
-   "summary": "O IPCA-15 subiu 0,67% em dezembro, quase em linha com as projeções e bem acima do 0,22% de novembro. Passagens aéreas, alimentos como tomate e cebola e a conta de luz puxaram a alta, que deixa o índice acima do teto da meta."
+   "title": "Rio chega ao nível 5 de calor pela 1ª vez",
+   "summary": "O Centro de Operações acionou o grau máximo do protocolo, criado em 2024, com máximas acima de 40 °C previstas até sábado e sem chuva. Atividades ao ar livre ficam suspensas, eventos podem ser adiados e o trabalho remoto é recomendado."
   },
   {
-   "source": "CNN Brasil",
-   "title": "Equipe de Trabuco na Fazenda ganha nomes",
-   "summary": "Felipe Salto deve assumir o Tesouro, George Santoro a secretaria-executiva e Samuel Pessôa a Política Econômica. Os nomes ainda dependem do aval de Lula, e a escolha de Pessôa gerou críticas de economistas ligados ao PT."
+   "source": "Jornal de Brasília",
+   "title": "Degradação na Amazônia dispara em novembro",
+   "summary": "Segundo o Imazon, 1.873 km² de floresta foram degradados no mês, 24 vezes mais que em novembro de 2025, sobretudo por queimadas. O Pará respondeu por 84% da área e abriga nove dos dez municípios mais afetados."
   },
   {
-   "source": "Agência Brasil",
-   "title": "STF tem 2 a 1 para limitar decisões individuais",
-   "summary": "Gilmar Mendes e Cristiano Zanin votaram para impedir que um ministro derrube sozinho a decisão de outro, e Luiz Fux divergiu. Um pedido de vista de André Mendonça suspendeu o julgamento, que no plenário virtual vai até 8 de janeiro."
+   "source": "Yahoo Finance",
+   "title": "Wall Street sobe no pregão curto de Natal",
+   "summary": "O Dow Jones avançou 0,86% e fechou acima de 50.500 pontos, e o S&P 500 subiu 0,71%, ajudados pela extensão da trégua comercial entre EUA e China até julho de 2027. As bolsas americanas e a B3 não abrem nesta sexta."
   },
   {
-   "source": "ClicRDC",
-   "title": "BC relata novo vazamento de chaves Pix",
-   "summary": "Dados cadastrais de 471,8 mil chaves ligadas à Neon foram expostos entre agosto e novembro, sem acesso a senhas ou saldos. É o sétimo incidente do tipo em 2026, e a instituição pode ser punida."
+   "source": "Revista Oeste",
+   "title": "Kiev denuncia violações da trégua de Natal",
+   "summary": "Zelensky afirmou que forças russas desrespeitaram mais de cem vezes, nas primeiras horas, o cessar-fogo de 48 horas mediado pelos EUA, sobretudo com artilharia em Donetsk. Ele pediu que Washington pressione Moscou."
   },
   {
-   "source": "ClicRDC",
-   "title": "Brasil e EUA destravam impasse diplomático",
-   "summary": "O governo aceitou Daniel Perez como novo embaixador americano, e Washington vai restabelecer o visto diplomático da embaixadora Maria Luiza Viotti. O acordo saiu de uma conversa entre Mauro Vieira e Marco Rubio."
-  },
-  {
-   "source": "BPMoney",
-   "title": "Petróleo despenca e Wall Street sobe",
-   "summary": "O Brent caiu 3,5%, a US$ 90,65, depois que Trump descartou um ataque militar imediato ao Irã. Nos EUA, o Nasdaq subiu 1,14% mesmo com a inflação PCE um pouco acima do esperado e o PIB do terceiro trimestre confirmado forte."
-  },
-  {
-   "source": "Democracy Now",
-   "title": "ONU escolhe secretária-geral interina",
-   "summary": "O Conselho de Segurança indicou por unanimidade a guianense Catherine Pollard para comandar a ONU interinamente após o fim do mandato de António Guterres, em 31 de dezembro. A indicação ainda precisa do aval da Assembleia Geral."
+   "source": "Reuters",
+   "title": "Papa compara tensões atuais à Guerra Fria",
+   "summary": "Na Missa do Galo, Leão XIV descreveu os assuntos do mundo como fios emaranhados e evocou a mensagem de Natal de Paulo VI em 1964. A bênção Urbi et Orbi está marcada para esta sexta."
   }
  ],
  "insights": [
   {
-   "title": "Bolsa em recesso até segunda.",
-   "body": "Sem pregão na B3 nesta quinta e sexta, o próximo teste dos ativos brasileiros fica para o dia 28, já com liquidez baixa de fim de ano. Movimentos lá fora no feriado podem chegar de uma vez na reabertura."
+   "title": "Mercados fechados no Natal.",
+   "body": "B3 e bolsas americanas não operam hoje; a B3 só reabre na segunda, dia 28. Wall Street entra no feriado em alta, com o Dow acima de 50 mil pontos e a trégua EUA–China estendida."
   },
   {
-   "title": "Inflação acima do teto em 2026.",
-   "body": "Com a prévia em 5,08% no ano, o IPCA cheio de dezembro, em janeiro, deve confirmar o estouro do limite de 4,5%. O cenário sustenta a leitura de que o corte de juros, se vier, será lento."
+   "title": "A conta da tarifa zero.",
+   "body": "A promessa de transporte gratuito aos fins de semana custa até R$ 15 bilhões por ano e ainda não tem fonte definida. O financiamento deve ser um dos primeiros testes fiscais após a posse, em 5 de janeiro."
   },
   {
-   "title": "Alívio no petróleo.",
-   "body": "A queda do Brent para perto de US$ 90 reduz a pressão por reajuste de combustíveis no início de 2027, mas o preço segue sensível a qualquer novo episódio no Golfo."
+   "title": "Inflação: quadriênio baixo, ano alto.",
+   "body": "O acumulado do mandato deve ser o menor desde o Plano Real, mas a alta de 12 meses acima de 4,5% e a comida subindo 7,54% explicam por que o próprio governo admite custo de vida elevado."
   },
   {
-   "title": "Sinal fiscal do próximo governo.",
-   "body": "O mercado recebeu bem os nomes cotados para a equipe de Trabuco. A confirmação por Lula e as primeiras falas sobre metas fiscais devem pesar nos juros futuros nas próximas semanas."
+   "title": "Calor extremo até sábado.",
+   "body": "Com o Rio no nível máximo do protocolo e temperaturas acima de 40 °C, o feriado tende a pressionar o consumo de energia e a demanda por atendimento de saúde no Sudeste."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "desanuviar",
-   "class": "v.t.d. e v.pron.",
-   "meaning": "dissipar as nuvens; por extensão, aliviar a tensão ou a preocupação, tornar um ambiente mais leve e sereno",
-   "example": "O recuo do petróleo, depois que Trump descartou um ataque imediato ao Irã, ajudou a desanuviar o último pregão antes do Natal."
+   "word": "canícula",
+   "class": "s.f.",
+   "meaning": "período de calor muito intenso; originalmente, a época do ano em que Sírio, estrela da constelação do Cão Maior, nasce junto com o Sol",
+   "example": "Com sensação térmica acima de 44 °C e máximas de 40 °C previstas até sábado, a canícula levou o Rio ao nível 5 de calor pela primeira vez."
   },
   {
    "lang": "en",
-   "word": "purview",
-   "class": "n.",
-   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
-   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
+   "word": "flout",
+   "class": "v.",
+   "meaning": "desrespeitar abertamente uma lei, regra ou convenção, com desdém e sem disfarce",
+   "example": "Kyiv accused Moscow of flouting the US-brokered Christmas truce more than a hundred times in its first hours."
   }
  ],
  "review": [
   {
    "lang": "en",
-   "word": "bellicose",
-   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
-   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
+   "word": "purview",
+   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
+   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
   },
   {
    "lang": "pt",
-   "word": "aquinhoar",
-   "meaning": "dar a alguém o seu quinhão; repartir, contemplar com uma parte de algo (bens, cargos, benefícios)",
-   "example": "Ao fechar a equipe do novo mandato nesta semana, Lula precisa aquinhoar os partidos aliados sem abrir mão de pastas estratégicas."
+   "word": "dilatório",
+   "meaning": "que serve para adiar ou retardar; que tem por fim ganhar tempo, protelatório",
+   "example": "Para parte dos tributaristas, o acordo homologado por Toffoli tem efeito dilatório: dá às empresas dois meses a mais antes de recolher CBS e IBS."
   },
   {
    "lang": "en",
-   "word": "stymie",
-   "meaning": "impedir, travar ou frustrar o avanço de alguém ou de algo",
-   "example": "Trade talks that had been stymied for years finally bore fruit when the EU and India signed their agreement in Brussels."
+   "word": "retrench",
+   "meaning": "reduzir despesas, cortar gastos; enxugar-se diante de dificuldades financeiras",
+   "example": "Rather than retrench, Brazilian lawmakers pushed earmarks to a record and put off a 10% cut until 2027."
   },
   {
    "lang": "pt",
-   "word": "claudicante",
-   "meaning": "que manca; vacilante, hesitante, que avança com falhas",
-   "example": "Com serviços e consumo das famílias em queda, a economia mostrou um ritmo claudicante no terceiro trimestre."
+   "word": "periclitante",
+   "meaning": "que está em perigo; instável, ameaçado de ruir",
+   "example": "Com a dívida em 83,7% do PIB e o dólar acima de R$ 5,68, o mercado vê a situação fiscal como periclitante."
   }
  ],
- "vocabDay": 21,
+ "vocabDay": 22,
  "quote": {
-  "text": "Mudaria o Natal ou mudei eu?",
-  "author": "Machado de Assis, Soneto de Natal"
+  "text": "Glória a Deus nas alturas, e paz na terra aos homens de boa vontade.",
+  "author": "Lucas, Evangelho segundo São Lucas (2,14)"
  }
 }
