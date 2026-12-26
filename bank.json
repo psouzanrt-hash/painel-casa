@@ -5033,6 +5033,76 @@
    "class": "adj.",
    "meaning": "inveterado; arraigado pelo longo hábito, que dificilmente muda (diz-se de pessoa, costume ou vício)",
    "example": "An inveterate optimist, the fund manager kept buying through every downturn."
+  },
+  {
+   "lang": "pt",
+   "word": "tórrido",
+   "class": "adj.",
+   "meaning": "extremamente quente, abrasador; diz-se do clima ou da estação de calor intenso e seco",
+   "example": "Com alerta vermelho do Inmet em 15 estados, o Natal tórrido fez de São Paulo palco do dia mais quente do ano."
+  },
+  {
+   "lang": "en",
+   "word": "countervailing",
+   "class": "adj.",
+   "meaning": "que contrabalança ou neutraliza o efeito de outra força; compensatório, de contrapartida",
+   "example": "Beijing promised countervailing measures after Trump said he would sign a bill tightening China's access to advanced US AI chips."
+  },
+  {
+   "lang": "pt",
+   "word": "acrisolar",
+   "class": "v.t.d.",
+   "meaning": "purificar no crisol; por extensão, depurar, aperfeiçoar, pôr à prova para tornar melhor",
+   "example": "Anos de crise acrisolaram a gestão da empresa, que saiu mais enxuta e eficiente."
+  },
+  {
+   "lang": "pt",
+   "word": "malquerença",
+   "class": "s.f.",
+   "meaning": "má vontade, aversão ou inimizade em relação a alguém",
+   "example": "A velha malquerença entre os dois partidos dificultou qualquer acordo no plenário."
+  },
+  {
+   "lang": "pt",
+   "word": "inópia",
+   "class": "s.f.",
+   "meaning": "extrema escassez, penúria; falta do necessário",
+   "example": "A seca prolongada deixou as comunidades ribeirinhas em inópia de água potável."
+  },
+  {
+   "lang": "pt",
+   "word": "sequaz",
+   "class": "s.2g. e adj.",
+   "meaning": "seguidor fiel e incondicional de uma pessoa ou doutrina; partidário, em geral em sentido pejorativo",
+   "example": "O líder discursou cercado de sequazes que aplaudiam cada frase sem questionar."
+  },
+  {
+   "lang": "en",
+   "word": "concomitant",
+   "class": "adj.",
+   "meaning": "concomitante; que acontece ao mesmo tempo e em associação com outra coisa",
+   "example": "Rapid growth brought a concomitant rise in household debt."
+  },
+  {
+   "lang": "en",
+   "word": "malfeasance",
+   "class": "n.",
+   "meaning": "conduta ilícita ou desonesta, sobretudo de autoridade ou funcionário no exercício do cargo",
+   "example": "The inquiry found evidence of malfeasance by several officials who had approved the contracts."
+  },
+  {
+   "lang": "en",
+   "word": "sesquipedalian",
+   "class": "adj.",
+   "meaning": "que usa palavras longas e rebuscadas; prolixo e pomposo no vocabulário",
+   "example": "The professor's sesquipedalian lectures left most first-year students reaching for a dictionary."
+  },
+  {
+   "lang": "en",
+   "word": "vacuous",
+   "class": "adj.",
+   "meaning": "vazio de ideias ou de conteúdo; fútil, oco, sem inteligência",
+   "example": "The debate was dominated by vacuous slogans rather than concrete proposals."
   }
  ],
  "quotes": [
@@ -5611,6 +5681,18 @@
   {
    "text": "A vida é apenas uma sombra que passa, um pobre ator que se pavoneia e se agita por uma hora no palco, e depois não é mais ouvido.",
    "author": "William Shakespeare, Macbeth"
+  },
+  {
+   "text": "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado.",
+   "author": "J.R.R. Tolkien, O Senhor dos Anéis: A Sociedade do Anel"
+  },
+  {
+   "text": "Quem controla o passado controla o futuro; quem controla o presente controla o passado.",
+   "author": "George Orwell, 1984"
+  },
+  {
+   "text": "Os covardes morrem muitas vezes antes de sua morte; o valente só prova a morte uma vez.",
+   "author": "William Shakespeare, Júlio César"
   }
  ]
 }
