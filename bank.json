@@ -5103,6 +5103,76 @@
    "class": "adj.",
    "meaning": "vazio de ideias ou de conteúdo; fútil, oco, sem inteligência",
    "example": "The debate was dominated by vacuous slogans rather than concrete proposals."
+  },
+  {
+   "lang": "pt",
+   "word": "apresto",
+   "class": "s.m.",
+   "meaning": "preparativo; conjunto de providências e meios reunidos para uma ação, sobretudo militar (mais usado no plural)",
+   "example": "Segundo Zelensky, os aprestos russos indicam um ataque maciço com mísseis nos últimos dias do ano."
+  },
+  {
+   "lang": "en",
+   "word": "saber-rattling",
+   "class": "n.",
+   "meaning": "exibição ostensiva de força militar como forma de ameaça, sem chegar ao confronto; bravata bélica",
+   "example": "Whether the warship spotted off Cuba is mere saber-rattling or a prelude to action, Havana has already updated its defense plans."
+  },
+  {
+   "lang": "pt",
+   "word": "apodítico",
+   "class": "adj.",
+   "meaning": "que se demonstra de modo evidente e incontestável; necessariamente verdadeiro, sem margem para dúvida",
+   "example": "O parecer tratou como apodítica uma conclusão que os autos ainda não sustentavam."
+  },
+  {
+   "lang": "pt",
+   "word": "acoimar",
+   "class": "v.t.d.",
+   "meaning": "tachar, qualificar de modo pejorativo; imputar defeito ou falta a alguém ou a algo (acoimar de)",
+   "example": "A oposição acoimou de improvisado o novo calendário de pagamentos do governo."
+  },
+  {
+   "lang": "pt",
+   "word": "consuetudinário",
+   "class": "adj.",
+   "meaning": "fundado no costume e na prática reiterada, e não em lei escrita",
+   "example": "Muitas regras sobre a conduta em tempo de guerra nasceram do direito consuetudinário antes de virar tratado."
+  },
+  {
+   "lang": "pt",
+   "word": "procela",
+   "class": "s.f.",
+   "meaning": "tempestade violenta, sobretudo no mar; por extensão, grande agitação ou tumulto",
+   "example": "Pescadores do litoral sul recolheram os barcos diante da procela anunciada para o fim de semana."
+  },
+  {
+   "lang": "en",
+   "word": "recusal",
+   "class": "n.",
+   "meaning": "afastamento de um juiz ou autoridade de um caso por impedimento, suspeição ou conflito de interesses",
+   "example": "Prosecutors asked the court to weigh the justice's recusal after his name surfaced in police reports."
+  },
+  {
+   "lang": "en",
+   "word": "bromide",
+   "class": "n.",
+   "meaning": "lugar-comum, chavão; frase banal dita para tranquilizar ou soar sábia",
+   "example": "Instead of a plan, the minister offered the usual bromides about fiscal responsibility."
+  },
+  {
+   "lang": "en",
+   "word": "contumely",
+   "class": "n.",
+   "meaning": "insolência ofensiva; tratamento humilhante e desdenhoso dispensado a alguém",
+   "example": "He endured the contumely of his critics for months without once raising his voice."
+  },
+  {
+   "lang": "en",
+   "word": "perfidious",
+   "class": "adj.",
+   "meaning": "pérfido, traiçoeiro; que trai deliberadamente a confiança depositada",
+   "example": "The general denounced the strike as a perfidious breach of a ceasefire both sides had signed."
   }
  ],
  "quotes": [
@@ -5693,6 +5763,18 @@
   {
    "text": "Os covardes morrem muitas vezes antes de sua morte; o valente só prova a morte uma vez.",
    "author": "William Shakespeare, Júlio César"
+  },
+  {
+   "text": "Quem deseja a paz, prepare-se para a guerra.",
+   "author": "Vegécio, Compêndio da Arte Militar"
+  },
+  {
+   "text": "A guerra é a mera continuação da política por outros meios.",
+   "author": "Carl von Clausewitz, Da Guerra"
+  },
+  {
+   "text": "A gota escava a pedra.",
+   "author": "Ovídio, Cartas do Ponto"
   }
  ]
 }

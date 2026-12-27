@@ -1,111 +1,106 @@
 {
- "date": "2026-12-26",
- "generatedAt": "2026-12-26T05:55:00-03:00",
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T05:55:00-03:00",
  "news": [
   {
-   "source": "Plox",
-   "title": "Lula fecha 18 ministérios antes da posse",
-   "summary": "A dez dias da posse de 5 de janeiro, o presidente já definiu 18 das até 41 pastas, mantendo 13 nomes da gestão atual. Alckmin assume a nova pasta da Segurança Pública, Camilo Santana vai para a Casa Civil e Rui Costa para Minas e Energia."
-  },
-  {
-   "source": "TV Brasil",
-   "title": "Mínimo de 2027 será de R$ 1.743",
-   "summary": "Decreto fixa o novo salário mínimo, que passa a valer em 1º de janeiro. O valor serve de referência para aposentadorias, BPC e outros benefícios atrelados ao piso."
-  },
-  {
    "source": "Agência Brasil",
-   "title": "Gonet quer Fachin à frente do caso Master",
-   "summary": "O procurador-geral pediu que o presidente do STF reassuma a supervisão de todas as investigações sobre o Banco Master durante o recesso, para evitar decisões individuais que possam levar a anulações."
+   "title": "Kassab e Fátima Bezerra entram no ministério",
+   "summary": "Em live no sábado, Lula confirmou Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, chegando a 20 nomes definidos. O PSD deve ganhar mais uma pasta, e os anúncios restantes ficam para a virada do ano."
   },
   {
-   "source": "TV Brasil",
-   "title": "Inmet põe 15 estados em alerta vermelho",
-   "summary": "O calor extremo do Natal levou o instituto ao nível mais alto de alerta. São Paulo teve o dia mais quente do ano na véspera, com 36,9 °C em Interlagos, e o Rio segue no nível 5 do protocolo de calor."
+   "source": "Revista Oeste",
+   "title": "Fachin dá prazo a Mendonça no caso Master",
+   "summary": "O presidente do STF deu cinco dias, contados a partir de 7 de janeiro, para André Mendonça responder ao pedido da PGR que quer tirá-lo da relatoria das investigações sobre o Banco Master. Ainda não há decisão sobre o afastamento."
   },
   {
-   "source": "Agência Brasil",
-   "title": "Bolsa Família será pago em 4 dias em 2027",
-   "summary": "Portaria publicada em edição extra do Diário Oficial concentra o calendário de pagamentos, que hoje se estende por dez dias úteis, em apenas quatro."
+   "source": "TV Sim Brasil",
+   "title": "Calor extremo recua, mas volta na segunda",
+   "summary": "O painel do Ministério da Saúde caiu de 30 para 4 cidades em risco extremo no sábado, todas no litoral de SP e em Paraty. A projeção é de 450 municípios em calor severo na segunda, e o aviso de grande perigo do Inmet vale até as 18h do dia 28."
   },
   {
-   "source": "Globe TV",
-   "title": "Finlândia convoca embaixador russo",
-   "summary": "Helsinque protestou contra uma violação \"grave e excepcional\" do espaço aéreo depois que um caça abateu, na quarta, um objeto que o presidente Stubb diz ser provavelmente um míssil de cruzeiro russo Kh-101. A Otan prometeu reforçar o flanco leste."
+   "source": "Revista Oeste",
+   "title": "Frente fria leva temporais ao Sul",
+   "summary": "O Inmet manteve alerta laranja para chuva de até 100 mm, granizo e ventos de até 100 km/h no RS, em SC e no PR. No Sudeste, os termômetros podiam chegar a 41 °C."
   },
   {
-   "source": "Globe TV",
-   "title": "Kiev é atacada logo após fim da trégua",
-   "summary": "Pouco mais de uma hora depois de expirado o cessar-fogo de Natal, a Rússia lançou mísseis balísticos contra a capital ucraniana e atingiu um prédio residencial. Novas pausas de 48 horas estão previstas para o Ano-Novo e o Natal ortodoxo."
+   "source": "Gazeta Mercantil",
+   "title": "B3 tem só três pregões até o fim do ano",
+   "summary": "A bolsa opera de segunda a quarta e só reabre em 4 de janeiro. A semana curta concentra Focus, IGP-M, desemprego do IBGE, Caged e a ata do Fed."
   },
   {
-   "source": "Euronews",
-   "title": "China ameaça retaliar lei de chips de IA",
-   "summary": "Trump disse que sancionará um projeto que endurece o acesso chinês a chips americanos avançados de inteligência artificial. Pequim prometeu contramedidas firmes, o que reacende a tensão logo após a extensão da trégua comercial."
+   "source": "Lusa",
+   "title": "Zelensky prevê ataque maciço antes do Ano-Novo",
+   "summary": "O presidente ucraniano disse que a Rússia acumula mísseis para os últimos dias do ano. Kiev contabilizou 7.383 violações da trégua de Natal, e novos ataques no sábado mataram ao menos quatro pessoas."
+  },
+  {
+   "source": "Reuters",
+   "title": "Navio de guerra dos EUA é visto perto de Cuba",
+   "summary": "Passageiros de um cruzeiro filmaram o USS Hershel \"Woody\" Williams a cerca de 12 km da costa cubana na véspera de Natal. O Comando Sul não comentou; Washington mantém o corte de combustível à ilha e Havana atualizou seus planos de defesa."
   }
  ],
  "insights": [
   {
-   "title": "B3 só reabre na segunda.",
-   "body": "No último pregão, em 23/12, o Ibovespa subiu 0,63%, a 166.987 pontos, e o dólar fechou a R$ 5,65, embalados pela equipe de Trabuco na Fazenda. A semana entre feriados tende a ter liquidez baixa até o réveillon."
+   "title": "Focus abre a semana amanhã.",
+   "body": "O boletim sai por volta das 8h25 de segunda, junto com as estatísticas de crédito de novembro do BC. É a última leitura do ano das projeções de inflação, Selic e câmbio."
   },
   {
-   "title": "O peso do novo mínimo.",
-   "body": "O piso de R$ 1.743 corrige automaticamente benefícios previdenciários e assistenciais, uma das maiores despesas obrigatórias. É um dos primeiros números que a nova equipe econômica terá de acomodar no orçamento de 2027."
+   "title": "Desemprego no radar de terça.",
+   "body": "O IBGE divulga às 9h a PNAD do trimestre até novembro; a leitura anterior foi de 5,1%. O IGP-M de dezembro sai às 8h, e o Tesouro publica o resultado do mês."
   },
   {
-   "title": "Calor pressiona energia e saúde.",
-   "body": "Com alerta vermelho em 15 estados, a demanda por eletricidade e o atendimento por desidratação e mal-estar tendem a subir. Hidratação e evitar sol entre 10h e 16h seguem as recomendações básicas."
+   "title": "Quarta fecha o ano na bolsa.",
+   "body": "No último pregão de 2026 saem o Caged de novembro e, às 16h de Brasília, a ata do Fed. Com Selic em 13,75%, Copom e Fed só voltam a se reunir em 26 e 27 de janeiro."
   },
   {
-   "title": "Risco geopolítico em alta.",
-   "body": "Míssil russo derrubado na Finlândia, ataques a Kiev após a trégua e a disputa EUA–China sobre chips mantêm investidores atentos ao petróleo e ao dólar na reabertura dos mercados."
+   "title": "Geopolítica pode mexer no dólar.",
+   "body": "O alerta de Zelensky sobre um ataque russo e a presença naval dos EUA perto de Cuba tendem a pesar no petróleo e na busca por proteção numa semana de liquidez baixa."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "tórrido",
-   "class": "adj.",
-   "meaning": "extremamente quente, abrasador; diz-se do clima ou da estação de calor intenso e seco",
-   "example": "Com alerta vermelho do Inmet em 15 estados, o Natal tórrido fez de São Paulo palco do dia mais quente do ano."
+   "word": "apresto",
+   "class": "s.m.",
+   "meaning": "preparativo; conjunto de providências e meios reunidos para uma ação, sobretudo militar (mais usado no plural)",
+   "example": "Segundo Zelensky, os aprestos russos indicam um ataque maciço com mísseis nos últimos dias do ano."
   },
   {
    "lang": "en",
-   "word": "countervailing",
-   "class": "adj.",
-   "meaning": "que contrabalança ou neutraliza o efeito de outra força; compensatório, de contrapartida",
-   "example": "Beijing promised countervailing measures after Trump said he would sign a bill tightening China's access to advanced US AI chips."
+   "word": "saber-rattling",
+   "class": "n.",
+   "meaning": "exibição ostensiva de força militar como forma de ameaça, sem chegar ao confronto; bravata bélica",
+   "example": "Whether the warship spotted off Cuba is mere saber-rattling or a prelude to action, Havana has already updated its defense plans."
   }
  ],
  "review": [
   {
    "lang": "en",
-   "word": "flout",
-   "meaning": "desrespeitar abertamente uma lei, regra ou convenção, com desdém e sem disfarce",
-   "example": "Kyiv accused Moscow of flouting the US-brokered Christmas truce more than a hundred times in its first hours."
+   "word": "countervailing",
+   "meaning": "que contrabalança ou neutraliza o efeito de outra força; compensatório, de contrapartida",
+   "example": "Beijing promised countervailing measures after Trump said he would sign a bill tightening China's access to advanced US AI chips."
   },
   {
    "lang": "pt",
-   "word": "carestia",
-   "meaning": "custo de vida elevado; alta generalizada e persistente dos preços, que encarece os bens de consumo",
-   "example": "Passagens aéreas, energia e carnes mais caras devem dar à prévia da inflação de dezembro um ar de carestia de fim de ano."
+   "word": "desanuviar",
+   "meaning": "dissipar as nuvens; por extensão, aliviar a tensão ou a preocupação, tornar um ambiente mais leve e sereno",
+   "example": "O recuo do petróleo, depois que Trump descartou um ataque imediato ao Irã, ajudou a desanuviar o último pregão antes do Natal."
   },
   {
    "lang": "en",
-   "word": "beleaguered",
-   "meaning": "acossado, em apuros; cercado de dificuldades ou pressões por todos os lados",
-   "example": "A Supreme Court justice approved a R$3 billion lifeline for BRB, the beleaguered state bank of Brazil's capital."
+   "word": "eviscerate",
+   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
+   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
   },
   {
    "lang": "pt",
-   "word": "dilação",
-   "meaning": "adiamento, prorrogação de prazo; demora em fazer o que estava previsto",
-   "example": "A dilação do pacote fiscal para segunda-feira ampliou a desconfiança do mercado e levou o dólar acima de R$ 5,70."
+   "word": "dissensão",
+   "meaning": "divergência de opiniões ou interesses; desavença, discórdia dentro de um grupo",
+   "example": "A dissensão sobre acordos individuais marcou a cúpula do Mercosul em Montevidéu, encerrada sem consenso."
   }
  ],
- "vocabDay": 23,
+ "vocabDay": 24,
  "quote": {
-  "text": "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado.",
-  "author": "J.R.R. Tolkien, O Senhor dos Anéis: A Sociedade do Anel"
+  "text": "Quem deseja a paz, prepare-se para a guerra.",
+  "author": "Vegécio, Compêndio da Arte Militar"
  }
 }
