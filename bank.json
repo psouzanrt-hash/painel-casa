@@ -5173,6 +5173,76 @@
    "class": "adj.",
    "meaning": "pérfido, traiçoeiro; que trai deliberadamente a confiança depositada",
    "example": "The general denounced the strike as a perfidious breach of a ceasefire both sides had signed."
+  },
+  {
+   "lang": "pt",
+   "word": "conchavo",
+   "class": "s.m.",
+   "meaning": "acordo feito às escondidas entre partes interessadas, em geral para fins pouco lícitos; conluio, arranjo escuso",
+   "example": "Fachin rechaçou qualquer conchavo com o Congresso e disse que o Supremo vai resolver dentro de casa as suspeitas do caso Master."
+  },
+  {
+   "lang": "en",
+   "word": "groundswell",
+   "class": "n.",
+   "meaning": "onda crescente e espontânea de apoio ou de sentimento popular, que ganha força de baixo para cima",
+   "example": "A groundswell of student-led protest carried a first-time candidate to Serbia's presidency, even with turnout at barely a third."
+  },
+  {
+   "lang": "pt",
+   "word": "estultice",
+   "class": "s.f.",
+   "meaning": "qualidade de estulto; tolice, insensatez; ato ou dito próprio de quem age sem juízo",
+   "example": "Seria estultice tomar decisões de longo prazo com base num único pregão de liquidez reduzida."
+  },
+  {
+   "lang": "pt",
+   "word": "iniludível",
+   "class": "adj.",
+   "meaning": "que não se pode iludir, evitar ou contestar; inevitável, evidente, incontornável",
+   "example": "Os números trouxeram uma evidência iniludível: a dependência do mercado chinês só fez crescer."
+  },
+  {
+   "lang": "pt",
+   "word": "pugnaz",
+   "class": "adj.",
+   "meaning": "que gosta de lutar ou é inclinado ao combate; combativo, belicoso",
+   "example": "O senador manteve o tom pugnaz durante toda a sessão, sem ceder um palmo aos adversários."
+  },
+  {
+   "lang": "pt",
+   "word": "exprobrar",
+   "class": "v.t.d.",
+   "meaning": "censurar com veemência; lançar em rosto, repreender alguém por uma falta",
+   "example": "Na assembleia, os acionistas exprobraram a diretoria por ter escondido os prejuízos durante meses."
+  },
+  {
+   "lang": "en",
+   "word": "sycophancy",
+   "class": "n.",
+   "meaning": "bajulação servil e interesseira dirigida a quem tem poder ou influência; adulação",
+   "example": "The memoir describes a court so steeped in sycophancy that no adviser dared deliver bad news."
+  },
+  {
+   "lang": "en",
+   "word": "anodyne",
+   "class": "adj.",
+   "meaning": "inofensivo, insosso; que evita deliberadamente qualquer polêmica ou desconforto",
+   "example": "The central bank's statement was so anodyne that markets barely moved after its release."
+  },
+  {
+   "lang": "en",
+   "word": "supine",
+   "class": "adj.",
+   "meaning": "passivo, inerte; que se submete sem resistência (literalmente, deitado de costas)",
+   "example": "Critics accused the legislature of a supine acceptance of every decree the executive sent its way."
+  },
+  {
+   "lang": "en",
+   "word": "louche",
+   "class": "adj.",
+   "meaning": "de reputação duvidosa; suspeito, equívoco, com um ar de decadência ou ilicitude atraente",
+   "example": "The novel opens in a louche nightclub where smugglers and diplomats share the same tables."
   }
  ],
  "quotes": [
@@ -5775,6 +5845,18 @@
   {
    "text": "A gota escava a pedra.",
    "author": "Ovídio, Cartas do Ponto"
+  },
+  {
+   "text": "Mas quem vigiará os próprios vigilantes?",
+   "author": "Juvenal, Sátiras"
+  },
+  {
+   "text": "Todos os grandes fatos e personagens da história universal aparecem, por assim dizer, duas vezes: a primeira como tragédia, a segunda como farsa.",
+   "author": "Karl Marx, O 18 de Brumário de Luís Bonaparte"
+  },
+  {
+   "text": "É muito mais seguro ser temido do que amado, quando se tem de renunciar a um dos dois.",
+   "author": "Nicolau Maquiavel, O Príncipe"
   }
  ]
 }

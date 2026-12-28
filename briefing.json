@@ -1,106 +1,111 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T05:55:00-03:00",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T06:05:00-03:00",
  "news": [
   {
-   "source": "Agência Brasil",
-   "title": "Kassab e Fátima Bezerra entram no ministério",
-   "summary": "Em live no sábado, Lula confirmou Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, chegando a 20 nomes definidos. O PSD deve ganhar mais uma pasta, e os anúncios restantes ficam para a virada do ano."
+   "source": "Folha",
+   "title": "Comércio exterior cresce apesar das tarifas",
+   "summary": "O superávit da balança brasileira chegou a US$ 78,5 bilhões até novembro, alta de 33,6%. A China comprou US$ 101,8 bilhões, cerca de 28,5% de tudo o que o país exportou, compensando o tarifaço americano."
   },
   {
-   "source": "Revista Oeste",
-   "title": "Fachin dá prazo a Mendonça no caso Master",
-   "summary": "O presidente do STF deu cinco dias, contados a partir de 7 de janeiro, para André Mendonça responder ao pedido da PGR que quer tirá-lo da relatoria das investigações sobre o Banco Master. Ainda não há decisão sobre o afastamento."
+   "source": "O Globo",
+   "title": "Fachin descarta acordo com o Congresso",
+   "summary": "O presidente do STF disse que os problemas do caso Master estão dentro do tribunal e que não haverá acordão com o Legislativo. Ele prevê que o plenário decida entre fevereiro e março o que fazer com as suspeitas sobre ministros."
   },
   {
-   "source": "TV Sim Brasil",
-   "title": "Calor extremo recua, mas volta na segunda",
-   "summary": "O painel do Ministério da Saúde caiu de 30 para 4 cidades em risco extremo no sábado, todas no litoral de SP e em Paraty. A projeção é de 450 municípios em calor severo na segunda, e o aviso de grande perigo do Inmet vale até as 18h do dia 28."
+   "source": "Folha",
+   "title": "Plano de governo tem 281 promessas",
+   "summary": "Levantamento sobre o programa do quarto mandato de Lula contou 281 compromissos, mas só 11 trazem metas que podem ser medidas. O restante fica em diretrizes genéricas, difíceis de cobrar."
   },
   {
-   "source": "Revista Oeste",
-   "title": "Frente fria leva temporais ao Sul",
-   "summary": "O Inmet manteve alerta laranja para chuva de até 100 mm, granizo e ventos de até 100 km/h no RS, em SC e no PR. No Sudeste, os termômetros podiam chegar a 41 °C."
-  },
-  {
-   "source": "Gazeta Mercantil",
-   "title": "B3 tem só três pregões até o fim do ano",
-   "summary": "A bolsa opera de segunda a quarta e só reabre em 4 de janeiro. A semana curta concentra Focus, IGP-M, desemprego do IBGE, Caged e a ata do Fed."
-  },
-  {
-   "source": "Lusa",
-   "title": "Zelensky prevê ataque maciço antes do Ano-Novo",
-   "summary": "O presidente ucraniano disse que a Rússia acumula mísseis para os últimos dias do ano. Kiev contabilizou 7.383 violações da trégua de Natal, e novos ataques no sábado mataram ao menos quatro pessoas."
+   "source": "Estadão",
+   "title": "Varejo vê alívio após fim das bets",
+   "summary": "Supermercados tiveram alta real de 5,75% em outubro e 5,98% em novembro, segundo a Abras, e bares e restaurantes cresceram 8,4% em outubro. Dados do IBGE, porém, mostram avanço mais modesto no varejo como um todo."
   },
   {
    "source": "Reuters",
-   "title": "Navio de guerra dos EUA é visto perto de Cuba",
-   "summary": "Passageiros de um cruzeiro filmaram o USS Hershel \"Woody\" Williams a cerca de 12 km da costa cubana na véspera de Natal. O Comando Sul não comentou; Washington mantém o corte de combustível à ilha e Havana atualizou seus planos de defesa."
+   "title": "Ucrânia ataca a Rússia só com mísseis próprios",
+   "summary": "Zelensky disse que forças ucranianas atingiram no domingo uma fábrica de componentes para mísseis em Bryansk usando apenas armas nacionais, como o Neptune e o novo FP-7. O governador local relatou danos a imóveis, sem citar a fábrica."
+  },
+  {
+   "source": "Euronews",
+   "title": "Candidato dos estudantes vence na Sérvia",
+   "summary": "O professor Radomir Saicic, apoiado pelo movimento estudantil, levou a presidência com cerca de 84,7% dos votos, segundo resultados preliminares. O partido de Vucic boicotou a eleição e só um terço do eleitorado compareceu."
+  },
+  {
+   "source": "Euronews",
+   "title": "Tumulto antes de show mata 21 em Camarões",
+   "summary": "Uma correria na entrada de um estádio em Iaundé, antes de um show do rapper francês Tiakola, deixou ao menos 21 mortos no sábado. Na Nigéria, tumultos em distribuições de comida de Natal mataram dezenas nos últimos dias."
+  },
+  {
+   "source": "Morning Star",
+   "title": "Míssil dos houthis mata duas em Riad",
+   "summary": "Destroços de um míssil interceptado sobre a capital saudita mataram duas mulheres e feriram 24 no sábado. A Arábia Saudita atribuiu o ataque aos houthis do Iêmen, apoiados pelo Irã."
   }
  ],
  "insights": [
   {
-   "title": "Focus abre a semana amanhã.",
-   "body": "O boletim sai por volta das 8h25 de segunda, junto com as estatísticas de crédito de novembro do BC. É a última leitura do ano das projeções de inflação, Selic e câmbio."
+   "title": "Focus abre a última semana do ano.",
+   "body": "O boletim sai por volta das 8h25, junto com as estatísticas de crédito de novembro do BC. É a chance final de 2026 para ver como o mercado ajusta as apostas de inflação e Selic."
   },
   {
-   "title": "Desemprego no radar de terça.",
-   "body": "O IBGE divulga às 9h a PNAD do trimestre até novembro; a leitura anterior foi de 5,1%. O IGP-M de dezembro sai às 8h, e o Tesouro publica o resultado do mês."
+   "title": "Balança comercial dá colchão ao câmbio.",
+   "body": "Com superávit de US$ 78,5 bilhões até novembro, a entrada de dólares pelo comércio ajuda a segurar o real numa semana de liquidez baixa. O dado fechado do ano sai no início de janeiro."
   },
   {
-   "title": "Quarta fecha o ano na bolsa.",
-   "body": "No último pregão de 2026 saem o Caged de novembro e, às 16h de Brasília, a ata do Fed. Com Selic em 13,75%, Copom e Fed só voltam a se reunir em 26 e 27 de janeiro."
+   "title": "Terça concentra IGP-M e desemprego.",
+   "body": "O IGP-M de dezembro sai às 8h e a PNAD do trimestre até novembro, às 9h; a leitura anterior de desemprego foi de 5,1%. Na quarta, último pregão do ano, vêm o Caged e a ata do Fed."
   },
   {
-   "title": "Geopolítica pode mexer no dólar.",
-   "body": "O alerta de Zelensky sobre um ataque russo e a presença naval dos EUA perto de Cuba tendem a pesar no petróleo e na busca por proteção numa semana de liquidez baixa."
+   "title": "Sinais da China pesam mais na pauta.",
+   "body": "Com quase 29% das exportações indo para os chineses, dados de atividade e de comércio de Pequim tendem a mexer com minério, petróleo e as ações de commodities na B3."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "apresto",
+   "word": "conchavo",
    "class": "s.m.",
-   "meaning": "preparativo; conjunto de providências e meios reunidos para uma ação, sobretudo militar (mais usado no plural)",
-   "example": "Segundo Zelensky, os aprestos russos indicam um ataque maciço com mísseis nos últimos dias do ano."
+   "meaning": "acordo feito às escondidas entre partes interessadas, em geral para fins pouco lícitos; conluio, arranjo escuso",
+   "example": "Fachin rechaçou qualquer conchavo com o Congresso e disse que o Supremo vai resolver dentro de casa as suspeitas do caso Master."
   },
   {
    "lang": "en",
-   "word": "saber-rattling",
+   "word": "groundswell",
    "class": "n.",
-   "meaning": "exibição ostensiva de força militar como forma de ameaça, sem chegar ao confronto; bravata bélica",
-   "example": "Whether the warship spotted off Cuba is mere saber-rattling or a prelude to action, Havana has already updated its defense plans."
+   "meaning": "onda crescente e espontânea de apoio ou de sentimento popular, que ganha força de baixo para cima",
+   "example": "A groundswell of student-led protest carried a first-time candidate to Serbia's presidency, even with turnout at barely a third."
   }
  ],
  "review": [
   {
    "lang": "en",
-   "word": "countervailing",
-   "meaning": "que contrabalança ou neutraliza o efeito de outra força; compensatório, de contrapartida",
-   "example": "Beijing promised countervailing measures after Trump said he would sign a bill tightening China's access to advanced US AI chips."
+   "word": "saber-rattling",
+   "meaning": "exibição ostensiva de força militar como forma de ameaça, sem chegar ao confronto; bravata bélica",
+   "example": "Whether the warship spotted off Cuba is mere saber-rattling or a prelude to action, Havana has already updated its defense plans."
   },
   {
    "lang": "pt",
-   "word": "desanuviar",
-   "meaning": "dissipar as nuvens; por extensão, aliviar a tensão ou a preocupação, tornar um ambiente mais leve e sereno",
-   "example": "O recuo do petróleo, depois que Trump descartou um ataque imediato ao Irã, ajudou a desanuviar o último pregão antes do Natal."
+   "word": "canícula",
+   "meaning": "período de calor muito intenso; originalmente, a época do ano em que Sírio, estrela da constelação do Cão Maior, nasce junto com o Sol",
+   "example": "Com sensação térmica acima de 44 °C e máximas de 40 °C previstas até sábado, a canícula levou o Rio ao nível 5 de calor pela primeira vez."
   },
   {
    "lang": "en",
-   "word": "eviscerate",
-   "meaning": "esvaziar, tirar a substância ou a força de algo (uma lei, um plano); literalmente, eviscerar",
-   "example": "Independent analysts say last-minute votes in Congress have all but eviscerated Brazil's fiscal package, halving its expected impact."
+   "word": "interregnum",
+   "meaning": "interregno; intervalo entre dois governos ou regimes, período de transição em que o poder ainda não foi plenamente assumido",
+   "example": "During the interregnum before January 1, Lula keeps naming ministers one by one, with Education still left open."
   },
   {
    "lang": "pt",
-   "word": "dissensão",
-   "meaning": "divergência de opiniões ou interesses; desavença, discórdia dentro de um grupo",
-   "example": "A dissensão sobre acordos individuais marcou a cúpula do Mercosul em Montevidéu, encerrada sem consenso."
+   "word": "exação",
+   "meaning": "cobrança de impostos ou tributos, sobretudo quando rigorosa ou excessiva; também exatidão, cuidado minucioso",
+   "example": "Bancos e grandes produtores rurais reagiram ao que chamam de nova exação: a CSLL das instituições financeiras subiria de 20% para 25%."
   }
  ],
- "vocabDay": 24,
+ "vocabDay": 25,
  "quote": {
-  "text": "Quem deseja a paz, prepare-se para a guerra.",
-  "author": "Vegécio, Compêndio da Arte Militar"
+  "text": "Mas quem vigiará os próprios vigilantes?",
+  "author": "Juvenal, Sátiras"
  }
 }
