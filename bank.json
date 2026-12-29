@@ -5243,6 +5243,76 @@
    "class": "adj.",
    "meaning": "de reputação duvidosa; suspeito, equívoco, com um ar de decadência ou ilicitude atraente",
    "example": "The novel opens in a louche nightclub where smugglers and diplomats share the same tables."
+  },
+  {
+   "lang": "pt",
+   "word": "ingerência",
+   "class": "s.f.",
+   "meaning": "intromissão de um Estado em assuntos internos de outro, ou de alguém em área que não lhe compete; interferência indevida",
+   "example": "O Itamaraty tratou o bombardeio de Havana como ingerência inaceitável e pediu o fim imediato das hostilidades."
+  },
+  {
+   "lang": "en",
+   "word": "adventurism",
+   "class": "n.",
+   "meaning": "aventureirismo; disposição de lançar-se a ações arriscadas, sobretudo militares ou políticas, sem medir as consequências",
+   "example": "Critics across Latin America described the strike on Havana as reckless military adventurism that could drag the whole region into crisis."
+  },
+  {
+   "lang": "pt",
+   "word": "desfaçatez",
+   "class": "s.f.",
+   "meaning": "falta de vergonha ou de pudor; descaramento, cinismo de quem age mal sem disfarçar",
+   "example": "Ele negou a reunião com uma desfaçatez que espantou até os próprios aliados."
+  },
+  {
+   "lang": "pt",
+   "word": "conflagração",
+   "class": "s.f.",
+   "meaning": "incêndio de grandes proporções; por extensão, guerra ou conflito generalizado que se alastra",
+   "example": "Diplomatas temem que um incidente isolado no estreito degenere numa conflagração regional."
+  },
+  {
+   "lang": "pt",
+   "word": "fustigar",
+   "class": "v.t.d.",
+   "meaning": "bater com vara ou chicote; por extensão, atacar repetidamente, censurar com dureza, castigar",
+   "example": "A oposição passou a semana a fustigar o ministro pelas promessas não cumpridas."
+  },
+  {
+   "lang": "pt",
+   "word": "acicatar",
+   "class": "v.t.d.",
+   "meaning": "picar com acicate (espora); estimular, incitar, instigar alguém a agir",
+   "example": "A ameaça de perder o cargo acicatou a bancada a votar com o governo."
+  },
+  {
+   "lang": "en",
+   "word": "jingoism",
+   "class": "n.",
+   "meaning": "patriotismo exaltado e agressivo que defende uma política externa belicosa; chauvinismo",
+   "example": "The editorial warned that wartime jingoism was crowding out any serious debate about the costs of intervention."
+  },
+  {
+   "lang": "en",
+   "word": "revanchism",
+   "class": "n.",
+   "meaning": "revanchismo; política que busca recuperar territórios perdidos ou vingar uma derrota anterior",
+   "example": "Analysts read the new defense doctrine as thinly veiled revanchism over the provinces lost a century ago."
+  },
+  {
+   "lang": "en",
+   "word": "démarche",
+   "class": "n.",
+   "meaning": "gestão ou representação diplomática formal, em geral um protesto ou pedido feito oficialmente a outro governo",
+   "example": "The ambassador was summoned and handed a démarche protesting the violation of the country's airspace."
+  },
+  {
+   "lang": "en",
+   "word": "rapprochement",
+   "class": "n.",
+   "meaning": "reaproximação; restabelecimento de relações cordiais entre países ou grupos antes hostis",
+   "example": "The trade deal was hailed as the first step toward a rapprochement after decades of mutual suspicion."
   }
  ],
  "quotes": [
@@ -5857,6 +5927,18 @@
   {
    "text": "É muito mais seguro ser temido do que amado, quando se tem de renunciar a um dos dois.",
    "author": "Nicolau Maquiavel, O Príncipe"
+  },
+  {
+   "text": "A guerra é doce para quem não a experimentou.",
+   "author": "Erasmo de Roterdã, Adágios"
+  },
+  {
+   "text": "Cada qual chama barbárie aquilo que não é de seu costume.",
+   "author": "Michel de Montaigne, Ensaios"
+  },
+  {
+   "text": "Fazem um deserto e chamam-lhe paz.",
+   "author": "Tácito, Agrícola"
   }
  ]
 }
