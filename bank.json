@@ -5313,6 +5313,76 @@
    "class": "n.",
    "meaning": "reaproximação; restabelecimento de relações cordiais entre países ou grupos antes hostis",
    "example": "The trade deal was hailed as the first step toward a rapprochement after decades of mutual suspicion."
+  },
+  {
+   "lang": "pt",
+   "word": "armistício",
+   "class": "s.m.",
+   "meaning": "suspensão das hostilidades acertada entre beligerantes, em geral como etapa para um acordo de paz definitivo",
+   "example": "Se a troca de 1.400 prisioneiros em Belarus correr bem, a trégua prevista para o dia 31 pode abrir caminho para um armistício entre Rússia e Ucrânia."
+  },
+  {
+   "lang": "en",
+   "word": "parley",
+   "class": "n.",
+   "meaning": "conversa ou negociação entre adversários, em geral para discutir trégua ou termos de um acordo",
+   "example": "Trump said Rubio was holding near-daily parleys with Cuban officials, even as Havana's shipyard still smouldered from the strikes."
+  },
+  {
+   "lang": "pt",
+   "word": "plenipotenciário",
+   "class": "adj. e s.m.",
+   "meaning": "que recebe plenos poderes de um governo para negociar ou firmar acordos em seu nome",
+   "example": "O chanceler partiu como plenipotenciário, autorizado a assinar o tratado sem precisar consultar a capital."
+  },
+  {
+   "lang": "pt",
+   "word": "fisiologismo",
+   "class": "s.m.",
+   "meaning": "prática política de apoiar um governo em troca de cargos, verbas e favores, sem compromisso com programa ou ideias",
+   "example": "Críticos enxergam fisiologismo na partilha de ministérios entre partidos que só votam com o Planalto quando recebem cargos."
+  },
+  {
+   "lang": "pt",
+   "word": "aquiescência",
+   "class": "s.f.",
+   "meaning": "ato de consentir ou concordar; anuência, assentimento",
+   "example": "O acordo só avançou com a aquiescência tácita dos credores, que preferiram não contestar as novas condições."
+  },
+  {
+   "lang": "pt",
+   "word": "amainar",
+   "class": "v.",
+   "meaning": "perder a força; abrandar, serenar (diz-se de vento, tempestade, ânimos ou crises)",
+   "example": "Os pescadores só voltaram ao mar quando a tempestade amainou, já perto do anoitecer."
+  },
+  {
+   "lang": "en",
+   "word": "comity",
+   "class": "n.",
+   "meaning": "cortesia e consideração recíprocas entre nações ou instituições, pela qual cada uma reconhece as leis e os atos da outra",
+   "example": "Invoking the principle of comity, the court agreed to enforce the foreign judgment without reopening the case."
+  },
+  {
+   "lang": "en",
+   "word": "captious",
+   "class": "adj.",
+   "meaning": "propenso a apontar defeitos mínimos ou a levantar objeções triviais; implicante, capcioso",
+   "example": "The reviewer's captious remarks about punctuation ignored everything the novel actually achieves."
+  },
+  {
+   "lang": "en",
+   "word": "solipsism",
+   "class": "n.",
+   "meaning": "egocentrismo extremo, incapacidade de enxergar além de si; (filos.) tese de que só o próprio eu existe ou pode ser conhecido",
+   "example": "The memoir drifts into solipsism, treating every historical event as a mere backdrop to the author's career."
+  },
+  {
+   "lang": "en",
+   "word": "apotheosis",
+   "class": "n.",
+   "meaning": "ponto culminante, auge; a forma mais perfeita de algo (originalmente, a elevação de alguém à condição divina)",
+   "example": "The farewell concert was the apotheosis of a career that had spanned four decades."
   }
  ],
  "quotes": [
@@ -5939,6 +6009,18 @@
   {
    "text": "Fazem um deserto e chamam-lhe paz.",
    "author": "Tácito, Agrícola"
+  },
+  {
+   "text": "Os dois guerreiros mais fortes são a paciência e o tempo.",
+   "author": "Liev Tolstói, Guerra e Paz"
+  },
+  {
+   "text": "Prefiro a paz mais injusta à mais justa das guerras.",
+   "author": "Cícero, Cartas aos Familiares"
+  },
+  {
+   "text": "A melhor parte da coragem é a prudência.",
+   "author": "William Shakespeare, Henrique IV, Parte 1"
   }
  ]
 }
