@@ -5383,6 +5383,76 @@
    "class": "n.",
    "meaning": "ponto culminante, auge; a forma mais perfeita de algo (originalmente, a elevação de alguém à condição divina)",
    "example": "The farewell concert was the apotheosis of a career that had spanned four decades."
+  },
+  {
+   "lang": "pt",
+   "word": "esmorecer",
+   "class": "v.",
+   "meaning": "perder o ânimo, a força ou a intensidade; enfraquecer aos poucos, arrefecer",
+   "example": "Depois de meses de saldo positivo, o emprego formal esmoreceu em novembro, com construção e indústria fechando vagas."
+  },
+  {
+   "lang": "en",
+   "word": "doldrums",
+   "class": "n.",
+   "meaning": "estado de estagnação, marasmo ou desânimo; período sem progresso (originalmente, a zona de calmarias equatoriais onde os veleiros ficavam parados)",
+   "example": "After hitting a record in October, the Ibovespa slipped into the doldrums and ended December down almost 6%."
+  },
+  {
+   "lang": "pt",
+   "word": "efeméride",
+   "class": "s.f.",
+   "meaning": "data em que se comemora um acontecimento importante; o próprio fato notável registrado nessa data",
+   "example": "A virada do ano é a efeméride mais universal do calendário, celebrada em quase todos os fusos do planeta."
+  },
+  {
+   "lang": "pt",
+   "word": "aziago",
+   "class": "adj.",
+   "meaning": "que traz ou anuncia desgraça; de mau agouro, infeliz, funesto",
+   "example": "Para os investidores, dezembro foi um mês aziago: a bolsa devolveu boa parte dos ganhos do ano."
+  },
+  {
+   "lang": "pt",
+   "word": "empáfia",
+   "class": "s.f.",
+   "meaning": "orgulho vazio e arrogante; altivez presunçosa, soberba",
+   "example": "O diplomata respondeu com empáfia às perguntas, como se nenhuma delas merecesse resposta séria."
+  },
+  {
+   "lang": "pt",
+   "word": "alvedrio",
+   "class": "s.m.",
+   "meaning": "vontade própria, livre escolha; arbítrio (sobretudo na expressão 'a seu alvedrio')",
+   "example": "O regulamento deixa ao alvedrio de cada gestor a decisão sobre o horário de trabalho da equipe."
+  },
+  {
+   "lang": "en",
+   "word": "impecunious",
+   "class": "adj.",
+   "meaning": "sem dinheiro, com recursos escassos; pobre, necessitado",
+   "example": "The impecunious young composer spent his first winter in Paris copying scores for a living."
+  },
+  {
+   "lang": "en",
+   "word": "rodomontade",
+   "class": "n.",
+   "meaning": "fanfarronice; discurso vaidoso e exagerado de quem se gaba do que não fez ou não fará",
+   "example": "Behind the campaign rodomontade, the candidate's actual programme was surprisingly modest."
+  },
+  {
+   "lang": "en",
+   "word": "palliate",
+   "class": "v.",
+   "meaning": "aliviar sintomas ou efeitos sem atacar a causa; atenuar, disfarçar a gravidade de algo",
+   "example": "Temporary subsidies may palliate the pain of high fuel prices, but they do nothing to fix the supply problem."
+  },
+  {
+   "lang": "en",
+   "word": "halcyon",
+   "class": "adj.",
+   "meaning": "(diz-se de um tempo passado) sereno, próspero e feliz, lembrado com nostalgia",
+   "example": "Veteran traders still talk about the halcyon days when the currency barely moved for months."
   }
  ],
  "quotes": [
@@ -6021,6 +6091,18 @@
   {
    "text": "A melhor parte da coragem é a prudência.",
    "author": "William Shakespeare, Henrique IV, Parte 1"
+  },
+  {
+   "text": "Colhe o dia, confiando o mínimo possível no amanhã.",
+   "author": "Horácio, Odes"
+  },
+  {
+   "text": "O tempo é a minha matéria, o tempo presente, os homens presentes, a vida presente.",
+   "author": "Carlos Drummond de Andrade, Mãos Dadas"
+  },
+  {
+   "text": "A perda não é senão transformação, e na transformação a natureza se compraz.",
+   "author": "Marco Aurélio, Meditações"
   }
  ]
 }

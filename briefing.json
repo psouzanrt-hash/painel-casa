@@ -1,111 +1,111 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T05:45:00-03:00",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T05:55:00-03:00",
  "news": [
   {
-   "source": "O Repórter",
-   "title": "Ibovespa sobe 0,74% e dólar fica em R$ 5,68",
-   "summary": "No penúltimo pregão do ano, o índice fechou aos 168.225 pontos, puxado por Petrobras e Assaí, mesmo com Wall Street em queda. O câmbio terminou praticamente estável, num dia de liquidez fraca."
+   "source": "Estadão",
+   "title": "Ibovespa termina 2026 com alta de 4,33%",
+   "summary": "No último pregão do ano, o índice recuou 0,07%, aos 168.104 pontos, pressionado por petróleo mais barato, preocupação fiscal e a ata do Fed. Dezembro, sozinho, teve perda de 5,74%, e a bolsa fechou bem abaixo do recorde de outubro."
   },
   {
-   "source": "Valor",
-   "title": "Desemprego cai a 5%, o menor da série",
-   "summary": "A taxa do trimestre até novembro recuou de 5,3% para 5%, a mais baixa desde 2012, segundo o IBGE. O país tem 103,8 milhões de ocupados e renda média recorde de R$ 3.843."
+   "source": "Acesse Política",
+   "title": "Dólar fecha o ano a R$ 5,73",
+   "summary": "A moeda americana subiu 0,89% na sessão e encerrou 2026 com valorização de 4,37% sobre o real. Em 2025, havia caído cerca de 11%."
   },
   {
-   "source": "Marcas e Mercados",
-   "title": "IGP-M fecha 2026 com alta de 6,73%",
-   "summary": "O índice da FGV subiu 0,43% em dezembro, desacelerando frente ao 1,24% de novembro. Em 2025, o indicador havia caído 1,05%; os preços ao produtor lideraram a alta deste ano."
-  },
-  {
-   "source": "Gazeta Brasil",
-   "title": "Déficit do governo central encolhe em novembro",
-   "summary": "O Tesouro registrou rombo de R$ 9,1 bilhões no mês, 55% menor que um ano antes, com receitas crescendo mais que as despesas. No acumulado até novembro, o déficit soma R$ 47 bilhões, ou 0,38% do PIB."
+   "source": "DGABC",
+   "title": "Caged fecha 12,7 mil vagas em novembro",
+   "summary": "Foi o primeiro saldo negativo para o mês desde 2020, contra expectativa de cerca de 20 mil vagas criadas; construção e indústria lideraram os cortes, enquanto comércio e serviços contrataram. No ano, o país ainda acumula 1,25 milhão de postos formais."
   },
   {
    "source": "Brasil 247",
-   "title": "Nordeste ganha espaço no novo ministério de Lula",
-   "summary": "Camilo Santana assume a Casa Civil, Rui Costa vai para Minas e Energia e Fátima Bezerra, para o Ministério das Mulheres. Segundo a Folha, Lula já confirmou 20 nomes para o quarto mandato."
+   "title": "Dívida bruta sobe a 83,6% do PIB",
+   "summary": "O setor público consolidado teve déficit primário de R$ 12,4 bilhões em novembro, um pouco menor que um ano antes. A conta de juros chegou a R$ 1,23 trilhão em 12 meses, e a dívida atingiu o maior nível desde março de 2021."
   },
   {
-   "source": "ABC News",
-   "title": "Na ONU, EUA defendem ataque e Cuba fala em ilegalidade",
-   "summary": "No Conselho de Segurança, o embaixador americano chamou os bombardeios de ação limitada e focada, enquanto o representante cubano os classificou de ilegais e sem provocação. Trump disse que Rubio já entregou a Havana os termos de Washington."
+   "source": "Misto Brasil",
+   "title": "Lula fecha ministério com 41 pastas",
+   "summary": "O presidente anunciou mais 21 nomes, entre eles Rafael Fonteles na Educação, Jorge Viana no Meio Ambiente e Renan Filho nos Transportes. A posse da nova equipe está marcada para 5 de janeiro."
   },
   {
-   "source": "Metrópoles",
-   "title": "Rússia e Ucrânia trocam 1.400 prisioneiros",
-   "summary": "A permuta, de 700 de cada lado, acontece hoje e amanhã em território de Belarus, segundo Trump, que a chamou de a maior da guerra. Ele anunciou ainda uma nova trégua a partir da madrugada do dia 31, no horário de Moscou."
+   "source": "O Povo",
+   "title": "Ata do Fed mantém porta aberta a novas altas",
+   "summary": "O documento reforçou a preocupação com a inflação persistente nos EUA e mostrou que dois dirigentes chegaram a considerar alta de 0,5 ponto em dezembro. A leitura do mercado é que os juros americanos podem subir de novo em 2027."
   },
   {
-   "source": "Iran International",
-   "title": "Irã diz que três petroleiros bateram em minas em Ormuz",
-   "summary": "A Guarda Revolucionária afirmou que os navios explodiram e pegaram fogo ao cruzar o estreito, apesar da escolta aérea americana. A OMI já contabiliza 187 incidentes marítimos e 32 marinheiros mortos desde o início da guerra."
+   "source": "Antigua News",
+   "title": "Cuba nega negociar com os EUA após ataque",
+   "summary": "Trump disse que Rubio tem tido conversas muito boas com Havana, mas o vice-chanceler cubano falou apenas em contatos de rotina, sem negociação estruturada. A Caricom lamentou o bombardeio e se ofereceu para mediar."
+  },
+  {
+   "source": "Kyiv Independent",
+   "title": "Rússia e Ucrânia trocam 350 prisioneiros cada",
+   "summary": "A primeira etapa da troca de fim de ano ocorreu na fronteira com Belarus, e outra leva igual deve ser liberada hoje. Uma terceira etapa está prevista para 7 de janeiro."
   }
  ],
  "insights": [
   {
-   "title": "Hoje é o último pregão de 2026.",
-   "body": "A B3 não abre nos dias 31 e 1º e só retoma os negócios na segunda, 4 de janeiro. Com volume baixo, qualquer notícia de fora pode pesar mais que o habitual no fechamento do ano."
+   "title": "Bolsa fechada até segunda.",
+   "body": "A B3 não abre hoje nem amanhã e retoma os negócios em 4 de janeiro. O Ibovespa encerra 2026 com alta modesta, depois de um dezembro que apagou parte dos ganhos do ano."
   },
   {
-   "title": "Caged e contas públicas fecham a agenda.",
-   "body": "O Ministério do Trabalho divulga o Caged de novembro às 10h30, e o BC publica as estatísticas fiscais do setor público. Depois do desemprego de 5%, o mercado quer ver se a geração de vagas formais segue firme."
+   "title": "Emprego formal perde fôlego.",
+   "body": "O Caged negativo de novembro, logo após o desemprego mínimo de 5%, sugere que os juros altos começam a pesar sobre as contratações. Construção e indústria são os setores a observar no início de 2027."
   },
   {
-   "title": "Ata do Fed sai às 16h.",
-   "body": "O documento da reunião de 8 e 9 de dezembro deve dar pistas sobre o ritmo dos juros americanos em 2027, tema que já mexe com o dólar no mundo todo."
+   "title": "Fed duro sustenta o dólar.",
+   "body": "A sinalização de mais altas de juros nos EUA em 2027 tende a manter o dólar forte frente a moedas emergentes. Isso ajuda a explicar por que o real perdeu terreno neste ano."
   },
   {
-   "title": "Dezembro decide a meta fiscal.",
-   "body": "O déficit acumulado até novembro ficou em R$ 47 bilhões, e o resultado de dezembro, que costuma trazer receitas extraordinárias, dirá se o ano fecha dentro do intervalo da meta."
+   "title": "Trégua de Ano-Novo em teste.",
+   "body": "A segunda etapa da troca de prisioneiros acontece hoje, junto com a trégua anunciada para a virada. O cumprimento das duas será um termômetro para as negociações de janeiro."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "armistício",
-   "class": "s.m.",
-   "meaning": "suspensão das hostilidades acertada entre beligerantes, em geral como etapa para um acordo de paz definitivo",
-   "example": "Se a troca de 1.400 prisioneiros em Belarus correr bem, a trégua prevista para o dia 31 pode abrir caminho para um armistício entre Rússia e Ucrânia."
+   "word": "esmorecer",
+   "class": "v.",
+   "meaning": "perder o ânimo, a força ou a intensidade; enfraquecer aos poucos, arrefecer",
+   "example": "Depois de meses de saldo positivo, o emprego formal esmoreceu em novembro, com construção e indústria fechando vagas."
   },
   {
    "lang": "en",
-   "word": "parley",
+   "word": "doldrums",
    "class": "n.",
-   "meaning": "conversa ou negociação entre adversários, em geral para discutir trégua ou termos de um acordo",
-   "example": "Trump said Rubio was holding near-daily parleys with Cuban officials, even as Havana's shipyard still smouldered from the strikes."
+   "meaning": "estado de estagnação, marasmo ou desânimo; período sem progresso (originalmente, a zona de calmarias equatoriais onde os veleiros ficavam parados)",
+   "example": "After hitting a record in October, the Ibovespa slipped into the doldrums and ended December down almost 6%."
   }
  ],
  "review": [
   {
-   "lang": "pt",
-   "word": "ingerência",
-   "meaning": "intromissão de um Estado em assuntos internos de outro, ou de alguém em área que não lhe compete; interferência indevida",
-   "example": "O Itamaraty tratou o bombardeio de Havana como ingerência inaceitável e pediu o fim imediato das hostilidades."
-  },
-  {
    "lang": "en",
-   "word": "saber-rattling",
-   "meaning": "exibição ostensiva de força militar como forma de ameaça, sem chegar ao confronto; bravata bélica",
-   "example": "Whether the warship spotted off Cuba is mere saber-rattling or a prelude to action, Havana has already updated its defense plans."
+   "word": "parley",
+   "meaning": "conversa ou negociação entre adversários, em geral para discutir trégua ou termos de um acordo",
+   "example": "Trump said Rubio was holding near-daily parleys with Cuban officials, even as Havana's shipyard still smouldered from the strikes."
   },
   {
    "lang": "pt",
-   "word": "carestia",
-   "meaning": "custo de vida elevado; alta generalizada e persistente dos preços, que encarece os bens de consumo",
-   "example": "Passagens aéreas, energia e carnes mais caras devem dar à prévia da inflação de dezembro um ar de carestia de fim de ano."
+   "word": "conchavo",
+   "meaning": "acordo feito às escondidas entre partes interessadas, em geral para fins pouco lícitos; conluio, arranjo escuso",
+   "example": "Fachin rechaçou qualquer conchavo com o Congresso e disse que o Supremo vai resolver dentro de casa as suspeitas do caso Master."
   },
   {
    "lang": "en",
-   "word": "bellicose",
-   "meaning": "belicoso; inclinado à guerra ou ao confronto, agressivo no tom ou nas ações",
-   "example": "Tehran's bellicose response to the drone strike in Iraq pushed Brent crude close to US$ 94 a barrel."
+   "word": "purview",
+   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
+   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
+  },
+  {
+   "lang": "pt",
+   "word": "comedimento",
+   "meaning": "moderação, contenção; qualidade de quem age ou fala com prudência e sem exageros",
+   "example": "Num comunicado marcado pelo comedimento, o Copom manteve a Selic em 13,75% e evitou sinalizar quando os cortes devem voltar."
   }
  ],
- "vocabDay": 27,
+ "vocabDay": 28,
  "quote": {
-  "text": "Os dois guerreiros mais fortes são a paciência e o tempo.",
-  "author": "Liev Tolstói, Guerra e Paz"
+  "text": "Colhe o dia, confiando o mínimo possível no amanhã.",
+  "author": "Horácio, Odes"
  }
 }
