@@ -448,6 +448,22 @@
    "class": "n.",
    "meaning": "estado de estagnação, marasmo ou desânimo; período sem progresso (originalmente, a zona de calmarias equatoriais onde os veleiros ficavam parados)",
    "example": "After hitting a record in October, the Ibovespa slipped into the doldrums and ended December down almost 6%."
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "pt",
+   "word": "paulatino",
+   "class": "adj.",
+   "meaning": "que se faz pouco a pouco, de modo lento e gradual; progressivo",
+   "example": "Ao reduzir o desconto na gasolina de R$ 0,89 para R$ 0,79 por litro, o governo sinaliza uma retirada paulatina do subsídio."
+  },
+  {
+   "date": "2027-01-01",
+   "lang": "en",
+   "word": "liminal",
+   "class": "adj.",
+   "meaning": "relativo a um limiar; que está num estado de transição, entre uma condição e outra",
+   "example": "The 48-hour New Year truce left the front line in a liminal state, no longer full-scale war but nowhere near peace."
   }
  ]
 }

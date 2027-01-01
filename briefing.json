@@ -1,111 +1,111 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T05:55:00-03:00",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T05:55:00-03:00",
  "news": [
   {
-   "source": "Estadão",
-   "title": "Ibovespa termina 2026 com alta de 4,33%",
-   "summary": "No último pregão do ano, o índice recuou 0,07%, aos 168.104 pontos, pressionado por petróleo mais barato, preocupação fiscal e a ata do Fed. Dezembro, sozinho, teve perda de 5,74%, e a bolsa fechou bem abaixo do recorde de outubro."
+   "source": "CNN Brasil",
+   "title": "Salário mínimo de R$ 1.743 passa a valer",
+   "summary": "O novo piso entra em vigor hoje, com alta de R$ 122, ou 7,5%, sobre os R$ 1.621 de 2026. O cálculo soma a inflação pelo INPC de 4,89% a um ganho real de 2,5%, o teto da regra atual."
   },
   {
-   "source": "Acesse Política",
-   "title": "Dólar fecha o ano a R$ 5,73",
-   "summary": "A moeda americana subiu 0,89% na sessão e encerrou 2026 com valorização de 4,37% sobre o real. Em 2025, havia caído cerca de 11%."
+   "source": "Mercado&Consumo",
+   "title": "Desconto na gasolina vai até 31 de janeiro, menor",
+   "summary": "Decreto publicado no Diário Oficial estende o alívio federal sobre a gasolina, mas reduz o desconto de R$ 0,89 para R$ 0,79 por litro. O governo cita riscos de oferta e estima custo de R$ 1,78 bilhão no mês."
   },
   {
-   "source": "DGABC",
-   "title": "Caged fecha 12,7 mil vagas em novembro",
-   "summary": "Foi o primeiro saldo negativo para o mês desde 2020, contra expectativa de cerca de 20 mil vagas criadas; construção e indústria lideraram os cortes, enquanto comércio e serviços contrataram. No ano, o país ainda acumula 1,25 milhão de postos formais."
+   "source": "ClicRDC",
+   "title": "Brasil contesta tarifa dos EUA sobre aviões",
+   "summary": "O governo enviou nota ao escritório comercial americano contra a proposta de taxar em 10% as aeronaves importadas, argumentando que a medida prejudicaria companhias e passageiros dos EUA. Uma audiência pública sobre o tema está marcada para 14 de janeiro."
   },
   {
-   "source": "Brasil 247",
-   "title": "Dívida bruta sobe a 83,6% do PIB",
-   "summary": "O setor público consolidado teve déficit primário de R$ 12,4 bilhões em novembro, um pouco menor que um ano antes. A conta de juros chegou a R$ 1,23 trilhão em 12 meses, e a dívida atingiu o maior nível desde março de 2021."
+   "source": "ClicRDC",
+   "title": "Posse do novo governo será na terça, dia 5",
+   "summary": "Com os 41 ministérios definidos, Lula toma posse do quarto mandato em 5 de janeiro, a primeira posse presidencial fora do dia 1º. O PT ficou com 18 pastas, e nomes como Haddad, Marina Silva e Simone Tebet deixam o primeiro escalão."
   },
   {
-   "source": "Misto Brasil",
-   "title": "Lula fecha ministério com 41 pastas",
-   "summary": "O presidente anunciou mais 21 nomes, entre eles Rafael Fonteles na Educação, Jorge Viana no Meio Ambiente e Renan Filho nos Transportes. A posse da nova equipe está marcada para 5 de janeiro."
+   "source": "Al Jazeera",
+   "title": "Trégua de Ano-Novo começa com troca de 700 presos",
+   "summary": "Rússia e Ucrânia iniciaram um cessar-fogo de 48 horas mediado pelos EUA e trocaram 350 prisioneiros cada, em Belarus. Moscou acusou Kiev de 420 violações, e uma nova troca de 500 presos por lado está prevista para perto de 7 de janeiro."
   },
   {
-   "source": "O Povo",
-   "title": "Ata do Fed mantém porta aberta a novas altas",
-   "summary": "O documento reforçou a preocupação com a inflação persistente nos EUA e mostrou que dois dirigentes chegaram a considerar alta de 0,5 ponto em dezembro. A leitura do mercado é que os juros americanos podem subir de novo em 2027."
+   "source": "AP",
+   "title": "Cuba põe tanques nas ruas de Havana",
+   "summary": "Três dias após o ataque americano a um estaleiro naval, o Exército cubano reforçou a presença em pontos como a Praça da Revolução. Havana rompeu os laços diplomáticos que restavam com Washington e mandou os diplomatas dos EUA deixarem o país."
   },
   {
-   "source": "Antigua News",
-   "title": "Cuba nega negociar com os EUA após ataque",
-   "summary": "Trump disse que Rubio tem tido conversas muito boas com Havana, mas o vice-chanceler cubano falou apenas em contatos de rotina, sem negociação estruturada. A Caricom lamentou o bombardeio e se ofereceu para mediar."
+   "source": "GlobalEye24",
+   "title": "Wall Street fecha 2026 com alta de cerca de 6%",
+   "summary": "O S&P 500 caiu perto de 1% no último pregão, mas garantiu o quarto ano seguido de ganho, o mais fraco desde 2022. Dow Jones e Nasdaq também recuaram na sessão final, pressionados pela perspectiva de juros mais altos nos EUA."
   },
   {
-   "source": "Kyiv Independent",
-   "title": "Rússia e Ucrânia trocam 350 prisioneiros cada",
-   "summary": "A primeira etapa da troca de fim de ano ocorreu na fronteira com Belarus, e outra leva igual deve ser liberada hoje. Uma terceira etapa está prevista para 7 de janeiro."
+   "source": "Itatiaia",
+   "title": "Mundo recebe 2027 com fogos",
+   "summary": "Países da Ásia e da Oceania, como Austrália, China e Filipinas, foram os primeiros a entrar no novo ano, com queimas de fogos em Sydney, Hong Kong e Bangcoc. As festas ocorreram sob a tensão em torno de Cuba e da trégua frágil na Ucrânia."
   }
  ],
  "insights": [
   {
-   "title": "Bolsa fechada até segunda.",
-   "body": "A B3 não abre hoje nem amanhã e retoma os negócios em 4 de janeiro. O Ibovespa encerra 2026 com alta modesta, depois de um dezembro que apagou parte dos ganhos do ano."
+   "title": "Mínimo novo corrige benefícios.",
+   "body": "O reajuste de 7,5% chega também a aposentadorias do INSS, ao BPC e ao seguro-desemprego, e a contribuição do MEI sobe de R$ 81,05 para R$ 87,15. Os primeiros pagamentos com o novo valor saem a partir de 26 de janeiro."
   },
   {
-   "title": "Emprego formal perde fôlego.",
-   "body": "O Caged negativo de novembro, logo após o desemprego mínimo de 5%, sugere que os juros altos começam a pesar sobre as contratações. Construção e indústria são os setores a observar no início de 2027."
+   "title": "Feriado mundial nos mercados.",
+   "body": "Bolsas no Brasil e nos EUA não abrem hoje; a B3 só volta na segunda, 4 de janeiro. A primeira semana do ano começa com o dólar em alta e a expectativa de juros americanos mais altos."
   },
   {
-   "title": "Fed duro sustenta o dólar.",
-   "body": "A sinalização de mais altas de juros nos EUA em 2027 tende a manter o dólar forte frente a moedas emergentes. Isso ajuda a explicar por que o real perdeu terreno neste ano."
+   "title": "Subsídio em retirada gradual.",
+   "body": "O desconto menor na gasolina indica que o governo pretende sair do incentivo aos poucos. Se o petróleo seguir caro, fevereiro pode trazer reajuste nas bombas."
   },
   {
-   "title": "Trégua de Ano-Novo em teste.",
-   "body": "A segunda etapa da troca de prisioneiros acontece hoje, junto com a trégua anunciada para a virada. O cumprimento das duas será um termômetro para as negociações de janeiro."
+   "title": "Janeiro testa a diplomacia.",
+   "body": "Há uma nova troca de prisioneiros e uma trégua de Natal ortodoxo, de 6 a 8 de janeiro, no calendário da guerra na Ucrânia. No Caribe, a reação de Cuba ao ataque americano segue como foco de risco regional."
   }
  ],
  "words": [
   {
    "lang": "pt",
+   "word": "paulatino",
+   "class": "adj.",
+   "meaning": "que se faz pouco a pouco, de modo lento e gradual; progressivo",
+   "example": "Ao reduzir o desconto na gasolina de R$ 0,89 para R$ 0,79 por litro, o governo sinaliza uma retirada paulatina do subsídio."
+  },
+  {
+   "lang": "en",
+   "word": "liminal",
+   "class": "adj.",
+   "meaning": "relativo a um limiar; que está num estado de transição, entre uma condição e outra",
+   "example": "The 48-hour New Year truce left the front line in a liminal state, no longer full-scale war but nowhere near peace."
+  }
+ ],
+ "review": [
+  {
+   "lang": "pt",
    "word": "esmorecer",
-   "class": "v.",
    "meaning": "perder o ânimo, a força ou a intensidade; enfraquecer aos poucos, arrefecer",
    "example": "Depois de meses de saldo positivo, o emprego formal esmoreceu em novembro, com construção e indústria fechando vagas."
   },
   {
    "lang": "en",
-   "word": "doldrums",
-   "class": "n.",
-   "meaning": "estado de estagnação, marasmo ou desânimo; período sem progresso (originalmente, a zona de calmarias equatoriais onde os veleiros ficavam parados)",
-   "example": "After hitting a record in October, the Ibovespa slipped into the doldrums and ended December down almost 6%."
-  }
- ],
- "review": [
-  {
-   "lang": "en",
-   "word": "parley",
-   "meaning": "conversa ou negociação entre adversários, em geral para discutir trégua ou termos de um acordo",
-   "example": "Trump said Rubio was holding near-daily parleys with Cuban officials, even as Havana's shipyard still smouldered from the strikes."
+   "word": "adventurism",
+   "meaning": "aventureirismo; disposição de lançar-se a ações arriscadas, sobretudo militares ou políticas, sem medir as consequências",
+   "example": "Critics across Latin America described the strike on Havana as reckless military adventurism that could drag the whole region into crisis."
   },
   {
    "lang": "pt",
-   "word": "conchavo",
-   "meaning": "acordo feito às escondidas entre partes interessadas, em geral para fins pouco lícitos; conluio, arranjo escuso",
-   "example": "Fachin rechaçou qualquer conchavo com o Congresso e disse que o Supremo vai resolver dentro de casa as suspeitas do caso Master."
+   "word": "canícula",
+   "meaning": "período de calor muito intenso; originalmente, a época do ano em que Sírio, estrela da constelação do Cão Maior, nasce junto com o Sol",
+   "example": "Com sensação térmica acima de 44 °C e máximas de 40 °C previstas até sábado, a canícula levou o Rio ao nível 5 de calor pela primeira vez."
   },
   {
    "lang": "en",
-   "word": "purview",
-   "meaning": "alçada, âmbito; o alcance da autoridade, da competência ou da responsabilidade de alguém ou de um órgão",
-   "example": "Under the proposal backed by two justices, injunctions suspending acts of the President would fall within the purview of the full Supreme Court."
-  },
-  {
-   "lang": "pt",
-   "word": "comedimento",
-   "meaning": "moderação, contenção; qualidade de quem age ou fala com prudência e sem exageros",
-   "example": "Num comunicado marcado pelo comedimento, o Copom manteve a Selic em 13,75% e evitou sinalizar quando os cortes devem voltar."
+   "word": "emasculate",
+   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
+   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
   }
  ],
- "vocabDay": 28,
+ "vocabDay": 29,
  "quote": {
-  "text": "Colhe o dia, confiando o mínimo possível no amanhã.",
-  "author": "Horácio, Odes"
+  "text": "Esteja em guerra com seus vícios, em paz com seus vizinhos, e que cada Ano-Novo o encontre um homem melhor.",
+  "author": "Benjamin Franklin, Almanaque do Pobre Ricardo"
  }
 }

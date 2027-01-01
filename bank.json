@@ -5453,6 +5453,76 @@
    "class": "adj.",
    "meaning": "(diz-se de um tempo passado) sereno, próspero e feliz, lembrado com nostalgia",
    "example": "Veteran traders still talk about the halcyon days when the currency barely moved for months."
+  },
+  {
+   "lang": "pt",
+   "word": "paulatino",
+   "class": "adj.",
+   "meaning": "que se faz pouco a pouco, de modo lento e gradual; progressivo",
+   "example": "Ao reduzir o desconto na gasolina de R$ 0,89 para R$ 0,79 por litro, o governo sinaliza uma retirada paulatina do subsídio."
+  },
+  {
+   "lang": "en",
+   "word": "liminal",
+   "class": "adj.",
+   "meaning": "relativo a um limiar; que está num estado de transição, entre uma condição e outra",
+   "example": "The 48-hour New Year truce left the front line in a liminal state, no longer full-scale war but nowhere near peace."
+  },
+  {
+   "lang": "pt",
+   "word": "vicejar",
+   "class": "v.",
+   "meaning": "crescer com viço; florescer, prosperar, desenvolver-se com vigor",
+   "example": "Com crédito farto e juros baixos, pequenos negócios costumam vicejar nas periferias das grandes cidades."
+  },
+  {
+   "lang": "pt",
+   "word": "malograr",
+   "class": "v.",
+   "meaning": "não ter êxito; frustrar-se, fracassar (ou fazer fracassar um plano, um esforço)",
+   "example": "A negociação malogrou na última hora, quando uma das partes voltou atrás no que havia prometido."
+  },
+  {
+   "lang": "pt",
+   "word": "despiciendo",
+   "class": "adj.",
+   "meaning": "que pode ser desprezado; irrelevante, dispensável, de pouca importância",
+   "example": "Não é despiciendo lembrar que a lei exige a publicação do edital com trinta dias de antecedência."
+  },
+  {
+   "lang": "pt",
+   "word": "auspício",
+   "class": "s.m.",
+   "meaning": "presságio, indício do que está por vir; no plural, patrocínio, proteção (sob os auspícios de)",
+   "example": "O acordo foi assinado sob os auspícios das Nações Unidas, num encontro em Genebra."
+  },
+  {
+   "lang": "en",
+   "word": "minatory",
+   "class": "adj.",
+   "meaning": "ameaçador; que expressa ou encerra uma ameaça",
+   "example": "The ambassador's minatory tone left little doubt that sanctions would follow if talks collapsed."
+  },
+  {
+   "lang": "en",
+   "word": "roil",
+   "class": "v.",
+   "meaning": "agitar, perturbar; lançar em turbulência ou confusão (mercados, águas, um ambiente)",
+   "example": "Fresh tariff threats roiled currency markets, sending emerging-market currencies sharply lower."
+  },
+  {
+   "lang": "en",
+   "word": "fillip",
+   "class": "n.",
+   "meaning": "estímulo, impulso; algo que dá novo ânimo ou reforço a uma atividade",
+   "example": "A surprise rate cut gave the housing market a welcome fillip after months of sluggish sales."
+  },
+  {
+   "lang": "en",
+   "word": "lodestar",
+   "class": "n.",
+   "meaning": "estrela-guia; princípio ou referência que orienta decisões e condutas",
+   "example": "For decades, price stability has been the lodestar of the central bank's policy."
   }
  ],
  "quotes": [
@@ -6103,6 +6173,18 @@
   {
    "text": "A perda não é senão transformação, e na transformação a natureza se compraz.",
    "author": "Marco Aurélio, Meditações"
+  },
+  {
+   "text": "Esteja em guerra com seus vícios, em paz com seus vizinhos, e que cada Ano-Novo o encontre um homem melhor.",
+   "author": "Benjamin Franklin, Almanaque do Pobre Ricardo"
+  },
+  {
+   "text": "Enquanto há vida, há esperança.",
+   "author": "Cícero, Cartas a Ático"
+  },
+  {
+   "text": "Cada homem traz em si a forma inteira da condição humana.",
+   "author": "Michel de Montaigne, Ensaios"
   }
  ]
 }
