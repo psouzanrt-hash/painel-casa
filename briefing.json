@@ -1,111 +1,111 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T05:55:00-03:00",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T05:42:31-03:00",
  "news": [
   {
-   "source": "CNN Brasil",
-   "title": "Salário mínimo de R$ 1.743 passa a valer",
-   "summary": "O novo piso entra em vigor hoje, com alta de R$ 122, ou 7,5%, sobre os R$ 1.621 de 2026. O cálculo soma a inflação pelo INPC de 4,89% a um ganho real de 2,5%, o teto da regra atual."
-  },
-  {
-   "source": "Mercado&Consumo",
-   "title": "Desconto na gasolina vai até 31 de janeiro, menor",
-   "summary": "Decreto publicado no Diário Oficial estende o alívio federal sobre a gasolina, mas reduz o desconto de R$ 0,89 para R$ 0,79 por litro. O governo cita riscos de oferta e estima custo de R$ 1,78 bilhão no mês."
-  },
-  {
-   "source": "ClicRDC",
-   "title": "Brasil contesta tarifa dos EUA sobre aviões",
-   "summary": "O governo enviou nota ao escritório comercial americano contra a proposta de taxar em 10% as aeronaves importadas, argumentando que a medida prejudicaria companhias e passageiros dos EUA. Uma audiência pública sobre o tema está marcada para 14 de janeiro."
-  },
-  {
-   "source": "ClicRDC",
-   "title": "Posse do novo governo será na terça, dia 5",
-   "summary": "Com os 41 ministérios definidos, Lula toma posse do quarto mandato em 5 de janeiro, a primeira posse presidencial fora do dia 1º. O PT ficou com 18 pastas, e nomes como Haddad, Marina Silva e Simone Tebet deixam o primeiro escalão."
-  },
-  {
    "source": "Al Jazeera",
-   "title": "Trégua de Ano-Novo começa com troca de 700 presos",
-   "summary": "Rússia e Ucrânia iniciaram um cessar-fogo de 48 horas mediado pelos EUA e trocaram 350 prisioneiros cada, em Belarus. Moscou acusou Kiev de 420 violações, e uma nova troca de 500 presos por lado está prevista para perto de 7 de janeiro."
+   "title": "EUA e Israel voltam a bombardear o Irã",
+   "summary": "Uma nova ofensiva conjunta atingiu alvos em 11 cidades iranianas, incluindo Teerã e Mashhad, e a instalação nuclear de Fordow, sem risco radiológico segundo Teerã. O Irã revidou com mísseis contra Israel e ameaçou bloquear petroleiros nos terminais do Golfo."
   },
   {
-   "source": "AP",
-   "title": "Cuba põe tanques nas ruas de Havana",
-   "summary": "Três dias após o ataque americano a um estaleiro naval, o Exército cubano reforçou a presença em pontos como a Praça da Revolução. Havana rompeu os laços diplomáticos que restavam com Washington e mandou os diplomatas dos EUA deixarem o país."
+   "source": "TV Sim Brasil",
+   "title": "Brasília se prepara para a posse de terça",
+   "summary": "Lula assume o quarto mandato em 5 de janeiro, às 9h30, no Congresso, a primeira posse presidencial fora do dia 1º em mais de três décadas. A Esplanada dos Ministérios fica fechada ao trânsito até o dia 6, e a programação inclui shows gratuitos."
   },
   {
-   "source": "GlobalEye24",
-   "title": "Wall Street fecha 2026 com alta de cerca de 6%",
-   "summary": "O S&P 500 caiu perto de 1% no último pregão, mas garantiu o quarto ano seguido de ganho, o mais fraco desde 2022. Dow Jones e Nasdaq também recuaram na sessão final, pressionados pela perspectiva de juros mais altos nos EUA."
+   "source": "Plantão Brasil",
+   "title": "Governadores assumem na quarta com contas no vermelho",
+   "summary": "Os 27 governadores eleitos tomam posse em 6 de janeiro, e ao menos seis estados, entre eles Minas, Rio, Bahia e Rio Grande do Sul, projetam déficit em 2027. Em Minas, o rombo pode chegar a R$ 14 bilhões."
   },
   {
-   "source": "Itatiaia",
-   "title": "Mundo recebe 2027 com fogos",
-   "summary": "Países da Ásia e da Oceania, como Austrália, China e Filipinas, foram os primeiros a entrar no novo ano, com queimas de fogos em Sydney, Hong Kong e Bangcoc. As festas ocorreram sob a tensão em torno de Cuba e da trégua frágil na Ucrânia."
+   "source": "SpaceMoney",
+   "title": "Veto na LDO estende bloqueios a outros Poderes",
+   "summary": "Lula vetou o trecho que reservava só ao Executivo o contingenciamento de despesas para cumprir a meta fiscal, que prevê superávit de R$ 73,2 bilhões em 2027. O Congresso só poderá analisar o veto a partir de fevereiro."
+  },
+  {
+   "source": "Campo Grande News",
+   "title": "Licença-paternidade dobra para 10 dias",
+   "summary": "A ampliação, prevista em lei de 2026, vale desde 1º de janeiro e deve chegar a 15 dias em 2028. O ano também começa com jornada máxima de 42 horas semanais, que cai para 40 horas em dezembro."
+  },
+  {
+   "source": "TV Sim Brasil",
+   "title": "Saúde e finanças lideram metas para 2027",
+   "summary": "Pesquisa do Instituto Nexus mostra que 88% dos brasileiros querem mudar algo na vida neste ano. Melhorar hábitos de saúde (74%) e organizar as contas (73%) são os planos mais citados."
+  },
+  {
+   "source": "O Tempo",
+   "title": "EUA avaliam nova onda de ataques a Cuba",
+   "summary": "Segundo o Wall Street Journal, Washington posiciona equipamentos para uma possível segunda rodada de bombardeios após o ataque a um estaleiro naval em Havana. Trump ainda não decidiu e diz que todas as opções estão abertas."
+  },
+  {
+   "source": "CP24",
+   "title": "Trump eleva tarifa sobre carros do Canadá para 35%",
+   "summary": "Decreto assinado na véspera do Ano-Novo sobe de 25% para 35% a tarifa sobre veículos e autopeças canadenses. O premiê Mark Carney chamou a medida de injustificada e estima impacto sobre 125 mil empregos no setor."
   }
  ],
  "insights": [
   {
-   "title": "Mínimo novo corrige benefícios.",
-   "body": "O reajuste de 7,5% chega também a aposentadorias do INSS, ao BPC e ao seguro-desemprego, e a contribuição do MEI sobe de R$ 81,05 para R$ 87,15. Os primeiros pagamentos com o novo valor saem a partir de 26 de janeiro."
+   "title": "Petróleo sob nova pressão.",
+   "body": "O Brent fechou quinta a US$ 90,33, alta de 7,1%, antes da nova ofensiva no Irã, e os contratos futuros só reabrem domingo à noite. Com Ormuz fechado, a alta tende a chegar aos combustíveis e complica a retirada do desconto na gasolina."
   },
   {
-   "title": "Feriado mundial nos mercados.",
-   "body": "Bolsas no Brasil e nos EUA não abrem hoje; a B3 só volta na segunda, 4 de janeiro. A primeira semana do ano começa com o dólar em alta e a expectativa de juros americanos mais altos."
+   "title": "Semana de posses em Brasília.",
+   "body": "Presidente na terça e governadores na quarta: a largada dos mandatos deve trazer anúncios de equipe e de prioridades. Nos estados, o tema central é o ajuste de contas deficitárias."
   },
   {
-   "title": "Subsídio em retirada gradual.",
-   "body": "O desconto menor na gasolina indica que o governo pretende sair do incentivo aos poucos. Se o petróleo seguir caro, fevereiro pode trazer reajuste nas bombas."
+   "title": "Agenda econômica volta na segunda.",
+   "body": "A B3 reabre em 4 de janeiro; na semana saem o IPP (dia 6) e a produção industrial (dia 7). O IPCA que fecha a inflação de 2026 sai em 12 de janeiro, e o Copom decide a Selic, hoje em 13,75%, no dia 27."
   },
   {
-   "title": "Janeiro testa a diplomacia.",
-   "body": "Há uma nova troca de prisioneiros e uma trégua de Natal ortodoxo, de 6 a 8 de janeiro, no calendário da guerra na Ucrânia. No Caribe, a reação de Cuba ao ataque americano segue como foco de risco regional."
+   "title": "Meta fiscal com régua mais larga.",
+   "body": "Com o veto na LDO, Legislativo, Judiciário e Ministério Público também podem ter despesas bloqueadas se a arrecadação decepcionar. A meta de 2027 admite superávit entre R$ 36,6 bilhões e R$ 109,8 bilhões."
   }
  ],
  "words": [
   {
    "lang": "pt",
-   "word": "paulatino",
+   "word": "infausto",
    "class": "adj.",
-   "meaning": "que se faz pouco a pouco, de modo lento e gradual; progressivo",
-   "example": "Ao reduzir o desconto na gasolina de R$ 0,89 para R$ 0,79 por litro, o governo sinaliza uma retirada paulatina do subsídio."
+   "meaning": "de mau agouro; que traz ou anuncia desgraça; funesto, desditoso",
+   "example": "O primeiro fim de semana de 2027 começou infausto no Oriente Médio, com novos bombardeios sobre o Irã e mísseis disparados em resposta contra Israel."
   },
   {
    "lang": "en",
-   "word": "liminal",
+   "word": "portentous",
    "class": "adj.",
-   "meaning": "relativo a um limiar; que está num estado de transição, entre uma condição e outra",
-   "example": "The 48-hour New Year truce left the front line in a liminal state, no longer full-scale war but nowhere near peace."
+   "meaning": "que prenuncia algo grave ou ameaçador; agourento (também: pomposo, empolado)",
+   "example": "Coming less than a day after Trump said nothing was imminent, the renewed strikes on Iran made for a portentous start to the year."
   }
  ],
  "review": [
   {
    "lang": "pt",
-   "word": "esmorecer",
-   "meaning": "perder o ânimo, a força ou a intensidade; enfraquecer aos poucos, arrefecer",
-   "example": "Depois de meses de saldo positivo, o emprego formal esmoreceu em novembro, com construção e indústria fechando vagas."
+   "word": "paulatino",
+   "meaning": "que se faz pouco a pouco, de modo lento e gradual; progressivo",
+   "example": "Ao reduzir o desconto na gasolina de R$ 0,89 para R$ 0,79 por litro, o governo sinaliza uma retirada paulatina do subsídio."
   },
   {
    "lang": "en",
-   "word": "adventurism",
-   "meaning": "aventureirismo; disposição de lançar-se a ações arriscadas, sobretudo militares ou políticas, sem medir as consequências",
-   "example": "Critics across Latin America described the strike on Havana as reckless military adventurism that could drag the whole region into crisis."
+   "word": "parley",
+   "meaning": "conversa ou negociação entre adversários, em geral para discutir trégua ou termos de um acordo",
+   "example": "Trump said Rubio was holding near-daily parleys with Cuban officials, even as Havana's shipyard still smouldered from the strikes."
   },
   {
    "lang": "pt",
-   "word": "canícula",
-   "meaning": "período de calor muito intenso; originalmente, a época do ano em que Sírio, estrela da constelação do Cão Maior, nasce junto com o Sol",
-   "example": "Com sensação térmica acima de 44 °C e máximas de 40 °C previstas até sábado, a canícula levou o Rio ao nível 5 de calor pela primeira vez."
+   "word": "tórrido",
+   "meaning": "extremamente quente, abrasador; diz-se do clima ou da estação de calor intenso e seco",
+   "example": "Com alerta vermelho do Inmet em 15 estados, o Natal tórrido fez de São Paulo palco do dia mais quente do ano."
   },
   {
    "lang": "en",
-   "word": "emasculate",
-   "meaning": "enfraquecer, esvaziar; privar algo (uma lei, uma instituição, uma proposta) de força ou eficácia",
-   "example": "Investors fretted that last-minute concessions had emasculated Brazil's fiscal package, sending the real down 1.7% against the dollar."
+   "word": "countervailing",
+   "meaning": "que contrabalança ou neutraliza o efeito de outra força; compensatório, de contrapartida",
+   "example": "Beijing promised countervailing measures after Trump said he would sign a bill tightening China's access to advanced US AI chips."
   }
  ],
- "vocabDay": 29,
+ "vocabDay": 30,
  "quote": {
-  "text": "Esteja em guerra com seus vícios, em paz com seus vizinhos, e que cada Ano-Novo o encontre um homem melhor.",
-  "author": "Benjamin Franklin, Almanaque do Pobre Ricardo"
+  "text": "A suprema arte da guerra é subjugar o inimigo sem lutar.",
+  "author": "Sun Tzu, A Arte da Guerra"
  }
 }

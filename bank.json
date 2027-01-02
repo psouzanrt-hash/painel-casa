@@ -5523,6 +5523,76 @@
    "class": "n.",
    "meaning": "estrela-guia; princípio ou referência que orienta decisões e condutas",
    "example": "For decades, price stability has been the lodestar of the central bank's policy."
+  },
+  {
+   "lang": "pt",
+   "word": "infausto",
+   "class": "adj.",
+   "meaning": "de mau agouro; que traz ou anuncia desgraça; funesto, desditoso",
+   "example": "O primeiro fim de semana de 2027 começou infausto no Oriente Médio, com novos bombardeios sobre o Irã e mísseis disparados em resposta contra Israel."
+  },
+  {
+   "lang": "en",
+   "word": "portentous",
+   "class": "adj.",
+   "meaning": "que prenuncia algo grave ou ameaçador; agourento (também: pomposo, empolado)",
+   "example": "Coming less than a day after Trump said nothing was imminent, the renewed strikes on Iran made for a portentous start to the year."
+  },
+  {
+   "lang": "pt",
+   "word": "concitar",
+   "class": "v.",
+   "meaning": "incitar, instigar, estimular (sobretudo um grupo) à ação; agitar os ânimos",
+   "example": "O líder sindical concitou os trabalhadores a comparecer em peso à assembleia de segunda-feira."
+  },
+  {
+   "lang": "pt",
+   "word": "vindicta",
+   "class": "s.f.",
+   "meaning": "vingança; punição aplicada como desforra de uma ofensa",
+   "example": "O juiz lembrou que a pena não deve servir de instrumento de vindicta, mas de justiça."
+  },
+  {
+   "lang": "pt",
+   "word": "abespinhar",
+   "class": "v.",
+   "meaning": "irritar, melindrar; (pron.) abespinhar-se: ofender-se ou zangar-se com facilidade",
+   "example": "O ministro abespinhou-se com a pergunta e encerrou a entrevista antes do previsto."
+  },
+  {
+   "lang": "pt",
+   "word": "estertor",
+   "class": "s.m.",
+   "meaning": "respiração ruidosa e difícil dos moribundos; (fig.) os últimos momentos de algo que está acabando",
+   "example": "Muitos historiadores veem naquelas revoltas o estertor de um regime que já não se sustentava."
+  },
+  {
+   "lang": "en",
+   "word": "ruction",
+   "class": "n.",
+   "meaning": "tumulto, alvoroço; briga ou discussão acalorada (geralmente no plural)",
+   "example": "The proposal caused ructions within the coalition, with two ministers threatening to resign."
+  },
+  {
+   "lang": "en",
+   "word": "tinderbox",
+   "class": "n.",
+   "meaning": "barril de pólvora; situação ou lugar prestes a explodir em conflito",
+   "example": "Analysts have long described the Gulf as a tinderbox where a single miscalculation could ignite a wider war."
+  },
+  {
+   "lang": "en",
+   "word": "precipitous",
+   "class": "adj.",
+   "meaning": "abrupto e acentuado (uma queda, um declínio); íngreme; também, precipitado, feito sem reflexão",
+   "example": "The company's shares suffered a precipitous fall after it slashed its earnings forecast."
+  },
+  {
+   "lang": "en",
+   "word": "irredentism",
+   "class": "n.",
+   "meaning": "irredentismo; doutrina ou movimento que reivindica a anexação de territórios tidos como historicamente pertencentes a uma nação",
+   "example": "Irredentism has fuelled some of Europe's bloodiest border disputes."
   }
  ],
  "quotes": [
@@ -6185,6 +6255,18 @@
   {
    "text": "Cada homem traz em si a forma inteira da condição humana.",
    "author": "Michel de Montaigne, Ensaios"
+  },
+  {
+   "text": "A suprema arte da guerra é subjugar o inimigo sem lutar.",
+   "author": "Sun Tzu, A Arte da Guerra"
+  },
+  {
+   "text": "Aqueles que não conseguem lembrar o passado estão condenados a repeti-lo.",
+   "author": "George Santayana, A Vida da Razão"
+  },
+  {
+   "text": "O momento mais perigoso para um mau governo é, em geral, aquele em que ele começa a se reformar.",
+   "author": "Alexis de Tocqueville, O Antigo Regime e a Revolução"
   }
  ]
 }
